@@ -245,6 +245,8 @@ function lessonsIndex(built) {
   const main = `
 <a id="resume" class="resume" href="#" hidden><small>Where you stopped</small><b id="resumeTxt"></b><span class="btn go">Continue ▶</span></a>
 <ol class="lessonlist">${cards}</ol>
+<p class="small" style="margin:22px 0 8px">Deutsch</p>
+<a class="btn ghost" href="../deutsch/index.html">Das Haus, das wieder sprach (Geschichte, C1)</a>
 <section class="settings">
   <button id="installApp" class="btn ghost" type="button" hidden>Install as app</button>
   <button id="offline" class="btn ghost" type="button">Save all lessons for offline use</button>
