@@ -28,3 +28,14 @@ Checked against alar.ink (V. Krishna, open licence) where in doubt; most basic w
 - ತಗಲು (tagalu): written form of spoken ತಗೋ/ತಗುಲು in the sense "catch (a disease)"; spelling ತಗುಲು also seen.
 - ಕೊಂಡಿ, ಮಿರ್ಚಿ, ಮುಡಿ-type regional uses were glossed from the lessons; ಮಿರ್ಚಿ is chiefly North Karnataka.
 - ಹೇಡಿ, ಮೇಸ್ತ್ರಿ, ಸೀಮೆ: glossed from model knowledge only, not looked up.
+
+## Ranks 3001-4000 (added later)
+
+- ಕರೆತರು (to bring a person): lemma shape from the stemmer; ordinary usage is ಕರೆದುಕೊಂಡು ಬರು.
+- ಹುಣಸೆ (tamarind): alar lists both ಹುಣಸೆ and ಹುಣಿಸೆ; ಹುಣಸೆ chosen.
+- ಸಂಬಾರ (spices): common written form is ಸಾಂಬಾರ ಪದಾರ್ಥ; ಸಂಬಾರ alone is less certain in speech.
+- ಎಲುಬು (bone): spoken Bengaluru form is usually ಮೂಳೆ; ಎಲುಬು is the written form.
+- ಕೂಡಾ (also): spelling variant of ಕೂಡ; kept the form found in the corpus.
+- ಒನಕೆ, ಗೆಜ್ಜೆ, ಮಣೆ, ಹೊಲಿಗೆ and similar: meanings are standard, example sentences worth a native check.
+- Loanword spellings (ಟ್ಯಾಕ್ಸ್, ಕೌಂಟರ್, ಮೆಟ್ರೋ, ಬ್ರ್ಯಾಂಡ್, ಜೆರಾಕ್ಸ್, ಇಂಟೀರಿಯರ್): spoken Kannada spellings vary; the corpus form was kept.
+- ಮಾರಾಟಕ್ಕೆ, ಹಿಂದಕ್ಕೆ, ಬರಿ, ಸೌಜನ್ಯ: dative or bare forms kept as headwords because the corpus lemma is this form.

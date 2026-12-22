@@ -2999,3 +2999,1003 @@ rank	kn	translit	en	pos	spoken	topic	ex_kn	ex_en
 2998	ಜಾಸ್ತಿ	jaasti	more, too much	adj		describing	ಈ ಅಂಗಡಿಯಲ್ಲಿ ಬೆಲೆ ಜಾಸ್ತಿ.	The prices are high in this shop.
 2999	ದೀಪಾವಳಿ	diipaavali	Deepavali (Diwali)	noun		time	ದೀಪಾವಳಿಗೆ ಹೊಸ ಬಟ್ಟೆ ಕೊಳ್ಳುತ್ತೇವೆ.	We buy new clothes for Deepavali.
 3000	ನಕಲಿ	nakali	fake, counterfeit	adj		describing	ಇದು ನಕಲಿ ನೋಟು.	This is a fake note.
+3001	ಲೈನ್	line	line, queue	noun		city	ಟಿಕೆಟ್‌ಗೆ ಲೈನ್ ತುಂಬಾ ಉದ್ದ ಇದೆ.	The line for tickets is very long.
+3002	ಹಾರ್ಟ್	haart	heart (as in heart disease)	noun		health	ಅವರಿಗೆ ಹಾರ್ಟ್ ಪ್ರಾಬ್ಲಮ್ ಇದೆ.	He has a heart problem.
+3003	ಬುಕ್	buk	book	noun		school	ಈ ಬುಕ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ.	This book is very good.
+3004	ಗೋಲ್ಡ್	gold	gold	noun		money	ಅವಳು ಗೋಲ್ಡ್ ಚೈನ್ ಹಾಕಿದ್ದಾಳೆ.	She is wearing a gold chain.
+3005	ನೈಟ್	nait	night (shift)	noun		time	ಅವನು ನೈಟ್ ಡ್ಯೂಟಿ ಮಾಡುತ್ತಾನೆ.	He does night duty.
+3006	ಬೋರ್ಡ್	bord	board, signboard	noun		city	ಅಂಗಡಿಯ ಬೋರ್ಡ್ ಬಿದ್ದು ಹೋಯಿತು.	The shop's signboard fell down.
+3007	ಥಿಯೇಟರ್	thiyetar	cinema theatre	noun		city	ನಾವು ಥಿಯೇಟರ್‌ನಲ್ಲಿ ಸಿನಿಮಾ ನೋಡಿದೆವು.	We watched a film in the theatre.
+3008	ಟೀ	tii	tea	noun		food	ನಾನು ಬೆಳಿಗ್ಗೆ ಟೀ ಕುಡಿಯುತ್ತೇನೆ.	I drink tea in the morning.
+3009	ಇಂಜಿನಿಯರಿಂಗ್	injiniyaring	engineering	noun		school	ನನ್ನ ಮಗ ಇಂಜಿನಿಯರಿಂಗ್ ಓದುತ್ತಿದ್ದಾನೆ.	My son is studying engineering.
+3010	ರಸ	rasa	juice	noun		food	ನನಗೆ ಹಣ್ಣಿನ ರಸ ಇಷ್ಟ.	I like fruit juice.
+3011	ಲೈಫ್	laif	life	noun		actions	ಬೆಂಗಳೂರಿನ ಲೈಫ್ ತುಂಬಾ ಬ್ಯುಸಿ.	Life in Bengaluru is very busy.
+3012	ಪೋಸ್ಟ್	post	post, mail; online post	noun		tech	ಅವಳು ಫೋಟೋ ಪೋಸ್ಟ್ ಮಾಡಿದಳು.	She posted a photo.
+3013	ಪಾಯಿಂಟ್	paayint	point	noun		school	ನಿಮ್ಮ ಪಾಯಿಂಟ್ ನನಗೆ ಅರ್ಥವಾಯಿತು.	I understood your point.
+3014	ಬೆಲ್	bel	bell, doorbell	noun		home	ಯಾರೋ ಬೆಲ್ ಮಾಡಿದರು.	Someone rang the bell.
+3015	ಬಾಕ್ಸ್	baks	box	noun		home	ಈ ಬಾಕ್ಸ್‌ನಲ್ಲಿ ಏನಿದೆ?	What is in this box?
+3016	ವಾಟರ್	vaatar	water (bottled or tap)	noun		food	ಒಂದು ವಾಟರ್ ಬಾಟಲ್ ಕೊಡಿ.	Give me a water bottle.
+3017	ಪ್ಲಾಸ್ಟಿಕ್	plaastik	plastic	noun		city	ಪ್ಲಾಸ್ಟಿಕ್ ಚೀಲ ಬೇಡ.	We don't want a plastic bag.
+3018	ಮೆಡಿಕಲ್	medikal	medical; pharmacy	noun		health	ಮೆಡಿಕಲ್‌ನಲ್ಲಿ ಔಷಧಿ ಸಿಗುತ್ತದೆ.	You get medicine at the pharmacy.
+3019	ಲೈಟ್	lait	light; electricity	noun		home	ಲೈಟ್ ಹೋಯಿತು.	The power went off.
+3020	ಸ್ಟೀಲ್	stiil	steel	noun		home	ನಮ್ಮ ಮನೆಯಲ್ಲಿ ಸ್ಟೀಲ್ ಪಾತ್ರೆಗಳಿವೆ.	We have steel vessels at home.
+3021	ಸಿಸ್ಟಮ್	sistam	system; computer	noun		tech	ನನ್ನ ಸಿಸ್ಟಮ್ ಸ್ಲೋ ಆಗಿದೆ.	My computer has become slow.
+3022	ಕೋರ್ಸ್	kors	course	noun		school	ಅವಳು ಕಂಪ್ಯೂಟರ್ ಕೋರ್ಸ್ ಮಾಡುತ್ತಿದ್ದಾಳೆ.	She is doing a computer course.
+3023	ಚಾನಲ್	chaanal	channel	noun		tech	ಈ ಚಾನಲ್‌ನಲ್ಲಿ ಒಳ್ಳೆಯ ಸುದ್ದಿ ಬರುತ್ತದೆ.	Good news comes on this channel.
+3024	ಸಿಮೆಂಟ್	simenT	cement	noun		home	ಮನೆಗೆ ಹತ್ತು ಚೀಲ ಸಿಮೆಂಟ್ ಬೇಕು.	The house needs ten bags of cement.
+3025	ನ್ಯೂಸ್	nyuus	news	noun		news	ರಾತ್ರಿ ನ್ಯೂಸ್ ನೋಡುತ್ತೇನೆ.	I watch the news at night.
+3026	ಕ್ರಾಸ್	kraas	cross (street junction)	noun		city	ಮೂರನೇ ಕ್ರಾಸ್‌ನಲ್ಲಿ ಇಳಿಯಿರಿ.	Get down at the third cross.
+3027	ಕೇಬಲ್	keebal	cable	noun		tech	ಚಾರ್ಜರ್ ಕೇಬಲ್ ಕಟ್ ಆಗಿದೆ.	The charger cable is broken.
+3028	ಪ್ರೊಫೆಸರ್	profesar	professor	noun		school	ಅವರು ಕಾಲೇಜಿನಲ್ಲಿ ಪ್ರೊಫೆಸರ್.	He is a professor at a college.
+3029	ಹೋಮ್	hom	home (as in home loan, home delivery)	noun		home	ಹೋಮ್ ಡೆಲಿವರಿ ಇದೆಯಾ?	Is there home delivery?
+3030	ಸ್ಕೋರ್	skor	score	noun		school	ನಿನ್ನೆ ಮ್ಯಾಚ್ ಸ್ಕೋರ್ ಎಷ್ಟು?	What was yesterday's match score?
+3031	ಅಪ್ಲಿಕೇಶನ್	aplikeshan	application (app, form)	noun		tech	ಈ ಅಪ್ಲಿಕೇಶನ್ ಫ್ರೀ ಇದೆ.	This app is free.
+3032	ಮೋಟಾರ್	motaar	motor, water pump	noun		home	ಮೋಟಾರ್ ಆನ್ ಮಾಡಿ.	Switch on the motor.
+3033	ಬ್ರ್ಯಾಂಡ್	brYaanD	brand	noun		money	ಇದು ಒಳ್ಳೆಯ ಬ್ರ್ಯಾಂಡ್.	This is a good brand.
+3034	ಫಾರ್ಮ್	phaarm	form (to fill in)	noun		work	ಈ ಫಾರ್ಮ್ ತುಂಬಿ.	Fill in this form.
+3035	ಮೇಲ್	mel	email, mail	noun		tech	ನಾನು ನಿಮಗೆ ಮೇಲ್ ಕಳಿಸುತ್ತೇನೆ.	I will send you an email.
+3036	ಇಂಜಿನ್	injin	engine	noun		travel	ಬೈಕಿನ ಇಂಜಿನ್ ಸೌಂಡ್ ಜಾಸ್ತಿ.	The bike's engine is noisy.
+3037	ಇಟ್ಟಿಗೆ	ittige	brick	noun		home	ಗೋಡೆಗೆ ಇಟ್ಟಿಗೆ ಬೇಕು.	Bricks are needed for the wall.
+3038	ಪ್ರಾಜೆಕ್ಟ್	praajekT	project	noun		work	ನಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ ಮುಗಿಯಿತು.	Our project is finished.
+3039	ಹೆಲ್ತ್	helth	health	noun		health	ಹೆಲ್ತ್ ಇನ್ಶೂರೆನ್ಸ್ ಇದೆಯಾ?	Do you have health insurance?
+3040	ಸರ್ವೀಸ್	sarviis	service	noun		work	ಬೈಕ್ ಸರ್ವೀಸ್‌ಗೆ ಕೊಟ್ಟಿದ್ದೇನೆ.	I have given the bike for servicing.
+3041	ಬ್ಯಾಟ್	byaaT	bat (cricket)	noun		actions	ಹುಡುಗರು ಬ್ಯಾಟ್ ತಂದರು.	The boys brought a bat.
+3042	ನೆಟ್	neT	net, internet	noun		tech	ಇಲ್ಲಿ ನೆಟ್ ಸಿಗುವುದಿಲ್ಲ.	There is no net signal here.
+3043	ಪಂಪ್	pamp	pump	noun		travel	ಟೈರಿಗೆ ಪಂಪ್ ಮಾಡಿ.	Pump up the tyre.
+3044	ಗ್ರೀಸ್	griis	grease	noun		travel	ಚೈನಿಗೆ ಗ್ರೀಸ್ ಹಾಕಿ.	Put grease on the chain.
+3045	ಫುಡ್	phuD	food (packaged, outside)	noun		food	ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಫುಡ್ ಆರ್ಡರ್ ಮಾಡಿದೆ.	I ordered food online.
+3046	ಸ್ಟೇಷನ್	sTeshan	station	noun		travel	ರೈಲ್ವೆ ಸ್ಟೇಷನ್ ಇಲ್ಲೇ ಹತ್ತಿರ.	The railway station is right nearby.
+3047	ಫೈರ್	phair	fire (as in fire service)	noun		city	ಫೈರ್ ಸ್ಟೇಷನ್‌ಗೆ ಫೋನ್ ಮಾಡಿ.	Call the fire station.
+3048	ಲೋಡ್	loD	load	noun		work	ಲಾರಿಗೆ ಲೋಡ್ ಹಾಕಿದರು.	They loaded the lorry.
+3049	ಡ್ರೈವ್	draiv	drive	noun		travel	ನಾವು ಲಾಂಗ್ ಡ್ರೈವ್ ಹೋದೆವು.	We went on a long drive.
+3050	ಟ್ರ್ಯಾಕ್	trYaak	track	noun		travel	ರೈಲು ಟ್ರ್ಯಾಕ್ ದಾಟಬೇಡಿ.	Do not cross the railway track.
+3051	ಕಂಟ್ರೋಲ್	kanTrol	control	noun		actions	ಅವನಿಗೆ ಕೋಪ ಕಂಟ್ರೋಲ್ ಇಲ್ಲ.	He has no control over his anger.
+3052	ಬ್ರೇಕ್	brek	brake; break	noun		travel	ಬೈಕಿನ ಬ್ರೇಕ್ ಹಿಡಿಯುತ್ತಿಲ್ಲ.	The bike's brake is not gripping.
+3053	ಐರನ್	airan	iron (for clothes)	noun		home	ಬಟ್ಟೆಗೆ ಐರನ್ ಮಾಡಬೇಕು.	The clothes need ironing.
+3054	ವರ್ಕ್	vark	work (job, task)	noun		work	ಇವತ್ತು ವರ್ಕ್ ತುಂಬಾ ಇದೆ.	There is a lot of work today.
+3055	ಟ್ಯಾಂಕ್	TyaaNk	tank	noun		home	ಮನೆಯ ಟ್ಯಾಂಕ್ ತುಂಬಿದೆ.	The house tank is full.
+3056	ಸ್ಮಾರ್ಟ್	smaarT	smart	adj		describing	ನಿಮ್ಮ ಮಗ ತುಂಬಾ ಸ್ಮಾರ್ಟ್.	Your son is very smart.
+3057	ವಾಕ್	vaak	walk	noun		actions	ಸಂಜೆ ವಾಕ್ ಹೋಗೋಣ.	Let's go for a walk in the evening.
+3058	ವಾಪಸ್	vaapas	back, return	adv		travel	ನಾನು ನಾಳೆ ವಾಪಸ್ ಬರುತ್ತೇನೆ.	I will come back tomorrow.
+3059	ಕ್ಯಾಮರಾ	kyaamaraa	camera	noun		tech	ಈ ಕ್ಯಾಮರಾ ಚೆನ್ನಾಗಿದೆ.	This camera is good.
+3060	ಡ್ರಮ್	Dram	drum, barrel	noun		home	ಡ್ರಮ್‌ನಲ್ಲಿ ನೀರು ಹಿಡಿದಿಡಿ.	Store the water in the drum.
+3061	ಕ್ಯಾಂಪ್	kyaamp	camp	noun		travel	ನಾವು ಕ್ಯಾಂಪ್‌ಗೆ ಹೋಗುತ್ತಿದ್ದೇವೆ.	We are going to a camp.
+3062	ಸೆಂಟಿಮೀಟರ್	sentimiiTar	centimetre	noun		numbers	ಇದು ಹತ್ತು ಸೆಂಟಿಮೀಟರ್ ಉದ್ದ.	This is ten centimetres long.
+3063	ಆಸಿಡ್	aasiD	acid	noun		health	ನನಗೆ ಆಸಿಡ್ ಸಮಸ್ಯೆ ಇದೆ.	I have an acidity problem.
+3064	ಇನ್ಸುಲಿನ್	insulin	insulin	noun		health	ಅಪ್ಪ ಇನ್ಸುಲಿನ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತಾರೆ.	Father takes insulin.
+3065	ಯಾವತ್ತೂ	yaavattu	ever, always (with negative: never)	adv		time	ನಾನು ಯಾವತ್ತೂ ತಡ ಮಾಡುವುದಿಲ್ಲ.	I never come late.
+3066	ಸುಮಾರಾಗಿ	sumaaraagi	so-so, fairly	adv		describing	ಊಟ ಸುಮಾರಾಗಿತ್ತು.	The meal was so-so.
+3067	ಎದುರಿಗೆ	edurige	in front, opposite	postp		city	ನಮ್ಮ ಮನೆ ಶಾಲೆಯ ಎದುರಿಗೆ ಇದೆ.	Our house is opposite the school.
+3068	ಪಕ್ಕದಲ್ಲಿ	pakkadalli	beside, next to	postp		city	ಬ್ಯಾಂಕ್ ಆಸ್ಪತ್ರೆಯ ಪಕ್ಕದಲ್ಲಿ ಇದೆ.	The bank is next to the hospital.
+3069	ಇದ್ದಕ್ಕಿದ್ದಂತೆ	iddakkiddante	suddenly	adv		describing	ಇದ್ದಕ್ಕಿದ್ದಂತೆ ಮಳೆ ಬಂತು.	It suddenly rained.
+3070	ಯಾಕೆಂದರೆ	yaakendare	because	conj	ಯಾಕಂದ್ರೆ	grammar-words	ನಾನು ಬರಲ್ಲ, ಯಾಕೆಂದರೆ ಕೆಲಸ ಇದೆ.	I won't come, because I have work.
+3071	ಸಣ್ಣಪುಟ್ಟ	sannaputTa	small, minor	adj		describing	ಇದು ಸಣ್ಣಪುಟ್ಟ ಸಮಸ್ಯೆ ಅಷ್ಟೆ.	It is just a minor problem.
+3072	ಎಲ್ಲೂ	ellu	anywhere (with negative: nowhere)	adv		grammar-words	ನಾನು ಎಲ್ಲೂ ಹೋಗಿಲ್ಲ.	I haven't gone anywhere.
+3073	ಸೂಟ್	suuT	suit	noun		city	ಅವರು ಮದುವೆಗೆ ಸೂಟ್ ಹಾಕಿದ್ದರು.	He wore a suit to the wedding.
+3074	ಸೀಸನ್	siisan	season	noun		time	ಈಗ ಮಾವಿನ ಹಣ್ಣಿನ ಸೀಸನ್.	It is mango season now.
+3075	ಆಕ್ಸಿಜನ್	aaksijan	oxygen	noun		health	ರೋಗಿಗೆ ಆಕ್ಸಿಜನ್ ಕೊಟ್ಟರು.	They gave the patient oxygen.
+3076	ಮಾರ್ಕ್ಸ್	maarks	marks (exam)	noun		school	ನಿನಗೆ ಎಷ್ಟು ಮಾರ್ಕ್ಸ್ ಬಂತು?	How many marks did you get?
+3077	ಟೇಪ್	Tep	tape	noun		home	ಬಾಕ್ಸ್‌ಗೆ ಟೇಪ್ ಹಾಕಿ.	Put tape on the box.
+3078	ದಾರ	daara	thread	noun		home	ಸೂಜಿಗೆ ದಾರ ಹಾಕು.	Put thread in the needle.
+3079	ಬಿಸಿನೆಸ್	bisines	business	noun		work	ಅವರ ಬಿಸಿನೆಸ್ ಚೆನ್ನಾಗಿ ನಡೆಯುತ್ತಿದೆ.	Their business is going well.
+3080	ಕಹಿ	kahi	bitter	adj		food	ಹಾಗಲಕಾಯಿ ಕಹಿ.	Bitter gourd is bitter.
+3081	ಪ್ರೈವೇಟ್	praivet	private	adj		work	ಅವನು ಪ್ರೈವೇಟ್ ಕಂಪನಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ.	He works in a private company.
+3082	ಗ್ರೌಂಡ್	graunD	ground, playground	noun		city	ಮಕ್ಕಳು ಗ್ರೌಂಡ್‌ನಲ್ಲಿ ಆಡುತ್ತಾರೆ.	The children play on the ground.
+3083	ಬಾಸ್	baas	boss	noun		work	ನನ್ನ ಬಾಸ್ ಇವತ್ತು ಬಂದಿಲ್ಲ.	My boss hasn't come today.
+3084	ಹೊಲಿಗೆ	holige	stitching, stitch	noun		home	ಈ ಬಟ್ಟೆಯ ಹೊಲಿಗೆ ಚೆನ್ನಾಗಿದೆ.	The stitching on this cloth is good.
+3085	ರೆಸ್ಟೋರೆಂಟ್	resTorenT	restaurant	noun		food	ನಾವು ರೆಸ್ಟೋರೆಂಟ್‌ನಲ್ಲಿ ಊಟ ಮಾಡಿದೆವು.	We had a meal at a restaurant.
+3086	ಜಾಮ್	jaam	jam; traffic jam	noun		travel	ರಸ್ತೆಯಲ್ಲಿ ತುಂಬಾ ಜಾಮ್ ಇತ್ತು.	There was a big jam on the road.
+3087	ಪೆಟ್ಟು	peTTu	blow, injury	noun		health	ಬಿದ್ದು ಕಾಲಿಗೆ ಪೆಟ್ಟಾಯಿತು.	I fell and hurt my leg.
+3088	ಮಾರ್ಕೆಟ್	maarkeT	market	noun		city	ನಾನು ಮಾರ್ಕೆಟ್‌ಗೆ ಹೋಗುತ್ತಿದ್ದೇನೆ.	I am going to the market.
+3089	ಅಂತೂ	antu	finally, at last	adv		time	ಅಂತೂ ನೀವು ಬಂದಿರಿ!	You've come at last!
+3090	ಕ್ಯಾಲೆಂಡರ್	kyaalendar	calendar	noun		time	ಗೋಡೆಯ ಮೇಲೆ ಕ್ಯಾಲೆಂಡರ್ ಇದೆ.	There is a calendar on the wall.
+3091	ಮದ್ದು	maddu	medicine, remedy	noun		health	ಇದಕ್ಕೆ ಮನೆ ಮದ್ದು ಇದೆ.	There is a home remedy for this.
+3092	ಮ್ಯಾಚ್	myaach	match (sports)	noun		actions	ನಾಳೆ ಕ್ರಿಕೆಟ್ ಮ್ಯಾಚ್ ಇದೆ.	There is a cricket match tomorrow.
+3093	ಕಮಿಷನ್	kamishan	commission	noun		money	ಏಜೆಂಟ್‌ಗೆ ಕಮಿಷನ್ ಕೊಡಬೇಕು.	You have to pay the agent a commission.
+3094	ಯುಗಾದಿ	yugaadi	Ugadi (Kannada new year)	noun		time	ಯುಗಾದಿಗೆ ಬೇವು ಬೆಲ್ಲ ತಿನ್ನುತ್ತೇವೆ.	We eat neem and jaggery at Ugadi.
+3095	ಮೆಡಿಸಿನ್	medisin	medicine	noun		health	ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಮೆಡಿಸಿನ್ ತೆಗೆದುಕೊಳ್ಳಿ.	Take the medicine twice a day.
+3096	ಪ್ರೋಗ್ರಾಮ್	progaraam	programme, event	noun		time	ಇವತ್ತು ನಮ್ಮ ಮನೆಯಲ್ಲಿ ಪ್ರೋಗ್ರಾಮ್ ಇದೆ.	There is a function at our house today.
+3097	ಪ್ಲೇಟ್	pleT	plate	noun		food	ಒಂದು ಪ್ಲೇಟ್ ಇಡ್ಲಿ ಕೊಡಿ.	Give me a plate of idli.
+3098	ಕುಕ್	kuk	cook (person)	noun		work	ನಮ್ಮ ಕುಕ್ ರಜೆಯಲ್ಲಿದ್ದಾರೆ.	Our cook is on leave.
+3099	ಪೈಲಟ್	pailaT	pilot	noun		work	ಅವನ ಅಣ್ಣ ಪೈಲಟ್.	His elder brother is a pilot.
+3100	ಏಜೆಂಟ್	ejenT	agent	noun		work	ಮನೆ ಏಜೆಂಟ್ ಫೋನ್ ಮಾಡಿದರು.	The house agent called.
+3101	ಪಯಣ	payaNa	journey, trip	noun		travel	ನಿಮ್ಮ ಪಯಣ ಹೇಗಿತ್ತು?	How was your journey?
+3102	ಫಸ್ಟ್	pharsT	first	adj		numbers	ಅವನು ಕ್ಲಾಸ್‌ಗೆ ಫಸ್ಟ್ ಬಂದ.	He came first in the class.
+3103	ಸಂತೆ	sante	weekly market	noun		city	ಭಾನುವಾರ ಸಂತೆ ಇರುತ್ತದೆ.	There is a weekly market on Sunday.
+3104	ಕಟ್	kaT	cut	noun		actions	ಹೇರ್ ಕಟ್‌ಗೆ ಎಷ್ಟು?	How much for a haircut?
+3105	ಫುಲ್	phul	full	adj		describing	ಬಸ್ ಫುಲ್ ಆಗಿತ್ತು.	The bus was full.
+3106	ಉಪ್ಪಿನಕಾಯಿ	uppinakaayi	pickle	noun		food	ಅಮ್ಮ ಮಾವಿನ ಉಪ್ಪಿನಕಾಯಿ ಮಾಡಿದರು.	Mother made mango pickle.
+3107	ಪರ್ಸನಲ್	parsanal	personal	adj		describing	ಇದು ಪರ್ಸನಲ್ ವಿಷಯ.	This is a personal matter.
+3108	ಒಂಬತ್ತನೇ	ombattane	ninth	num		numbers	ಅವನು ಒಂಬತ್ತನೇ ತರಗತಿಯಲ್ಲಿ ಇದ್ದಾನೆ.	He is in the ninth class.
+3109	ಪಿನ್	pin	pin	noun		home	ಒಂದು ಪಿನ್ ಕೊಡು.	Give me a pin.
+3110	ಸರ್ವೆ	sarve	survey	noun		work	ಜಮೀನಿನ ಸರ್ವೆ ಆಗಿದೆ.	The land survey has been done.
+3111	ಫಂಡ್	phanD	fund	noun		money	ಇದು ಮಕ್ಕಳ ಶಿಕ್ಷಣದ ಫಂಡ್.	This is the fund for the children's education.
+3112	ಗರ್ಭಿಣಿ	garbhiNi	pregnant woman	noun		health	ಅವಳು ಗರ್ಭಿಣಿ.	She is pregnant.
+3113	ಗ್ಲೂಕೋಸ್	gluukos	glucose	noun		health	ಡಾಕ್ಟರ್ ಗ್ಲೂಕೋಸ್ ಹಾಕಿದರು.	The doctor gave a glucose drip.
+3114	ಹ್ಯಾಂಡ್	hyaanD	hand (as in handle, handbag)	noun		body	ಈ ಬ್ಯಾಗ್‌ನ ಹ್ಯಾಂಡ್ ಕಟ್ ಆಗಿದೆ.	The handle of this bag has broken.
+3115	ಸೀನ್	siin	scene	noun		actions	ಆ ಸಿನಿಮಾದ ಸೀನ್ ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು.	That scene in the film was very good.
+3116	ಡಿಸೈನ್	Disain	design	noun		describing	ಈ ಸೀರೆಯ ಡಿಸೈನ್ ಚೆನ್ನಾಗಿದೆ.	The design of this saree is nice.
+3117	ಕೋಟ್	koT	coat	noun		home	ಚಳಿಗೆ ಕೋಟ್ ಹಾಕಿಕೊಂಡೆ.	I put on a coat for the cold.
+3118	ವಿದಾಯ	vidaaya	farewell	noun		actions	ನಾವು ಎಲ್ಲರಿಗೂ ವಿದಾಯ ಹೇಳಿದೆವು.	We said farewell to everyone.
+3119	ವ್ಯರ್ಥ	vyartha	waste, useless	adj		describing	ಸಮಯ ವ್ಯರ್ಥ ಮಾಡಬೇಡ.	Don't waste time.
+3120	ವಾಂತಿ	vaanti	vomiting	noun		health	ಮಗುವಿಗೆ ವಾಂತಿ ಆಯಿತು.	The child vomited.
+3121	ಭಯಂಕರ	bhayankara	terrible, fierce	adj		describing	ಇವತ್ತು ಭಯಂಕರ ಬಿಸಿಲು.	It is terribly hot today.
+3122	ಪ್ಯಾಲೇಸ್	pyaaleys	palace	noun		city	ನಾವು ಮೈಸೂರು ಪ್ಯಾಲೇಸ್ ನೋಡಿದೆವು.	We saw the Mysuru Palace.
+3123	ಡ್ರೈ	drai	dry	adj		describing	ಈ ಕೇಕ್ ತುಂಬಾ ಡ್ರೈ ಆಗಿದೆ.	This cake is very dry.
+3124	ಸೆಕ್ಷನ್	sekshan	section	noun		work	ಅವರು ಅಕೌಂಟ್ಸ್ ಸೆಕ್ಷನ್‌ನಲ್ಲಿ ಇದ್ದಾರೆ.	He is in the accounts section.
+3125	ಲೇಟ್	leT	late	adj		time	ಇವತ್ತು ಲೇಟ್ ಆಯಿತು.	I got late today.
+3126	ಸೈನ್	sain	sign, signature	noun		work	ಇಲ್ಲಿ ಸೈನ್ ಮಾಡಿ.	Sign here.
+3127	ಸಾಲದು	saaladu	is not enough	verb		grammar-words	ಇಷ್ಟು ಹಣ ಸಾಲದು.	This much money is not enough.
+3128	ಎಲೆಕ್ಟ್ರಿಕಲ್	elekTrikal	electrical	adj		tech	ಎಲೆಕ್ಟ್ರಿಕಲ್ ಅಂಗಡಿ ಎಲ್ಲಿದೆ?	Where is the electrical shop?
+3129	ಗಾದೆ	gaade	proverb	noun		school	ಅಜ್ಜಿ ಯಾವಾಗಲೂ ಗಾದೆ ಹೇಳುತ್ತಾರೆ.	Grandmother always tells proverbs.
+3130	ಊತ	uuta	swelling	noun		health	ಕಾಲಿನಲ್ಲಿ ಊತ ಇದೆ.	There is swelling in the leg.
+3131	ಪೇಜ್	pej	page	noun		school	ಹತ್ತನೇ ಪೇಜ್ ತೆಗೆಯಿರಿ.	Open the tenth page.
+3132	ವಿಪತ್ತು	vipattu	disaster	noun		news	ಪ್ರವಾಹದ ವಿಪತ್ತು ಬಂತು.	A flood disaster struck.
+3133	ನೈಸ್	nais	nice	adj		describing	ಈ ಜಾಗ ತುಂಬಾ ನೈಸ್ ಆಗಿದೆ.	This place is very nice.
+3134	ಸೋಶಿಯಲ್	soshal	social	adj		tech	ಅವಳು ಸೋಶಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಇದ್ದಾಳೆ.	She is on social media.
+3135	ಪೇ	pe	pay	noun		money	ಈ ಕೆಲಸಕ್ಕೆ ಪೇ ಚೆನ್ನಾಗಿದೆ.	The pay for this job is good.
+3136	ಶೇರ್	sher	share	noun		tech	ಈ ವಿಡಿಯೋ ಶೇರ್ ಮಾಡಿ.	Share this video.
+3137	ಡ್ಯಾನ್ಸ್	Dyaans	dance	noun		actions	ಅವಳಿಗೆ ಡ್ಯಾನ್ಸ್ ಇಷ್ಟ.	She likes dancing.
+3138	ಹೀರೋ	hiiro	hero (film)	noun		news	ಆ ಹೀರೋ ತುಂಬಾ ಫೇಮಸ್.	That hero is very famous.
+3139	ಸ್ಟೋರ್	sTor	store	noun		city	ಸ್ಟೋರ್‌ನಲ್ಲಿ ಎಲ್ಲಾ ಸಿಗುತ್ತದೆ.	You get everything in the store.
+3140	ಕ್ಯಾನ್	kyaan	can, canister	noun		home	ನೀರಿನ ಕ್ಯಾನ್ ತಂದಿದ್ದೇನೆ.	I have brought the water can.
+3141	ತುಕ್ಕು	tukku	rust	noun		home	ಕಬ್ಬಿಣಕ್ಕೆ ತುಕ್ಕು ಹಿಡಿದಿದೆ.	The iron has rusted.
+3142	ಟ್ಯೂಬ್	Tyub	tube	noun		travel	ಟೈರಿನ ಟ್ಯೂಬ್ ಪಂಕ್ಚರ್ ಆಗಿದೆ.	The tyre tube is punctured.
+3143	ಬೇಬಿ	bebi	baby	noun		family	ಬೇಬಿ ಮಲಗಿದೆ.	The baby is asleep.
+3144	ಫಾಲ್ಸ್	phaals	waterfall	noun		nature	ನಾವು ಜೋಗ್ ಫಾಲ್ಸ್ ನೋಡಿದೆವು.	We saw Jog Falls.
+3145	ಫೈನ್	phain	fine (penalty)	noun		money	ಹೆಲ್ಮೆಟ್ ಇಲ್ಲದೆ ಹೋದರೆ ಫೈನ್ ಹಾಕುತ್ತಾರೆ.	They fine you if you ride without a helmet.
+3146	ಶುಂಠಿ	shunThi	ginger	noun		food	ಟೀಗೆ ಶುಂಠಿ ಹಾಕಿ.	Put ginger in the tea.
+3147	ಕೊಬ್ಬರಿ	kobbari	dry coconut	noun		food	ಲಡ್ಡುವಿಗೆ ಕೊಬ್ಬರಿ ಬೇಕು.	Dry coconut is needed for laddu.
+3148	ಗೆಜ್ಜೆ	gejje	anklet	noun		home	ಮಗು ಗೆಜ್ಜೆ ಹಾಕಿಕೊಂಡಿದೆ.	The child is wearing anklets.
+3149	ಮಾರ್ನಿಂಗ್	maarning	morning	noun		time	ಮಾರ್ನಿಂಗ್ ವಾಕ್‌ಗೆ ಹೋಗುತ್ತೇನೆ.	I go for a morning walk.
+3150	ಹಾರ್ನ್	haarn	horn	noun		travel	ಬಸ್ ಹಾರ್ನ್ ಮಾಡಿತು.	The bus honked.
+3151	ಆಲ್ಕೋಹಾಲ್	aalkohaal	alcohol	noun		health	ಡಾಕ್ಟರ್ ಆಲ್ಕೋಹಾಲ್ ಬೇಡ ಅಂದರು.	The doctor said no alcohol.
+3152	ಸರ್ಜರಿ	sarjari	surgery	noun		health	ಅಪ್ಪನಿಗೆ ಸರ್ಜರಿ ಆಯಿತು.	Father had surgery.
+3153	ಸೋಪ್	sop	soap	noun		home	ಸ್ನಾನಕ್ಕೆ ಸೋಪ್ ಬೇಕು.	I need soap for the bath.
+3154	ಸಿಲಿಂಡರ್	silinDar	gas cylinder	noun		home	ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ ಖಾಲಿ ಆಗಿದೆ.	The gas cylinder is empty.
+3155	ಟೈಲ್	Tail	tile	noun		home	ಅಡುಗೆಮನೆಗೆ ಹೊಸ ಟೈಲ್ ಹಾಕಿದರು.	They put new tiles in the kitchen.
+3156	ಕಿಟ್	kiT	kit	noun		health	ಇದು ಫಸ್ಟ್ ಏಡ್ ಕಿಟ್.	This is a first aid kit.
+3157	ಸರ್ಕಲ್	sarkal	circle (road junction)	noun		city	ಸರ್ಕಲ್ ಹತ್ತಿರ ನಿಲ್ಲಿಸಿ.	Stop near the circle.
+3158	ಲ್ಯಾಬ್	lyaab	lab	noun		health	ರಕ್ತ ಪರೀಕ್ಷೆ ಲ್ಯಾಬ್‌ನಲ್ಲಿ ಮಾಡುತ್ತಾರೆ.	The blood test is done at the lab.
+3159	ಕೌಂಟರ್	kaunTar	counter	noun		city	ಬಿಲ್ ಕೌಂಟರ್‌ನಲ್ಲಿ ಕಟ್ಟಿ.	Pay the bill at the counter.
+3160	ಕಳ್ಳತನ	kallatana	theft	noun		news	ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಕಳ್ಳತನ ಆಯಿತು.	There was a theft on our street.
+3161	ಸಬ್ಸಿಡಿ	sabsiDi	subsidy	noun		money	ಗ್ಯಾಸ್‌ಗೆ ಸಬ್ಸಿಡಿ ಬರುತ್ತದೆ.	A subsidy comes for gas.
+3162	ಅಸೂಯೆ	asuuye	jealousy	noun		feelings	ಅವನಿಗೆ ನನ್ನ ಮೇಲೆ ಅಸೂಯೆ.	He is jealous of me.
+3163	ಪಿಂಚಣಿ	pinchaNi	pension	noun		money	ಅಜ್ಜನಿಗೆ ಪಿಂಚಣಿ ಬರುತ್ತದೆ.	Grandfather gets a pension.
+3164	ಸ್ವಯಂಸೇವಕ	svayamsevaka	volunteer	noun		work	ನಾನು ಸ್ವಯಂಸೇವಕನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ.	I work as a volunteer.
+3165	ನರಿ	nari	fox, jackal	noun		nature	ಕಾಡಿನಲ್ಲಿ ನರಿ ಇತ್ತು.	There was a fox in the forest.
+3166	ಚುಕ್ಕೆ	chukke	dot, spot	noun		describing	ಅಂಗಿಯ ಮೇಲೆ ಚುಕ್ಕೆ ಇದೆ.	There is a spot on the shirt.
+3167	ಬ್ಲಡ್	blaD	blood	noun		health	ಬ್ಲಡ್ ಟೆಸ್ಟ್ ಮಾಡಿಸಿ.	Get a blood test done.
+3168	ಮಧ್ಯರಾತ್ರಿ	madhyaraatri	midnight	noun		time	ಮಧ್ಯರಾತ್ರಿ ಫೋನ್ ಬಂತು.	A phone call came at midnight.
+3169	ಫಿಶ್	phish	fish (as food)	noun		food	ಇವತ್ತು ಫಿಶ್ ಫ್ರೈ ಮಾಡಿದ್ದೇವೆ.	We made fish fry today.
+3170	ಇಷ್ಟೊಂದು	ishtondu	so much, this much	adj		describing	ಇಷ್ಟೊಂದು ಜನ ಎಲ್ಲಿಂದ ಬಂದರು?	Where did so many people come from?
+3171	ಎಷ್ಟೊಂದು	eshtondu	how much!, so many	adj		describing	ಎಷ್ಟೊಂದು ಹಣ್ಣುಗಳು!	So many fruits!
+3172	ಗೊತ್ತಿಲ್ಲ	gottilla	I don't know	verb		grammar-words	ನನಗೆ ಅವನ ಹೆಸರು ಗೊತ್ತಿಲ್ಲ.	I don't know his name.
+3173	ಇನ್ನೂರು	innuru	two hundred	num		numbers	ಈ ಶರ್ಟ್ ಇನ್ನೂರು ರೂಪಾಯಿ.	This shirt is two hundred rupees.
+3174	ಐದಾರು	aidaaru	five or six	num		numbers	ಐದಾರು ಜನ ಬಂದಿದ್ದರು.	Five or six people had come.
+3175	ಸರಿಯಲ್ಲ	sariyalla	not right	adj		describing	ಹಾಗೆ ಮಾಡುವುದು ಸರಿಯಲ್ಲ.	It is not right to do that.
+3176	ಸರ್ಜನ್	sarjan	surgeon	noun		health	ಸರ್ಜನ್ ನಾಳೆ ಬರುತ್ತಾರೆ.	The surgeon will come tomorrow.
+3177	ಸಿಲ್ಕ್	silk	silk	noun		home	ಅಮ್ಮ ಸಿಲ್ಕ್ ಸೀರೆ ಉಟ್ಟಿದ್ದರು.	Mother was wearing a silk saree.
+3178	ಕುಂಕುಮ	kunkuma	kumkum, vermilion	noun		home	ಅವಳು ಹಣೆಗೆ ಕುಂಕುಮ ಇಟ್ಟಳು.	She put kumkum on her forehead.
+3179	ಬೇಲಿ	beli	fence	noun		home	ತೋಟಕ್ಕೆ ಬೇಲಿ ಹಾಕಿದ್ದೇವೆ.	We have put a fence around the garden.
+3180	ಡಿವೈಸ್	Divais	device	noun		tech	ಈ ಡಿವೈಸ್ ಬ್ಲೂಟೂತ್‌ನಲ್ಲಿ ಕನೆಕ್ಟ್ ಆಗುತ್ತದೆ.	This device connects by Bluetooth.
+3181	ಗುಡಿಸಲು	guDisalu	hut	noun		home	ರಸ್ತೆ ಪಕ್ಕ ಒಂದು ಗುಡಿಸಲು ಇದೆ.	There is a hut beside the road.
+3182	ಆಡಿಟ್	aaDiT	audit	noun		work	ಈ ತಿಂಗಳು ಆಡಿಟ್ ಇದೆ.	There is an audit this month.
+3183	ಫ್ರೇಮ್	phrem	frame	noun		home	ಫೋಟೋಗೆ ಫ್ರೇಮ್ ಹಾಕಿಸಿ.	Get the photo framed.
+3184	ಉಪಾಹಾರ	upaahaara	breakfast, tiffin	noun	ತಿಂಡಿ	food	ಉಪಾಹಾರಕ್ಕೆ ಏನಿದೆ?	What is there for breakfast?
+3185	ಜಾಯಿಂಟ್	jaayinT	joint (of body or pipe)	noun		body	ನನಗೆ ಜಾಯಿಂಟ್ ನೋವು ಇದೆ.	I have joint pain.
+3186	ಹತ್ತೊಂಬತ್ತು	hattombattu	nineteen	num		numbers	ಅವಳಿಗೆ ಹತ್ತೊಂಬತ್ತು ವರ್ಷ.	She is nineteen years old.
+3187	ಸೀಕ್ರೆಟ್	siikreT	secret	noun		describing	ಇದು ಸೀಕ್ರೆಟ್, ಯಾರಿಗೂ ಹೇಳಬೇಡ.	This is a secret, don't tell anyone.
+3188	ಅಹಂಕಾರ	ahankaara	pride, arrogance	noun		feelings	ಅವನಿಗೆ ಅಹಂಕಾರ ಜಾಸ್ತಿ.	He has too much arrogance.
+3189	ಗೋಡಂಬಿ	goDambi	cashew nut	noun		food	ಪಾಯಸಕ್ಕೆ ಗೋಡಂಬಿ ಹಾಕಿ.	Put cashew nuts in the payasa.
+3190	ಕ್ಲೀನ್	kliin	clean	adj		describing	ರೂಮ್ ಕ್ಲೀನ್ ಆಗಿದೆ.	The room is clean.
+3191	ಫ್ರೆಂಡ್ಸ್	phrenDs	friends	noun		people	ನನ್ನ ಫ್ರೆಂಡ್ಸ್ ಮನೆಗೆ ಬರುತ್ತಾರೆ.	My friends are coming home.
+3192	ರಿಸ್ಕ್	risk	risk	noun		work	ಇದರಲ್ಲಿ ರಿಸ್ಕ್ ಜಾಸ್ತಿ.	There is more risk in this.
+3193	ಗ್ರೇಡ್	greD	grade	noun		school	ಅವನಿಗೆ ಒಳ್ಳೆಯ ಗ್ರೇಡ್ ಬಂತು.	He got a good grade.
+3194	ಚೀಸ್	chiis	cheese	noun		food	ಪಿಜ್ಜಾಗೆ ಚೀಸ್ ಜಾಸ್ತಿ ಹಾಕಿ.	Put extra cheese on the pizza.
+3195	ಸಿಗರೇಟ್	sigareT	cigarette	noun		health	ಸಿಗರೇಟ್ ಬಿಡಿ, ಆರೋಗ್ಯಕ್ಕೆ ಕೆಟ್ಟದು.	Quit cigarettes, they are bad for health.
+3196	ಪ್ರಸವ	prasava	childbirth	noun		health	ಪ್ರಸವ ಸುಲಭವಾಗಿ ಆಯಿತು.	The childbirth went easily.
+3197	ಬೇಸಿಕ್	besik	basic	adj		describing	ಇದು ಬೇಸಿಕ್ ಮಾಡೆಲ್.	This is the basic model.
+3198	ಆಫೀಸರ್	aaphisar	officer	noun		work	ಬ್ಯಾಂಕ್ ಆಫೀಸರ್ ಬಂದರು.	The bank officer came.
+3199	ಮಂಡಿ	manDi	knee	noun		body	ನನಗೆ ಮಂಡಿ ನೋವು ಇದೆ.	I have knee pain.
+3200	ಸ್ಟೇಡಿಯಂ	sTeDiyam	stadium	noun		city	ಸ್ಟೇಡಿಯಂನಲ್ಲಿ ಮ್ಯಾಚ್ ಇದೆ.	There is a match at the stadium.
+3201	ವಿಧವೆ	vidhave	widow	noun		people	ಅವರು ವಿಧವೆ.	She is a widow.
+3202	ಪ್ರೈಸ್	prais	price	noun		money	ಇದರ ಪ್ರೈಸ್ ಎಷ್ಟು?	What is the price of this?
+3203	ಎರಡೆರಡು	eraDeraDu	two each, two by two	num		numbers	ಎರಡೆರಡು ಇಡ್ಲಿ ಕೊಡಿ.	Give two idlis each.
+3204	ಹನ್ನೆರಡನೇ	hanneraDane	twelfth	num		numbers	ಮಗ ಹನ್ನೆರಡನೇ ತರಗತಿಯಲ್ಲಿ ಇದ್ದಾನೆ.	My son is in the twelfth class.
+3205	ಎಳ್ಳು	eLLu	sesame	noun		food	ಸಂಕ್ರಾಂತಿಗೆ ಎಳ್ಳು ಬೆಲ್ಲ ಕೊಡುತ್ತೇವೆ.	We give sesame and jaggery at Sankranti.
+3206	ಬ್ಯಾಚ್	byaach	batch	noun		school	ನಾವು ಒಂದೇ ಬ್ಯಾಚ್.	We are in the same batch.
+3207	ಹಾರ್ಮೋನಿಯಂ	haarmoniyam	harmonium	noun		actions	ಅವಳು ಹಾರ್ಮೋನಿಯಂ ನುಡಿಸುತ್ತಾಳೆ.	She plays the harmonium.
+3208	ಖಾತ್ರಿ	khaatri	assurance, certainty	noun		describing	ನನಗೆ ಖಾತ್ರಿ ಇಲ್ಲ.	I am not sure.
+3209	ಸೈಕಾಲಜಿ	saikaalaji	psychology	noun		school	ಅವಳು ಸೈಕಾಲಜಿ ಓದುತ್ತಿದ್ದಾಳೆ.	She is studying psychology.
+3210	ಗ್ರಾಮ್	graam	gram	noun		numbers	ಇನ್ನೂರು ಗ್ರಾಮ್ ಸಕ್ಕರೆ ಕೊಡಿ.	Give me two hundred grams of sugar.
+3211	ಅರಿಶಿನ	arishina	turmeric	noun		food	ಸಾರಿಗೆ ಅರಿಶಿನ ಹಾಕಿ.	Put turmeric in the saaru.
+3212	ನೋಟ್	noT	note, notebook	noun		school	ನನ್ನ ನೋಟ್ ಕೊಡು.	Give me my notes.
+3213	ಪ್ಲೇನ್	plen	plane; plain	noun		travel	ಪ್ಲೇನ್ ಒಂದು ಗಂಟೆ ತಡ.	The plane is an hour late.
+3214	ಬಾಟಲ್	baTal	bottle	noun		home	ಒಂದು ಬಾಟಲ್ ನೀರು ಕೊಡಿ.	Give me a bottle of water.
+3215	ಹನ್ನೊಂದನೇ	hannondane	eleventh	num		numbers	ಅವನು ಹನ್ನೊಂದನೇ ಮಹಡಿಯಲ್ಲಿ ಇರುತ್ತಾನೆ.	He lives on the eleventh floor.
+3216	ಕುಂಬಳಕಾಯಿ	kumbaLakaayi	pumpkin	noun		food	ಕುಂಬಳಕಾಯಿ ಸಾಂಬಾರ್ ಮಾಡಿದ್ದೇನೆ.	I made pumpkin sambar.
+3217	ಚೈನ್	chain	chain	noun		home	ಬೈಕಿನ ಚೈನ್ ಲೂಸ್ ಆಗಿದೆ.	The bike's chain is loose.
+3218	ಫೈನಾನ್ಸ್	phainaans	finance	noun		money	ಅವನು ಫೈನಾನ್ಸ್ ಕಂಪನಿಯಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ.	He works in a finance company.
+3219	ಪ್ರೀಮಿಯಂ	priimiyam	premium (insurance)	noun		money	ಇನ್ಶೂರೆನ್ಸ್ ಪ್ರೀಮಿಯಂ ಕಟ್ಟಬೇಕು.	I have to pay the insurance premium.
+3220	ಟ್ಯಾಂಕರ್	TyaanKar	water tanker	noun		city	ನಮ್ಮ ಏರಿಯಾಗೆ ಟ್ಯಾಂಕರ್ ಬರುತ್ತದೆ.	A tanker comes to our area.
+3221	ಶೀಟ್	shiiT	sheet	noun		home	ಮಂಚಕ್ಕೆ ಹೊಸ ಶೀಟ್ ಹಾಸಿ.	Spread a new sheet on the bed.
+3222	ಥೈರಾಯ್ಡ್	thairaayD	thyroid	noun		health	ಅವಳಿಗೆ ಥೈರಾಯ್ಡ್ ಇದೆ.	She has a thyroid problem.
+3223	ಹದಿನೆಂಟನೇ	hadinenTane	eighteenth	num		numbers	ಇವತ್ತು ಹದಿನೆಂಟನೇ ತಾರೀಖು.	Today is the eighteenth.
+3224	ಕ್ಯಾಪ್	kyaap	cap	noun		home	ಬಿಸಿಲಿಗೆ ಕ್ಯಾಪ್ ಹಾಕಿಕೊಳ್ಳಿ.	Wear a cap in the sun.
+3225	ಚಿಗುರು	chiguru	sprout, new leaf	noun		nature	ಮರದಲ್ಲಿ ಹೊಸ ಚಿಗುರು ಬಂದಿದೆ.	New shoots have come on the tree.
+3226	ವಾಯ್ಸ್	vaays	voice	noun		tech	ಅವಳಿಗೆ ಒಳ್ಳೆಯ ವಾಯ್ಸ್ ಇದೆ.	She has a good voice.
+3227	ಸ್ಟೈಲ್	sTail	style	noun		describing	ಅವನ ಸ್ಟೈಲ್ ಚೆನ್ನಾಗಿದೆ.	His style is good.
+3228	ಶಾಲು	shaalu	shawl, stole	noun		home	ಚಳಿಗೆ ಶಾಲು ಹೊದ್ದುಕೊಂಡೆ.	I wrapped a shawl against the cold.
+3229	ಡ್ರೈವರ್	Draivar	driver	noun		work	ಡ್ರೈವರ್ ಬಂದಿಲ್ಲ.	The driver hasn't come.
+3230	ಕಾಪಿ	kaapi	coffee	noun		food	ಒಂದು ಕಾಪಿ ಕೊಡಿ.	Give me a coffee.
+3231	ರಿಪೋರ್ಟ್	ripoorT	report	noun		work	ರಿಪೋರ್ಟ್ ಇನ್ನೂ ಬಂದಿಲ್ಲ.	The report hasn't come yet.
+3232	ಸ್ಟಾಪ್	sTaap	stop (bus stop)	noun		travel	ಮುಂದಿನ ಸ್ಟಾಪ್‌ನಲ್ಲಿ ಇಳಿಯಿರಿ.	Get off at the next stop.
+3233	ಶುಗರ್	shugar	sugar; diabetes	noun		health	ಅಪ್ಪನಿಗೆ ಶುಗರ್ ಇದೆ.	Father has diabetes.
+3234	ನಿಜವಾಗಲೂ	nijavaagalu	really, truly	adv	ನಿಜವಾಗ್ಲೂ	describing	ನಿಜವಾಗಲೂ ಹೌದಾ?	Is it really so?
+3235	ಶಿಫ್ಟ್	shiphT	shift	noun		work	ಇವತ್ತು ನನಗೆ ನೈಟ್ ಶಿಫ್ಟ್.	I have the night shift today.
+3236	ವಾಕರಿಕೆ	vaakarike	nausea	noun		health	ಬಸ್‌ನಲ್ಲಿ ನನಗೆ ವಾಕರಿಕೆ ಬರುತ್ತದೆ.	I feel nauseous in buses.
+3237	ಸಡಿಲ	saDila	loose	adj		describing	ಈ ಅಂಗಿ ಸಡಿಲ ಆಗಿದೆ.	This shirt is loose.
+3238	ಬೆಚ್ಚಗೆ	beccage	warmly, cosily	adv		weather	ಮಗುವನ್ನು ಬೆಚ್ಚಗೆ ಹೊದಿಸಿ.	Cover the child warmly.
+3239	ಬೇಕರಿ	bekari	bakery	noun		city	ಬೇಕರಿಯಲ್ಲಿ ಬ್ರೆಡ್ ಸಿಗುತ್ತದೆ.	You get bread at the bakery.
+3240	ಹದಿನೇಳನೇ	hadinelane	seventeenth	num		numbers	ಅವನ ಹುಟ್ಟುಹಬ್ಬ ಹದಿನೇಳನೇ ತಾರೀಖು.	His birthday is on the seventeenth.
+3241	ಮಾನಿಟರ್	maaniTar	monitor	noun		tech	ಮಾನಿಟರ್ ಆನ್ ಆಗುತ್ತಿಲ್ಲ.	The monitor is not switching on.
+3242	ಟೆಂಟ್	TenT	tent	noun		travel	ನಾವು ಟೆಂಟ್ ಹಾಕಿದೆವು.	We pitched a tent.
+3243	ಮಿಲಿಮೀಟರ್	milimiiTar	millimetre	noun		numbers	ಇದು ಐದು ಮಿಲಿಮೀಟರ್ ದಪ್ಪ.	This is five millimetres thick.
+3244	ಮಂಜುಗಡ್ಡೆ	manjugaDDe	ice, block of ice	noun		weather	ಜ್ಯೂಸ್‌ಗೆ ಮಂಜುಗಡ್ಡೆ ಹಾಕಿ.	Put ice in the juice.
+3245	ಫಾರ್ವರ್ಡ್	phaarvarD	forward (a message)	verb		tech	ಈ ಮೆಸೇಜ್ ಫಾರ್ವರ್ಡ್ ಮಾಡಿ.	Forward this message.
+3246	ಸಂಡೇ	sanDe	Sunday	noun		time	ಸಂಡೇ ರಜೆ.	Sunday is a holiday.
+3247	ಕೋವಿಡ್	kovid	Covid	noun		health	ಕೋವಿಡ್ ಸಮಯದಲ್ಲಿ ಎಲ್ಲಾ ಬಂದ್ ಆಗಿತ್ತು.	Everything was shut during Covid.
+3248	ಎಂಟ್ರಿ	enTri	entry	noun		city	ಇಲ್ಲಿ ಎಂಟ್ರಿ ಇಲ್ಲ.	There is no entry here.
+3249	ಕಾರಿಡಾರ್	kaariDaar	corridor	noun		home	ಕಾರಿಡಾರ್‌ನಲ್ಲಿ ಲೈಟ್ ಇಲ್ಲ.	There is no light in the corridor.
+3250	ಡೇಟ್	DeT	date	noun		time	ಮದುವೆಯ ಡೇಟ್ ಫಿಕ್ಸ್ ಆಯಿತು.	The wedding date is fixed.
+3251	ಮಾರ್ಬಲ್	maarbal	marble	noun		home	ಮನೆಗೆ ಮಾರ್ಬಲ್ ಹಾಕಿಸಿದ್ದೇವೆ.	We have had marble laid in the house.
+3252	ಸ್ವಚ್ಛತೆ	svachchate	cleanliness	noun		city	ನಮ್ಮ ಬೀದಿಯಲ್ಲಿ ಸ್ವಚ್ಛತೆ ಚೆನ್ನಾಗಿದೆ.	Cleanliness is good on our street.
+3253	ಡೋರ್	Dor	door	noun		home	ಡೋರ್ ಲಾಕ್ ಮಾಡಿ.	Lock the door.
+3254	ಸ್ವೀಟ್	sviiT	sweet (dish)	noun		food	ಹಬ್ಬಕ್ಕೆ ಸ್ವೀಟ್ ತಂದಿದ್ದೇನೆ.	I have brought sweets for the festival.
+3255	ಗಂಜಿ	ganji	rice gruel, porridge	noun		food	ಜ್ವರ ಇದ್ದಾಗ ಗಂಜಿ ಕುಡಿ.	Drink gruel when you have a fever.
+3256	ಹಿಂಡು	hinDu	herd, flock	noun		nature	ರಸ್ತೆಯಲ್ಲಿ ಕುರಿಗಳ ಹಿಂಡು ಹೋಯಿತು.	A flock of sheep went along the road.
+3257	ಸ್ಟ್ರೈಕ್	sTraik	strike	noun		news	ನಾಳೆ ಬಸ್ ಸ್ಟ್ರೈಕ್ ಇದೆ.	There is a bus strike tomorrow.
+3258	ಸ್ಟೀಮ್	sTiim	steam	noun		food	ಇಡ್ಲಿಗೆ ಸ್ಟೀಮ್ ಬೇಕು.	Idli needs steam.
+3259	ತಿಥಿ	tithi	lunar day; death anniversary rite	noun		time	ಇವತ್ತು ಅಜ್ಜನ ತಿಥಿ.	Today is grandfather's death-anniversary rite.
+3260	ಅಮಾವಾಸ್ಯೆ	amaavaasye	new moon day	noun		time	ಅಮಾವಾಸ್ಯೆಯ ದಿನ ಕತ್ತಲೆ.	It is dark on the new moon day.
+3261	ಕೇರ್	ker	care	noun		actions	ಟೇಕ್ ಕೇರ್!	Take care!
+3262	ವರದಿಗಾರ	varadigaara	reporter	noun		work	ವರದಿಗಾರ ಸ್ಥಳಕ್ಕೆ ಬಂದರು.	The reporter came to the spot.
+3263	ಟೈಂ	Taim	time	noun		time	ಈಗ ಟೈಂ ಎಷ್ಟು?	What time is it now?
+3264	ಡೈರೆಕ್ಟ್	Dairekt	direct	adj		travel	ಡೈರೆಕ್ಟ್ ಬಸ್ ಇದೆಯಾ?	Is there a direct bus?
+3265	ಪೈಪ್	paip	pipe	noun		home	ಪೈಪ್ ಒಡೆದಿದೆ.	The pipe has burst.
+3266	ಒರಿಜಿನಲ್	orijinal	original	adj		describing	ಇದು ಒರಿಜಿನಲ್ ಅಲ್ಲ.	This is not original.
+3267	ಕಿಚನ್	kichan	kitchen	noun		home	ಕಿಚನ್‌ನಲ್ಲಿ ಅಮ್ಮ ಇದ್ದಾರೆ.	Mother is in the kitchen.
+3268	ಸರ್ಟಿಫಿಕೇಟ್	sarTiphikeT	certificate	noun		work	ಸರ್ಟಿಫಿಕೇಟ್ ತರಲು ಮರೆತೆ.	I forgot to bring the certificate.
+3269	ಕ್ವಾಲಿಟಿ	kvaaliTi	quality	noun		describing	ಈ ಬಟ್ಟೆಯ ಕ್ವಾಲಿಟಿ ಚೆನ್ನಾಗಿದೆ.	The quality of this cloth is good.
+3270	ಪೇಂಟಿಂಗ್	peinTing	painting	noun		home	ಮನೆಗೆ ಪೇಂಟಿಂಗ್ ನಡೆಯುತ್ತಿದೆ.	The house is being painted.
+3271	ಸ್ಟ್ಯಾಂಡ್	sTyaanD	stand; bus stand	noun		travel	ಬಸ್ ಸ್ಟ್ಯಾಂಡ್ ಎಲ್ಲಿದೆ?	Where is the bus stand?
+3272	ಭಾವುಕ	bhaavuka	emotional	adj		feelings	ಅವಳು ತುಂಬಾ ಭಾವುಕ ವ್ಯಕ್ತಿ.	She is a very emotional person.
+3273	ಮ್ಯಾನೇಜ್	myaanej	manage	verb		work	ನಾನು ಹೇಗೋ ಮ್ಯಾನೇಜ್ ಮಾಡುತ್ತೇನೆ.	I will manage somehow.
+3274	ಆಯುಷ್ಯ	aayushya	lifespan, life	noun		health	ದೇವರು ನಿಮಗೆ ಒಳ್ಳೆಯ ಆಯುಷ್ಯ ಕೊಡಲಿ.	May God give you a long life.
+3275	ಟ್ರೈನಿಂಗ್	Trainning	training	noun		work	ಹೊಸ ಕೆಲಸಕ್ಕೆ ಟ್ರೈನಿಂಗ್ ಇದೆ.	There is training for the new job.
+3276	ಚಾರ್ಟ್	chaarT	chart	noun		school	ಗೋಡೆಗೆ ಚಾರ್ಟ್ ಹಚ್ಚಿ.	Stick the chart on the wall.
+3277	ಶಾಯಿ	shaayi	ink	noun		school	ಪೆನ್ನಿನಲ್ಲಿ ಶಾಯಿ ಇಲ್ಲ.	There is no ink in the pen.
+3278	ಹೆಬ್ಬೆರಳು	hebberalu	thumb	noun		body	ಹೆಬ್ಬೆರಳಿನ ಗುರುತು ಹಾಕಿ.	Put your thumbprint.
+3279	ಹ್ಯಾಪಿ	hyaapi	happy	adj		feelings	ಹ್ಯಾಪಿ ಬರ್ತ್‌ಡೇ!	Happy birthday!
+3280	ರೋಚಕ	rochaka	thrilling	adj		describing	ಆ ಸಿನಿಮಾ ತುಂಬಾ ರೋಚಕವಾಗಿತ್ತು.	That film was very thrilling.
+3281	ಮುಷ್ಟಿ	mushTi	fist, handful	noun		body	ಒಂದು ಮುಷ್ಟಿ ಅಕ್ಕಿ ಹಾಕಿ.	Add a handful of rice.
+3282	ಅಪಮಾನ	apamaana	insult, humiliation	noun		feelings	ಎಲ್ಲರ ಮುಂದೆ ಅಪಮಾನ ಆಯಿತು.	I was humiliated in front of everyone.
+3283	ಫಿಲ್ಟರ್	philTar	filter	noun		home	ಫಿಲ್ಟರ್ ನೀರು ಕುಡಿಯಿರಿ.	Drink filtered water.
+3284	ಟೆಕ್ನಿಕಲ್	TeknikaL	technical	adj		work	ಇದು ಟೆಕ್ನಿಕಲ್ ಪ್ರಾಬ್ಲಮ್.	This is a technical problem.
+3285	ತೋರಣ	toraNa	door garland	noun		home	ಹಬ್ಬಕ್ಕೆ ಬಾಗಿಲಿಗೆ ತೋರಣ ಕಟ್ಟಿದೆವು.	We tied a garland on the door for the festival.
+3286	ಚರಂಡಿ	charanDi	drain, gutter	noun		city	ಚರಂಡಿ ಕಟ್ಟಿಕೊಂಡಿದೆ.	The drain is blocked.
+3287	ಡೆವಲಪರ್	Devalapar	developer	noun		work	ಅವನು ಸಾಫ್ಟ್‌ವೇರ್ ಡೆವಲಪರ್.	He is a software developer.
+3288	ಸ್ಲಾಟ್	slaaT	slot	noun		time	ನಾಳೆಗೆ ಒಂದು ಸ್ಲಾಟ್ ಇದೆಯಾ?	Is there a slot for tomorrow?
+3289	ಸೇಫ್ಟಿ	sephTi	safety	noun		describing	ಮಕ್ಕಳ ಸೇಫ್ಟಿ ಮುಖ್ಯ.	Children's safety is important.
+3290	ಚಾಲೆಂಜ್	chaalenj	challenge	noun		actions	ಇದು ದೊಡ್ಡ ಚಾಲೆಂಜ್.	This is a big challenge.
+3291	ಡಾಕ್ಯುಮೆಂಟ್	DaakyumenT	document	noun		work	ಎಲ್ಲಾ ಡಾಕ್ಯುಮೆಂಟ್ ತನ್ನಿ.	Bring all the documents.
+3292	ಪೋರ್ಟಲ್	portal	portal	noun		tech	ಈ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ.	Apply on this portal.
+3293	ಸೆಕ್ಯೂರಿಟಿ	sekyuuriTi	security (guard)	noun		work	ಸೆಕ್ಯೂರಿಟಿ ಗೇಟ್ ಹತ್ತಿರ ಇದ್ದಾರೆ.	The security guard is near the gate.
+3294	ಜಲ್ಲಿ	jalli	gravel, crushed stone	noun		home	ರಸ್ತೆಗೆ ಜಲ್ಲಿ ಹಾಕಿದ್ದಾರೆ.	They have laid gravel on the road.
+3295	ಬೋನಸ್	bonas	bonus	noun		money	ದೀಪಾವಳಿಗೆ ಬೋನಸ್ ಬಂತು.	The bonus came for Deepavali.
+3296	ಇಪ್ಪತ್ತೊಂದು	ippattondu	twenty-one	num		numbers	ಇಪ್ಪತ್ತೊಂದು ರೂಪಾಯಿ ಆಯಿತು.	It came to twenty-one rupees.
+3297	ಬಂದ್	band	shutdown, closed	noun		news	ನಾಳೆ ಬೆಂಗಳೂರು ಬಂದ್.	Bengaluru is shut down tomorrow.
+3298	ಕೋಟಾ	koTaa	quota	noun		work	ಇದು ಎಸ್‌ಸಿ ಕೋಟಾ ಸೀಟ್.	This is a quota seat.
+3299	ಸ್ಟೇ	sTe	stay	noun		travel	ನಮಗೆ ಹೋಟೆಲ್ ಸ್ಟೇ ಬುಕ್ ಆಗಿದೆ.	Our hotel stay is booked.
+3300	ಜಾಲಿ	jaali	fun, jolly	adj		feelings	ನಾವು ಜಾಲಿಯಾಗಿ ಸುತ್ತಾಡಿದೆವು.	We roamed around having fun.
+3301	ಮೊಮ್ಮಕ್ಕಳು	mommakkaLu	grandchildren	noun		family	ಅಜ್ಜಿಗೆ ಮೊಮ್ಮಕ್ಕಳು ಅಂದರೆ ಪ್ರಾಣ.	Grandmother adores her grandchildren.
+3302	ಕೊಳೆ	koLe	dirt	noun		home	ಬಟ್ಟೆಯಲ್ಲಿ ತುಂಬಾ ಕೊಳೆ ಇದೆ.	There is a lot of dirt in the clothes.
+3303	ಹೆದರಿಕೆ	hedarike	fear	noun		feelings	ನನಗೆ ಕತ್ತಲೆಯ ಹೆದರಿಕೆ.	I am afraid of the dark.
+3304	ಉದ್ಘಾಟನೆ	udghaaTane	inauguration	noun		news	ನಾಳೆ ಅಂಗಡಿಯ ಉದ್ಘಾಟನೆ.	The shop's inauguration is tomorrow.
+3305	ಬುತ್ತಿ	butti	packed lunch	noun		food	ಅವನು ಬುತ್ತಿ ತಂದಿದ್ದಾನೆ.	He has brought a packed lunch.
+3306	ಆಂಗಲ್	aangal	angle	noun		describing	ಈ ಆಂಗಲ್‌ನಿಂದ ಫೋಟೋ ಚೆನ್ನಾಗಿ ಬರುತ್ತದೆ.	The photo comes out well from this angle.
+3307	ಬೋಲ್ಟ್	bolT	bolt	noun		home	ಬೋಲ್ಟ್ ಟೈಟ್ ಮಾಡಿ.	Tighten the bolt.
+3308	ದ್ವಿಚಕ್ರ	dvichakra	two-wheeler	noun		travel	ದ್ವಿಚಕ್ರ ವಾಹನ ಇಲ್ಲಿ ನಿಲ್ಲಿಸಿ.	Park two-wheelers here.
+3309	ಕಮರ್ಷಿಯಲ್	kamarshiyal	commercial	adj		work	ಇದು ಕಮರ್ಷಿಯಲ್ ಕಟ್ಟಡ.	This is a commercial building.
+3310	ರಿಟರ್ನ್	riTarn	return	noun		travel	ರಿಟರ್ನ್ ಟಿಕೆಟ್ ಇದೆಯಾ?	Do you have a return ticket?
+3311	ಏರುಪೇರು	erupeeru	fluctuation, ups and downs	noun		describing	ಬೆಲೆಯಲ್ಲಿ ಏರುಪೇರು ಇದೆ.	There are ups and downs in the price.
+3312	ಮಣೆ	maNe	low wooden seat	noun		home	ಮಣೆ ಹಾಕಿ ಕೂತರು.	They set a low seat and sat down.
+3313	ಒಬ್ಬೊಬ್ಬ	obbobba	one each	pron		grammar-words	ಒಬ್ಬೊಬ್ಬರಿಗೆ ಒಂದೊಂದು ಲಡ್ಡು ಕೊಡಿ.	Give each person one laddu.
+3314	ಹಾ	haa	yes, oh (reply)	interj		grammar-words	ಹಾ, ಬರುತ್ತೇನೆ.	Yes, I'm coming.
+3315	ಕೋಣ	koNa	male buffalo	noun		nature	ಹೊಲದಲ್ಲಿ ಕೋಣ ಇದೆ.	There is a buffalo in the field.
+3316	ಟ್ಯಾಕ್ಸ್	TyaaKs	tax	noun		money	ಈ ವರ್ಷ ಟ್ಯಾಕ್ಸ್ ಕಟ್ಟಬೇಕು.	I have to pay tax this year.
+3317	ಉಪಕಾರ	upakaara	favour, help	noun		actions	ನೀವು ಮಾಡಿದ ಉಪಕಾರ ಮರೆಯಲ್ಲ.	I won't forget the favour you did.
+3318	ಮುಚ್ಚಳ	muchchaLa	lid	noun		home	ಪಾತ್ರೆಗೆ ಮುಚ್ಚಳ ಮುಚ್ಚಿ.	Put the lid on the pot.
+3319	ಓಡಾಟ	oDaaTa	running around, commuting	noun		travel	ದಿನಾ ಆಫೀಸ್‌ಗೆ ಓಡಾಟ ತುಂಬಾ.	There is a lot of commuting to the office daily.
+3320	ಬ್ಯಾಲೆನ್ಸ್	byaalens	balance	noun		money	ನನ್ನ ಅಕೌಂಟ್‌ನಲ್ಲಿ ಬ್ಯಾಲೆನ್ಸ್ ಇಲ್ಲ.	There is no balance in my account.
+3321	ಶೆಡ್	sheD	shed	noun		home	ಗಾಡಿ ಶೆಡ್‌ನಲ್ಲಿ ಇದೆ.	The vehicle is in the shed.
+3322	ಬೊಂಬೆ	bombe	doll, puppet	noun		home	ಮಗಳು ಬೊಂಬೆಯ ಜೊತೆ ಆಡುತ್ತಾಳೆ.	My daughter plays with a doll.
+3323	ಬೈಪಾಸ್	baipaas	bypass	noun		travel	ಬೈಪಾಸ್ ರಸ್ತೆಯಲ್ಲಿ ಹೋಗಿ.	Go by the bypass road.
+3324	ಬೆಡ್	beD	bed (hospital, hotel)	noun		health	ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಬೆಡ್ ಖಾಲಿ ಇಲ್ಲ.	No bed is free in the hospital.
+3325	ಕಾಮಾಲೆ	kaamaale	jaundice	noun		health	ಮಗುವಿಗೆ ಕಾಮಾಲೆ ಆಗಿದೆ.	The baby has jaundice.
+3326	ಶುದ್ಧಿ	shuddhi	cleanliness, purity	noun		describing	ಮನೆಯ ಶುದ್ಧಿ ಮಾಡಿ.	Clean up the house.
+3327	ಸ್ಟಾಫ್	sTaaph	staff	noun		work	ಸ್ಟಾಫ್ ಎಲ್ಲಾ ಬಂದಿದ್ದಾರೆ.	All the staff have come.
+3328	ಫಿಟ್	phiT	fit	adj		health	ಅವನು ತುಂಬಾ ಫಿಟ್ ಆಗಿದ್ದಾನೆ.	He is very fit.
+3329	ರವೆ	rave	semolina	noun		food	ರವೆ ಇಡ್ಲಿ ಮಾಡೋಣ.	Let's make rava idli.
+3330	ಚಿಟಿಕೆ	chiTike	pinch	noun		food	ಒಂದು ಚಿಟಿಕೆ ಉಪ್ಪು ಹಾಕಿ.	Add a pinch of salt.
+3331	ಅಚ್ಚುಕಟ್ಟು	achchukaTTu	neat, tidy	adj		describing	ಅವಳ ಮನೆ ತುಂಬಾ ಅಚ್ಚುಕಟ್ಟು.	Her house is very tidy.
+3332	ವ್ರತ	vrata	religious vow, fast	noun		time	ಅಮ್ಮ ಇವತ್ತು ವ್ರತ ಮಾಡುತ್ತಿದ್ದಾರೆ.	Mother is observing a vow today.
+3333	ಸೀಟ್	siiT	seat	noun		travel	ಬಸ್‌ನಲ್ಲಿ ಸೀಟ್ ಸಿಕ್ಕಿತು.	I got a seat in the bus.
+3334	ಶೂಟ್	shuuT	shoot (film)	noun		news	ಇಲ್ಲಿ ಸಿನಿಮಾ ಶೂಟ್ ನಡೆಯುತ್ತಿದೆ.	A film shoot is going on here.
+3335	ಏಣಿ	eNi	ladder	noun		home	ಏಣಿ ತಂದು ಕೊಡಿ.	Bring the ladder.
+3336	ಸಿಗಡಿ	sigaDi	prawn	noun		food	ಸಿಗಡಿ ಫ್ರೈ ತುಂಬಾ ರುಚಿ.	Prawn fry is very tasty.
+3337	ಗಂಟೆಗಟ್ಟಲೆ	ganTegaTTale	for hours	adv		time	ಅವನು ಗಂಟೆಗಟ್ಟಲೆ ಮಾತಾಡುತ್ತಾನೆ.	He talks for hours.
+3338	ಬೋಳು	bolu	bald	adj		body	ಅವರ ತಲೆ ಬೋಳು.	His head is bald.
+3339	ಸ್ಪೆಷಲ್	speshal	special	adj		describing	ಇವತ್ತು ಸ್ಪೆಷಲ್ ಊಟ ಇದೆ.	There is a special meal today.
+3340	ಪ್ಲಾನ್	plaan	plan	noun		actions	ನಾಳೆ ನಿಮ್ಮ ಪ್ಲಾನ್ ಏನು?	What is your plan tomorrow?
+3341	ಕರೆಂಟ್	karenT	electricity, power	noun		home	ಕರೆಂಟ್ ಹೋಯಿತು.	The power went.
+3342	ಆಮಂತ್ರಣ	aamantraNa	invitation	noun		time	ಮದುವೆಯ ಆಮಂತ್ರಣ ಬಂದಿದೆ.	The wedding invitation has come.
+3343	ಸ್ಟೇಟಸ್	sTeTas	status	noun		tech	ನಿನ್ನ ವಾಟ್ಸಾಪ್ ಸ್ಟೇಟಸ್ ನೋಡಿದೆ.	I saw your WhatsApp status.
+3344	ಮಷೀನ್	masheen	machine	noun		home	ವಾಶಿಂಗ್ ಮಷೀನ್ ಕೆಟ್ಟಿದೆ.	The washing machine is broken.
+3345	ಲೆಟರ್	leTar	letter	noun		work	ಬ್ಯಾಂಕಿನಿಂದ ಲೆಟರ್ ಬಂದಿದೆ.	A letter has come from the bank.
+3346	ಬ್ಲೌಸ್	blaus	blouse	noun		home	ಸೀರೆಗೆ ಬ್ಲೌಸ್ ಹೊಲಿಸಬೇಕು.	The saree needs a blouse stitched.
+3347	ಅಟ್ಯಾಕ್	aTyaak	attack (as in heart attack)	noun		health	ಅವರಿಗೆ ಹಾರ್ಟ್ ಅಟ್ಯಾಕ್ ಆಯಿತು.	He had a heart attack.
+3348	ವಾಕಿಂಗ್	vaaking	walking	noun		actions	ಬೆಳಿಗ್ಗೆ ವಾಕಿಂಗ್ ಹೋಗುತ್ತೇನೆ.	I go walking in the morning.
+3349	ಕೊಲೆಸ್ಟ್ರಾಲ್	kolesTraal	cholesterol	noun		health	ಅವರಿಗೆ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಜಾಸ್ತಿ.	His cholesterol is high.
+3350	ನಾರ್ಮಲ್	naarmal	normal	adj		describing	ರಿಪೋರ್ಟ್ ನಾರ್ಮಲ್ ಇದೆ.	The report is normal.
+3351	ಕಲೆಕ್ಷನ್	kalekshan	collection	noun		money	ಇವತ್ತು ಕಲೆಕ್ಷನ್ ಚೆನ್ನಾಗಿತ್ತು.	Today's collection was good.
+3352	ಲೀಸ್	liis	lease	noun		home	ಮನೆ ಲೀಸ್‌ಗೆ ಸಿಗುತ್ತದೆ.	The house is available on lease.
+3353	ನೋಡೋಣ	noDoNa	let's see	verb		grammar-words	ನಾಳೆ ಏನಾಗುತ್ತೋ ನೋಡೋಣ.	Let's see what happens tomorrow.
+3354	ಫಾಲೋ	phaalo	follow	verb		tech	ನನ್ನನ್ನು ಇನ್‌ಸ್ಟಾಗ್ರಾಂನಲ್ಲಿ ಫಾಲೋ ಮಾಡಿ.	Follow me on Instagram.
+3355	ಕಾಗುಣಿತ	kaaguNita	spelling	noun		school	ಮಗನ ಕಾಗುಣಿತ ಚೆನ್ನಾಗಿದೆ.	My son's spelling is good.
+3356	ನೇಗಿಲು	negilu	plough	noun		nature	ರೈತ ನೇಗಿಲು ಹಿಡಿದಿದ್ದಾನೆ.	The farmer is holding a plough.
+3357	ಹೋಗಲಿ	hogali	never mind, let it go	interj		grammar-words	ಹೋಗಲಿ ಬಿಡಿ, ಪರವಾಗಿಲ್ಲ.	Never mind, it's okay.
+3358	ಸ್ಪೀಡ್	spiiD	speed	noun		travel	ಬೈಕ್ ತುಂಬಾ ಸ್ಪೀಡ್ ಆಗಿ ಹೋಯಿತು.	The bike went very fast.
+3359	ಜೂಮ್	juum	Zoom (video call)	noun		tech	ಇವತ್ತು ಜೂಮ್ ಮೀಟಿಂಗ್ ಇದೆ.	There is a Zoom meeting today.
+3360	ಮೆರಿಟ್	meriT	merit	noun		school	ಅವನಿಗೆ ಮೆರಿಟ್ ಸೀಟ್ ಸಿಕ್ಕಿತು.	He got a merit seat.
+3361	ಹಾಸ್ಟೆಲ್	haasTel	hostel	noun		school	ಮಗಳು ಹಾಸ್ಟೆಲ್‌ನಲ್ಲಿ ಇದ್ದಾಳೆ.	My daughter lives in a hostel.
+3362	ಇಪ್ಪತ್ತನಾಲ್ಕು	ippatnaalku	twenty-four	num		numbers	ಇಪ್ಪತ್ತನಾಲ್ಕು ಗಂಟೆ ತೆರೆದಿರುತ್ತದೆ.	It stays open twenty-four hours.
+3363	ನಡುಕ	naduka	trembling, shivering	noun		health	ಜ್ವರದಿಂದ ನಡುಕ ಬರುತ್ತಿದೆ.	I am shivering with fever.
+3364	ಉರುವಲು	uruvalu	firewood, fuel	noun		home	ಹಳ್ಳಿಯಲ್ಲಿ ಉರುವಲು ಬಳಸುತ್ತಾರೆ.	In the village they use firewood.
+3365	ಗಲಾಟೆ	galaaTe	commotion, fight	noun		actions	ರಸ್ತೆಯಲ್ಲಿ ಗಲಾಟೆ ಆಯಿತು.	There was a commotion on the road.
+3366	ಟೋಟಲ್	ToTal	total	noun		money	ಟೋಟಲ್ ಎಷ್ಟು ಆಯಿತು?	What is the total?
+3367	ಕ್ಲೈಂಟ್	klaynT	client	noun		work	ಕ್ಲೈಂಟ್ ಇವತ್ತು ಬರುತ್ತಾರೆ.	The client is coming today.
+3368	ನೋಟೀಸ್	noTiis	notice	noun		work	ಮನೆ ಖಾಲಿ ಮಾಡಲು ನೋಟೀಸ್ ಬಂತು.	A notice came to vacate the house.
+3369	ಡೀಲ್	Diil	deal	noun		money	ಡೀಲ್ ಫೈನಲ್ ಆಯಿತು.	The deal was finalised.
+3370	ನೂರೈವತ್ತು	nooraivattu	one hundred fifty	num		numbers	ನೂರೈವತ್ತು ರೂಪಾಯಿ ಕೊಡಿ.	Give one hundred fifty rupees.
+3371	ದಿನಸಿ	dinasi	groceries	noun		food	ತಿಂಗಳ ದಿನಸಿ ತಂದೆ.	I bought the month's groceries.
+3372	ರಿಜಿಸ್ಟರ್	rijisTar	register	noun		work	ಇಲ್ಲಿ ರಿಜಿಸ್ಟರ್‌ನಲ್ಲಿ ಹೆಸರು ಬರೆಯಿರಿ.	Write your name in the register here.
+3373	ಕ್ಲಿಯರ್	kliyar	clear	adj		describing	ಈ ಫೋಟೋ ಕ್ಲಿಯರ್ ಇಲ್ಲ.	This photo is not clear.
+3374	ಬ್ರೋಕರ್	brokar	broker	noun		work	ಮನೆಗೆ ಬ್ರೋಕರ್ ಹುಡುಕುತ್ತಿದ್ದೇವೆ.	We are looking for a broker for a house.
+3375	ಪೇಪರ್ಸ್	pepars	papers, documents	noun		work	ಎಲ್ಲಾ ಪೇಪರ್ಸ್ ರೆಡಿ ಇದೆ.	All the papers are ready.
+3376	ರಶ್	rash	rush, crowd	noun		city	ಇವತ್ತು ಬಸ್‌ನಲ್ಲಿ ತುಂಬಾ ರಶ್.	There is a big rush on the bus today.
+3377	ಯೂನಿಟ್	yuuniT	unit	noun		money	ಈ ತಿಂಗಳು ಇನ್ನೂರು ಯೂನಿಟ್ ಕರೆಂಟ್ ಖರ್ಚಾಯಿತು.	Two hundred units of power were used this month.
+3378	ಮಸುಕು	masuku	blurry, dim	adj		describing	ನನ್ನ ಕಣ್ಣಿಗೆ ಮಸುಕು ಕಾಣುತ್ತದೆ.	Things look blurry to my eyes.
+3379	ಪಾಸಿಟಿವ್	paasiTiv	positive	adj		describing	ರಿಪೋರ್ಟ್ ಪಾಸಿಟಿವ್ ಬಂತು.	The report came out positive.
+3380	ಬಲೂನ್	balun	balloon	noun		home	ಮಕ್ಕಳಿಗೆ ಬಲೂನ್ ಕೊಡಿಸಿದೆ.	I bought the children balloons.
+3381	ಮಾಸ್ಕ್	maask	mask	noun		health	ಮಾಸ್ಕ್ ಹಾಕಿಕೊಳ್ಳಿ.	Wear a mask.
+3382	ಪಲ್ಸ್	pals	pulse	noun		health	ನರ್ಸ್ ಪಲ್ಸ್ ನೋಡಿದರು.	The nurse checked the pulse.
+3383	ಕ್ಲೋಸ್	klos	close, closed	adj		describing	ಅಂಗಡಿ ಕ್ಲೋಸ್ ಆಗಿದೆ.	The shop is closed.
+3384	ಉಂಡೆ	unDe	ball; round sweet	noun		food	ಅಮ್ಮ ಲಡ್ಡು ಉಂಡೆ ಮಾಡಿದರು.	Mother made laddu balls.
+3385	ಆಯಾಸ	aayaasa	tiredness	noun		health	ತುಂಬಾ ಆಯಾಸ ಆಗಿದೆ.	I am very tired.
+3386	ಜೋಗುಳ	joguLa	lullaby	noun		family	ಅಮ್ಮ ಜೋಗುಳ ಹಾಡಿದರು.	Mother sang a lullaby.
+3387	ಅಕೌಂಟೆಂಟ್	akauNTenT	accountant	noun		work	ಅವರು ನಮ್ಮ ಅಕೌಂಟೆಂಟ್.	He is our accountant.
+3388	ತೊಗರಿ	togari	toor dal, pigeon pea	noun		food	ತೊಗರಿ ಬೇಳೆ ಸಾರು ಮಾಡಿ.	Make toor dal saaru.
+3389	ರೀಲ್	riil	reel (short video)	noun		tech	ಅವಳು ಒಂದು ರೀಲ್ ಮಾಡಿದಳು.	She made a reel.
+3390	ಸರತಿ	sarati	turn, queue	noun		actions	ನಿಮ್ಮ ಸರತಿ ಯಾವಾಗ?	When is your turn?
+3391	ಗದ್ದಲ	gaddala	noise, din	noun		city	ರಸ್ತೆಯಲ್ಲಿ ತುಂಬಾ ಗದ್ದಲ.	There is a lot of noise on the road.
+3392	ಟ್ರಿಪ್	Trip	trip	noun		travel	ಈ ವಾರ ಗೋವಾ ಟ್ರಿಪ್ ಇದೆ.	There is a Goa trip this week.
+3393	ಹಾಜರಾತಿ	haajaraati	attendance	noun		school	ಮಕ್ಕಳ ಹಾಜರಾತಿ ಕಡಿಮೆ ಇದೆ.	The children's attendance is low.
+3394	ಜರ್ನಿ	jarni	journey	noun		travel	ಜರ್ನಿ ಹೇಗಿತ್ತು?	How was the journey?
+3395	ದಡ	daDa	shore, bank	noun		nature	ನದಿಯ ದಡದಲ್ಲಿ ಕೂತೆವು.	We sat on the river bank.
+3396	ಮಜಾ	majaa	fun, enjoyment	noun		feelings	ನಿನ್ನೆ ತುಂಬಾ ಮಜಾ ಮಾಡಿದೆವು.	We had a lot of fun yesterday.
+3397	ಲ್ಯಾಂಪ್	lyaamp	lamp	noun		home	ಟೇಬಲ್ ಲ್ಯಾಂಪ್ ಹಾಕಿ.	Switch on the table lamp.
+3398	ಮುಗಿಲು	mugilu	sky, heavens	noun		nature	ಮುಗಿಲಲ್ಲಿ ಮೋಡ ಕವಿದಿದೆ.	Clouds have gathered in the sky.
+3399	ಇನ್ಸ್ಪೆಕ್ಟರ್	insapekTar	inspector	noun		work	ಇನ್ಸ್ಪೆಕ್ಟರ್ ಸ್ಟೇಷನ್‌ಗೆ ಬಂದರು.	The inspector came to the station.
+3400	ಎದುರುಗಡೆ	edurugaDe	in front, opposite	adv		city	ಬ್ಯಾಂಕ್ ಎದುರುಗಡೆ ಹೋಟೆಲ್ ಇದೆ.	There is a hotel opposite the bank.
+3401	ದಿನಾ	dinaa	daily, every day	adv		time	ನಾನು ದಿನಾ ವಾಕ್ ಮಾಡುತ್ತೇನೆ.	I walk every day.
+3402	ಜಾಣ	jaaNa	clever	adj		describing	ಅವನ ಮಗಳು ತುಂಬಾ ಜಾಣೆ.	His daughter is very clever.
+3403	ಲಿಸ್ಟ್	lisT	list	noun		actions	ಸಾಮಾನು ಲಿಸ್ಟ್ ಮಾಡಿ.	Make a list of the goods.
+3404	ಐಡಿ	aiDi	ID	noun		work	ನಿಮ್ಮ ಐಡಿ ಕಾರ್ಡ್ ತೋರಿಸಿ.	Show your ID card.
+3405	ತಗಡು	tagaDu	tin sheet	noun		home	ಮನೆಯ ಛಾವಣಿಗೆ ತಗಡು ಹಾಕಿದ್ದಾರೆ.	They have put a tin sheet on the roof.
+3406	ಮಿಕ್ಸ್	miks	mix	verb		food	ಇದನ್ನು ನೀರಿಗೆ ಮಿಕ್ಸ್ ಮಾಡಿ.	Mix this in the water.
+3407	ಸ್ಯಾಂಪಲ್	syaampal	sample	noun		work	ಒಂದು ಸ್ಯಾಂಪಲ್ ಕೊಡಿ.	Give me a sample.
+3408	ಫಾರ್ಮಸಿ	phaarmasi	pharmacy	noun		health	ಫಾರ್ಮಸಿ ರಾತ್ರಿ ತೆರೆದಿರುತ್ತದೆ.	The pharmacy is open at night.
+3409	ಅಡ್ರೆಸ್	aDres	address	noun		city	ನಿಮ್ಮ ಅಡ್ರೆಸ್ ಹೇಳಿ.	Tell me your address.
+3410	ಆಣೆ	aaNe	oath, promise	noun		actions	ದೇವರ ಆಣೆ, ನಾನು ಹೇಳುವುದು ಸತ್ಯ.	I swear by God, what I say is true.
+3411	ಎಡಗಡೆ	eDagaDe	left side	adv		city	ಎಡಗಡೆ ತಿರುಗಿ.	Turn left.
+3412	ಒಬ್ಬಳೇ	obbaLe	alone (she), only one woman	pron		grammar-words	ಅವಳು ಮನೆಯಲ್ಲಿ ಒಬ್ಬಳೇ ಇದ್ದಾಳೆ.	She is alone at home.
+3413	ಝೀರೋ	jhiiro	zero	num		numbers	ಝೀರೋ ಮಾರ್ಕ್ಸ್ ಬಂತು.	He got zero marks.
+3414	ಹದಿನಾಲ್ಕನೇ	hadinaalkane	fourteenth	num		numbers	ಹದಿನಾಲ್ಕನೇ ತಾರೀಖು ರಜೆ.	The fourteenth is a holiday.
+3415	ಮೈಕ್ರೋವೇವ್	maikrovev	microwave	noun		home	ಊಟ ಮೈಕ್ರೋವೇವ್‌ನಲ್ಲಿ ಬಿಸಿ ಮಾಡಿ.	Heat the food in the microwave.
+3416	ಸೈಲೆಂಟ್	sailenT	silent	adj		tech	ಫೋನ್ ಸೈಲೆಂಟ್‌ನಲ್ಲಿ ಇದೆ.	The phone is on silent.
+3417	ಪಿಯುಸಿ	piyusi	PUC (pre-university course)	noun		school	ಮಗಳು ಪಿಯುಸಿ ಓದುತ್ತಿದ್ದಾಳೆ.	My daughter is studying PUC.
+3418	ಸಾಲಗಾರ	saalagaara	debtor	noun		money	ಅವನು ಸಾಲಗಾರ ಆಗಿದ್ದಾನೆ.	He has become a debtor.
+3419	ಬೇವು	bevu	neem	noun		nature	ಅಂಗಳದಲ್ಲಿ ಬೇವಿನ ಮರ ಇದೆ.	There is a neem tree in the yard.
+3420	ಫಾರಂ	phaaram	form; farm	noun		work	ಫಾರಂ ತುಂಬಿ ಕೊಡಿ.	Fill in the form and give it.
+3421	ಕಿಚ್ಚು	kichchu	fire (flame)	noun		nature	ಕಿಚ್ಚು ಹರಡಿತು.	The fire spread.
+3422	ಜನಸಂದಣಿ	janasandaNi	crowd	noun		city	ಹಬ್ಬದಲ್ಲಿ ತುಂಬಾ ಜನಸಂದಣಿ ಇತ್ತು.	There was a big crowd at the festival.
+3423	ಡ್ರೋನ್	Dron	drone	noun		tech	ಮದುವೆಯಲ್ಲಿ ಡ್ರೋನ್ ಕ್ಯಾಮರಾ ಇತ್ತು.	There was a drone camera at the wedding.
+3424	ಬನ್	ban	bun	noun		food	ಒಂದು ಬನ್ ಮತ್ತು ಟೀ ಕೊಡಿ.	Give me a bun and tea.
+3425	ಶೆಲ್ಫ್	shelph	shelf	noun		home	ಪುಸ್ತಕ ಶೆಲ್ಫ್‌ನಲ್ಲಿ ಇಡಿ.	Keep the book on the shelf.
+3426	ಪಟಾಕಿ	paTaaki	firecracker	noun		time	ದೀಪಾವಳಿಗೆ ಮಕ್ಕಳು ಪಟಾಕಿ ಹೊಡೆಯುತ್ತಾರೆ.	Children burst firecrackers at Deepavali.
+3427	ರಿಲೀಸ್	riilis	release	noun		news	ಆ ಸಿನಿಮಾ ಶುಕ್ರವಾರ ರಿಲೀಸ್.	That film releases on Friday.
+3428	ಪ್ರೆಶರ್	presar	pressure; blood pressure	noun		health	ಅಜ್ಜನಿಗೆ ಪ್ರೆಶರ್ ಇದೆ.	Grandfather has blood pressure.
+3429	ಜ್ಯೋತಿಷಿ	jyotishi	astrologer	noun		people	ನಾವು ಜ್ಯೋತಿಷಿಯ ಹತ್ತಿರ ಹೋದೆವು.	We went to an astrologer.
+3430	ಮೆಸೇಜ್	mesej	message	noun		tech	ನಿಮಗೆ ಮೆಸೇಜ್ ಕಳಿಸಿದ್ದೇನೆ.	I have sent you a message.
+3431	ಟೀಚರ್	Tiichar	teacher	noun		school	ನಮ್ಮ ಟೀಚರ್ ತುಂಬಾ ಒಳ್ಳೆಯವರು.	Our teacher is very nice.
+3432	ಪ್ಲಾಟ್	plaaT	plot (of land)	noun		home	ನಾವು ಒಂದು ಪ್ಲಾಟ್ ತೆಗೆದುಕೊಂಡಿದ್ದೇವೆ.	We have bought a plot.
+3433	ಸೇಲ್	sel	sale	noun		money	ಅಂಗಡಿಯಲ್ಲಿ ಸೇಲ್ ನಡೆಯುತ್ತಿದೆ.	There is a sale in the shop.
+3434	ಫೀ	phii	fee	noun		school	ಶಾಲೆಯ ಫೀ ಕಟ್ಟಿದೆ.	I paid the school fee.
+3435	ಅಡ್ವಾನ್ಸ್	aDvaans	advance (payment)	noun		money	ಮನೆಗೆ ಅಡ್ವಾನ್ಸ್ ಕೊಟ್ಟೆವು.	We paid an advance for the house.
+3436	ಸೇಫ್	sef	safe	adj		describing	ಈ ಏರಿಯಾ ಸೇಫ್ ಆಗಿದೆ.	This area is safe.
+3437	ಕಾರ್ನರ್	kaarnar	corner	noun		city	ಕಾರ್ನರ್ ಅಂಗಡಿ ಎದುರು ಇಳಿಸಿ.	Drop me in front of the corner shop.
+3438	ಪ್ರಾಪರ್ಟಿ	praapariTi	property	noun		money	ಅವರ ಹತ್ತಿರ ತುಂಬಾ ಪ್ರಾಪರ್ಟಿ ಇದೆ.	He has a lot of property.
+3439	ಪ್ರೂಫ್	pruuph	proof	noun		work	ಅಡ್ರೆಸ್ ಪ್ರೂಫ್ ತನ್ನಿ.	Bring address proof.
+3440	ರಿಲೀಫ್	riliiph	relief	noun		feelings	ಈಗ ಸ್ವಲ್ಪ ರಿಲೀಫ್ ಆಯಿತು.	I feel a bit of relief now.
+3441	ಹೆಲ್ಪ್	help	help	noun		actions	ನನಗೆ ಸ್ವಲ್ಪ ಹೆಲ್ಪ್ ಬೇಕು.	I need a little help.
+3442	ಶಾಕ್	shaak	shock	noun		feelings	ಸುದ್ದಿ ಕೇಳಿ ಶಾಕ್ ಆಯಿತು.	I was shocked to hear the news.
+3443	ಎಳನೀರು	eLaniiru	tender coconut water	noun		food	ಬಿಸಿಲಿಗೆ ಎಳನೀರು ಕುಡಿಯಿರಿ.	Drink tender coconut in the heat.
+3444	ಸೀರಿಯಲ್	siiriyal	TV serial	noun		news	ಅಮ್ಮ ಸೀರಿಯಲ್ ನೋಡುತ್ತಾರೆ.	Mother watches TV serials.
+3445	ಗಾಬರಿ	gaabari	panic, alarm	noun		feelings	ಗಾಬರಿ ಆಗಬೇಡಿ.	Don't panic.
+3446	ಹಿಮ್ಮಡಿ	himmaDi	heel	noun		body	ನನ್ನ ಹಿಮ್ಮಡಿ ನೋಯುತ್ತಿದೆ.	My heel hurts.
+3447	ತೊಡೆ	toDe	thigh	noun		body	ಅವನ ತೊಡೆಗೆ ಪೆಟ್ಟಾಯಿತು.	He hurt his thigh.
+3448	ಪರ್ಸನ್	parsan	person	noun		people	ಅವನು ತುಂಬಾ ಒಳ್ಳೆಯ ಪರ್ಸನ್.	He is a very good person.
+3449	ಸಿಂಕ್	sink	sink	noun		home	ಸಿಂಕ್ ಕಟ್ಟಿಕೊಂಡಿದೆ.	The sink is blocked.
+3450	ವಾಲ್ವ್	vaalv	valve	noun		home	ಗ್ಯಾಸ್ ವಾಲ್ವ್ ಕ್ಲೋಸ್ ಮಾಡಿ.	Close the gas valve.
+3451	ತಕ್ಕಡಿ	takkaDi	weighing scale	noun		city	ತಕ್ಕಡಿಯಲ್ಲಿ ತೂಕ ಮಾಡಿ.	Weigh it on the scale.
+3452	ಫ್ರೆಂಡ್	phrenD	friend	noun		people	ಅವನು ನನ್ನ ಫ್ರೆಂಡ್.	He is my friend.
+3453	ಮುಪ್ಪು	muppu	old age	noun		health	ಮುಪ್ಪಿನಲ್ಲಿ ಮಕ್ಕಳೇ ಆಸರೆ.	In old age, children are the support.
+3454	ಬೇಜವಾಬ್ದಾರಿ	bejavaabdaari	irresponsible	adj		describing	ಅವನು ತುಂಬಾ ಬೇಜವಾಬ್ದಾರಿ.	He is very irresponsible.
+3455	ಸ್ಟಾರ್ಟ್	sTaarT	start	verb		actions	ಗಾಡಿ ಸ್ಟಾರ್ಟ್ ಆಗುತ್ತಿಲ್ಲ.	The vehicle is not starting.
+3456	ಮೂರೂವರೆ	muuruvare	three and a half	num		numbers	ಮೂರೂವರೆ ಗಂಟೆಗೆ ಬನ್ನಿ.	Come at half past three.
+3457	ಮುಜುಗರ	mujugara	embarrassment	noun		feelings	ಎಲ್ಲರ ಮುಂದೆ ಮುಜುಗರ ಆಯಿತು.	I felt embarrassed in front of everyone.
+3458	ಸಮಜಾಯಿಷಿ	samajaayishi	explanation, justification	noun		actions	ಅವನು ಏನೋ ಸಮಜಾಯಿಷಿ ಕೊಟ್ಟ.	He gave some explanation.
+3459	ತುತ್ತು	tuttu	morsel, mouthful	noun		food	ಅಮ್ಮ ಮಗುವಿಗೆ ತುತ್ತು ತಿನ್ನಿಸಿದರು.	Mother fed the child a mouthful.
+3460	ಸ್ಟ್ರಾಂಗ್	sTraang	strong	adj		describing	ನನಗೆ ಸ್ಟ್ರಾಂಗ್ ಕಾಫಿ ಇಷ್ಟ.	I like strong coffee.
+3461	ಟೆನ್ಷನ್	Tenshan	tension, worry	noun		feelings	ಟೆನ್ಷನ್ ಮಾಡಿಕೊಳ್ಳಬೇಡಿ.	Don't worry.
+3462	ಮೀಟಿಂಗ್	miiTing	meeting	noun		work	ಹತ್ತು ಗಂಟೆಗೆ ಮೀಟಿಂಗ್ ಇದೆ.	There is a meeting at ten.
+3463	ಪ್ಲಾನಿಂಗ್	plaanning	planning	noun		actions	ಮದುವೆಯ ಪ್ಲಾನಿಂಗ್ ನಡೆಯುತ್ತಿದೆ.	The wedding planning is going on.
+3464	ಪೇಮೆಂಟ್	pementT	payment	noun		money	ಪೇಮೆಂಟ್ ಆಯಿತಾ?	Has the payment been made?
+3465	ಲಾಯರ್	laayar	lawyer	noun		work	ನಾವು ಲಾಯರ್ ಹತ್ತಿರ ಹೋದೆವು.	We went to a lawyer.
+3466	ಕನೆಕ್ಷನ್	kanekshan	connection	noun		tech	ಇಂಟರ್ನೆಟ್ ಕನೆಕ್ಷನ್ ಇಲ್ಲ.	There is no internet connection.
+3467	ಐಡಿಯಾ	aiDiyaa	idea	noun		actions	ನಿಮಗೆ ಒಳ್ಳೆಯ ಐಡಿಯಾ ಬಂತು.	You got a good idea.
+3468	ಸ್ಕೆಚ್	skech	sketch	noun		actions	ಅವನು ಚೆನ್ನಾಗಿ ಸ್ಕೆಚ್ ಮಾಡುತ್ತಾನೆ.	He sketches well.
+3469	ಪರ್ಮನೆಂಟ್	parmanenT	permanent	adj		work	ಅವನ ಕೆಲಸ ಪರ್ಮನೆಂಟ್ ಆಯಿತು.	His job became permanent.
+3470	ಸಪ್ಲೈ	saplai	supply	noun		home	ನೀರಿನ ಸಪ್ಲೈ ಇಲ್ಲ.	There is no water supply.
+3471	ಗ್ಯಾಸ್ಟ್ರಿಕ್	gyaasTrik	gastric trouble	noun		health	ನನಗೆ ಗ್ಯಾಸ್ಟ್ರಿಕ್ ಆಗಿದೆ.	I have gastric trouble.
+3472	ಕಾಳುಮೆಣಸು	kaaLumeNasu	black pepper	noun		food	ಕಷಾಯಕ್ಕೆ ಕಾಳುಮೆಣಸು ಹಾಕಿ.	Put black pepper in the kashaya.
+3473	ಲೆವೆಲ್	level	level	noun		describing	ಅವನ ಇಂಗ್ಲಿಷ್ ಲೆವೆಲ್ ಚೆನ್ನಾಗಿದೆ.	His English level is good.
+3474	ಗರ್ಭಾವಸ್ಥೆ	garbhaavasthe	pregnancy	noun		health	ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಬೇಕು.	You need rest during pregnancy.
+3475	ಉಲ್ಟಾ	ulTaa	upside down, opposite	adv		describing	ನೀವು ಅದನ್ನು ಉಲ್ಟಾ ಇಟ್ಟಿದ್ದೀರಿ.	You have kept it upside down.
+3476	ತಂದೆತಾಯಿ	tandetaayi	parents	noun		family	ತಂದೆತಾಯಿಯನ್ನು ಗೌರವಿಸಿ.	Respect your parents.
+3477	ಗುಟ್ಟು	guTTu	secret	noun		describing	ಇದರ ಗುಟ್ಟು ಯಾರಿಗೂ ಗೊತ್ತಿಲ್ಲ.	Nobody knows the secret of this.
+3478	ಹುಣಸೆ	huNase	tamarind	noun		food	ಸಾರಿಗೆ ಹುಣಸೆ ರಸ ಹಾಕಿ.	Add tamarind juice to the saaru.
+3479	ಜಡ್ಜ್	jaj	judge	noun		work	ಜಡ್ಜ್ ತೀರ್ಪು ಕೊಟ್ಟರು.	The judge gave the verdict.
+3480	ಟನ್ನು	Tannu	ton	noun		numbers	ಲಾರಿಯಲ್ಲಿ ಹತ್ತು ಟನ್ನು ಇದೆ.	There are ten tons in the lorry.
+3481	ಘಾಟು	ghaaTu	pungent smell	noun		food	ಈರುಳ್ಳಿಯ ಘಾಟು ಜಾಸ್ತಿ.	Onions have a strong pungent smell.
+3482	ಹೆಣ್ಣುಮಗಳು	heNNumagaLu	daughter, girl	noun		family	ಅವರ ಹೆಣ್ಣುಮಗಳ ಮದುವೆ ನಾಳೆ.	Their daughter's wedding is tomorrow.
+3483	ತುರಿ	turi	to grate; itch	verb		food	ತೆಂಗಿನಕಾಯಿ ತುರಿಯಿರಿ.	Grate the coconut.
+3484	ಪ್ರಾಕ್ಟೀಸ್	praakTiis	practice	noun		actions	ಹಾಡಿನ ಪ್ರಾಕ್ಟೀಸ್ ನಡೆಯುತ್ತಿದೆ.	Song practice is going on.
+3485	ಊದು	uudu	to blow	verb		actions	ಬಲೂನ್ ಊದಿ.	Blow up the balloon.
+3486	ಫ್ರೈ	phrai	fry (dish)	noun		food	ಇವತ್ತು ಚಿಕನ್ ಫ್ರೈ ಮಾಡಿದ್ದೇನೆ.	I made chicken fry today.
+3487	ಉಚ್ಚಾರ	uchchaara	pronunciation	noun		school	ನಿಮ್ಮ ಕನ್ನಡ ಉಚ್ಚಾರ ಚೆನ್ನಾಗಿದೆ.	Your Kannada pronunciation is good.
+3488	ರೋಬೋಟ್	robaT	robot	noun		tech	ಮಗನಿಗೆ ರೋಬೋಟ್ ಆಟಿಕೆ ಇಷ್ಟ.	My son likes a toy robot.
+3489	ಮುಂಜಾಗ್ರತೆ	munjaagrate	precaution	noun		actions	ಮುಂಜಾಗ್ರತೆಗಾಗಿ ಮಾಸ್ಕ್ ಹಾಕಿ.	Wear a mask as a precaution.
+3490	ನೆಪ	nepa	excuse, pretext	noun		actions	ಅವನು ಯಾವಾಗಲೂ ಏನಾದರೂ ನೆಪ ಹೇಳುತ್ತಾನೆ.	He always makes some excuse.
+3491	ತಾಲೀಮು	taaliimu	rehearsal, practice	noun		actions	ನಾಟಕದ ತಾಲೀಮು ಸಂಜೆ ಇದೆ.	The play rehearsal is in the evening.
+3492	ಹಠಮಾರಿ	haThamaari	stubborn	adj		describing	ನನ್ನ ಮಗ ತುಂಬಾ ಹಠಮಾರಿ.	My son is very stubborn.
+3493	ಪ್ಲೀಸ್	pliis	please	interj		grammar-words	ಪ್ಲೀಸ್, ಸ್ವಲ್ಪ ಸಹಾಯ ಮಾಡಿ.	Please, help a little.
+3494	ಹಾಯ್	haay	hi	interj		grammar-words	ಹಾಯ್, ಹೇಗಿದ್ದೀರಾ?	Hi, how are you?
+3495	ಹಲೋ	halo	hello	interj		grammar-words	ಹಲೋ, ನಾನು ಮಾತಾಡುತ್ತಿದ್ದೇನೆ.	Hello, I am speaking.
+3496	ಐದೂವರೆ	aiduvare	five and a half	num		numbers	ಐದೂವರೆ ಗಂಟೆಗೆ ಬನ್ನಿ.	Come at half past five.
+3497	ನೊರೆ	nore	foam, lather	noun		home	ಸೋಪಿನ ನೊರೆ ಜಾಸ್ತಿ ಬರುತ್ತದೆ.	This soap makes a lot of lather.
+3498	ಫ್ರೆಶ್	phresh	fresh	adj		food	ಈ ತರಕಾರಿ ಫ್ರೆಶ್ ಆಗಿದೆ.	These vegetables are fresh.
+3499	ಪೀರಿಯಡ್	piiriyaD	period (class or menstrual)	noun		school	ಮೂರನೇ ಪೀರಿಯಡ್‌ಗೆ ಗಣಿತ ಇದೆ.	There is maths in the third period.
+3500	ಸ್ಕೀಮ್	skiim	scheme	noun		money	ಸರ್ಕಾರದ ಹೊಸ ಸ್ಕೀಮ್ ಬಂದಿದೆ.	A new government scheme has come.
+3501	ಆರ್ಕಿಟೆಕ್ಟ್	aarkiTekT	architect	noun		work	ಮನೆಗೆ ಆರ್ಕಿಟೆಕ್ಟ್ ಬಂದರು.	The architect came to the house.
+3502	ಖಾತಾ	khaataa	khata (property record)	noun		money	ಮನೆಯ ಖಾತಾ ಬದಲಾಯಿಸಬೇಕು.	The house's khata has to be changed.
+3503	ಮಿಕ್ಸರ್	miksar	mixer, grinder	noun		home	ಮಿಕ್ಸರ್‌ನಲ್ಲಿ ಚಟ್ನಿ ಮಾಡಿ.	Make the chutney in the mixer.
+3504	ಚಾಲೂ	chaaluu	on, running	adj		describing	ಗೀಸರ್ ಚಾಲೂ ಇದೆ.	The geyser is on.
+3505	ತಾರಸಿ	taarasi	terrace	noun		home	ಬಟ್ಟೆ ತಾರಸಿಯಲ್ಲಿ ಒಣಗಿಸಿದ್ದೇನೆ.	I have dried the clothes on the terrace.
+3506	ರಾತ್ರೋರಾತ್ರಿ	raatroraatri	overnight	adv		time	ಅವರು ರಾತ್ರೋರಾತ್ರಿ ಊರು ಬಿಟ್ಟರು.	They left the town overnight.
+3507	ಹೊರವಲಯ	horavalaya	outskirts	noun		city	ನಾವು ಬೆಂಗಳೂರಿನ ಹೊರವಲಯದಲ್ಲಿ ಇದ್ದೇವೆ.	We live on the outskirts of Bengaluru.
+3508	ಟ್ರೀಟ್	TriiT	treat	noun		food	ಇವತ್ತು ನನ್ನ ಟ್ರೀಟ್!	Today is my treat!
+3509	ಟೈಲ್ಸ್	Tails	tiles	noun		home	ಬಾತ್‌ರೂಮ್‌ಗೆ ಟೈಲ್ಸ್ ಹಾಕಿಸಿದೆವು.	We had tiles laid in the bathroom.
+3510	ಸ್ಕೋಪ್	skop	scope	noun		work	ಈ ಕೆಲಸದಲ್ಲಿ ಸ್ಕೋಪ್ ಇದೆ.	There is scope in this field.
+3511	ಟೂಲ್ಸ್	Tuuls	tools	noun		work	ಟೂಲ್ಸ್ ಬಾಕ್ಸ್ ತನ್ನಿ.	Bring the tool box.
+3512	ಪಕ್ಕಾ	pakkaa	sure, proper, solid	adj		describing	ನಾನು ಪಕ್ಕಾ ಬರುತ್ತೇನೆ.	I will definitely come.
+3513	ರೀಡಿಂಗ್	riiDing	reading (meter reading)	noun		home	ಮೀಟರ್ ರೀಡಿಂಗ್ ಬಂತು.	The meter reading came.
+3514	ಮೀಡಿಯಂ	miiDiyam	medium	adj		describing	ಮೀಡಿಯಂ ಸೈಜ್ ಕೊಡಿ.	Give me medium size.
+3515	ಪಪ್ಪಾಯಿ	pappaayi	papaya	noun		food	ಬೆಳಿಗ್ಗೆ ಪಪ್ಪಾಯಿ ತಿನ್ನುತ್ತೇನೆ.	I eat papaya in the morning.
+3516	ಡ್ಯೂ	Dyuu	due	adj		money	ಬಿಲ್ ಡ್ಯೂ ಇದೆ.	The bill is due.
+3517	ಲೀವ್	liiv	leave (holiday)	noun		work	ನಾನು ನಾಳೆ ಲೀವ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.	I will take leave tomorrow.
+3518	ಟಾರ್ಚ್	TaarCh	torch	noun		home	ಕತ್ತಲೆಯಲ್ಲಿ ಟಾರ್ಚ್ ಹಾಕಿ.	Use a torch in the dark.
+3519	ಟ್ರೀಟ್ಮೆಂಟ್	TriiTmenT	treatment	noun		health	ಅವರಿಗೆ ಟ್ರೀಟ್ಮೆಂಟ್ ನಡೆಯುತ್ತಿದೆ.	He is under treatment.
+3520	ಫ್ರೂಟ್	phruuT	fruit	noun		food	ಫ್ರೂಟ್ ಸಲಾಡ್ ಮಾಡಿ.	Make a fruit salad.
+3521	ಮೈದಾ	maidaa	refined flour	noun		food	ಪರೋಟಾಗೆ ಮೈದಾ ಹಿಟ್ಟು ಬೇಕು.	Parotta needs maida flour.
+3522	ಜೋಕ್	jok	joke	noun		actions	ಅವನು ಒಳ್ಳೆಯ ಜೋಕ್ ಹೇಳಿದ.	He told a good joke.
+3523	ಪೇನ್	pen	pain	noun		health	ತಲೆಯಲ್ಲಿ ತುಂಬಾ ಪೇನ್ ಇದೆ.	There is a lot of pain in the head.
+3524	ಬಿಲ್ಲಿಂಗ್	billing	billing	noun		money	ಬಿಲ್ಲಿಂಗ್ ಕೌಂಟರ್ ಎಲ್ಲಿದೆ?	Where is the billing counter?
+3525	ಇನ್ನೂರೈವತ್ತು	innuraivattu	two hundred fifty	num		numbers	ಇನ್ನೂರೈವತ್ತು ರೂಪಾಯಿ ಆಯಿತು.	It came to two hundred fifty rupees.
+3526	ಶಕುನ	shakuna	omen	noun		time	ಬೆಕ್ಕು ಅಡ್ಡ ಬಂದರೆ ಕೆಟ್ಟ ಶಕುನ ಅಂತಾರೆ.	They say a cat crossing is a bad omen.
+3527	ಪ್ಯೂರ್	pyuur	pure	adj		food	ಇದು ಪ್ಯೂರ್ ತುಪ್ಪ.	This is pure ghee.
+3528	ಪಾಡು	paaDu	plight, trouble	noun		feelings	ನನ್ನ ಪಾಡು ಯಾರಿಗೆ ಹೇಳಲಿ?	Whom can I tell my plight?
+3529	ಲೀಕ್	liik	leak	noun		home	ಛಾವಣಿಯಲ್ಲಿ ಲೀಕ್ ಇದೆ.	There is a leak in the roof.
+3530	ಟೊಮ್ಯಾಟೋ	Tomyaato	tomato	noun		food	ಟೊಮ್ಯಾಟೋ ಬೆಲೆ ಜಾಸ್ತಿ ಆಗಿದೆ.	The tomato price has gone up.
+3531	ಲಾಕರ್	laakar	locker	noun		money	ಬ್ಯಾಂಕ್ ಲಾಕರ್‌ನಲ್ಲಿ ಚಿನ್ನ ಇದೆ.	The gold is in the bank locker.
+3532	ಜಂಬ	jamba	boasting, pride	noun		feelings	ಅವಳಿಗೆ ತುಂಬಾ ಜಂಬ.	She is very full of herself.
+3533	ಕ್ಯಾಬ್	kyaab	cab	noun		travel	ಒಂದು ಕ್ಯಾಬ್ ಬುಕ್ ಮಾಡಿ.	Book a cab.
+3534	ಹೊಡೆದಾಟ	hoDedaaTa	fight, scuffle	noun		actions	ಮಕ್ಕಳ ಹೊಡೆದಾಟ ನಿಲ್ಲಿಸಿ.	Stop the children's fight.
+3535	ಡಿನ್ನರ್	Dinnar	dinner	noun		food	ಇವತ್ತು ಡಿನ್ನರ್‌ಗೆ ಹೊರಗೆ ಹೋಗೋಣ.	Let's go out for dinner today.
+3536	ಒನಕೆ	onake	pestle	noun		home	ಅಜ್ಜಿ ಒನಕೆಯಿಂದ ಕುಟ್ಟಿದರು.	Grandmother pounded with the pestle.
+3537	ಡಿಲೀಟ್	Diliit	delete	verb		tech	ಆ ಫೋಟೋ ಡಿಲೀಟ್ ಮಾಡಿ.	Delete that photo.
+3538	ಪ್ರಾಕ್ಟಿಕಲ್	praakTikal	practical	adj		describing	ನೀವು ಪ್ರಾಕ್ಟಿಕಲ್ ಆಗಿ ಯೋಚಿಸಿ.	Think practically.
+3539	ತಂಬುಳಿ	tambuLi	tambuli (cool buttermilk dish)	noun		food	ಬಿಸಿ ಅನ್ನಕ್ಕೆ ತಂಬುಳಿ ಚೆನ್ನಾಗಿರುತ್ತದೆ.	Tambuli goes well with hot rice.
+3540	ಬೋರಿಂಗ್	boring	boring	adj		describing	ಈ ಸಿನಿಮಾ ತುಂಬಾ ಬೋರಿಂಗ್.	This film is very boring.
+3541	ಸೆಷನ್	seshan	session	noun		school	ನಾಳೆ ಯೋಗ ಸೆಷನ್ ಇದೆ.	There is a yoga session tomorrow.
+3542	ರೆಫರೆನ್ಸ್	reperens	reference	noun		work	ನನಗೆ ನಿಮ್ಮ ರೆಫರೆನ್ಸ್ ಬೇಕು.	I need your reference.
+3543	ಇಂಟರ್ನ್	inTarn	intern	noun		work	ಅವನು ಇಂಟರ್ನ್ ಆಗಿ ಸೇರಿದ.	He joined as an intern.
+3544	ಯೆಲ್ಲೋ	yello	yellow	adj		describing	ಅವಳು ಯೆಲ್ಲೋ ಸೀರೆ ಉಟ್ಟಿದ್ದಾಳೆ.	She is wearing a yellow saree.
+3545	ಚಿಲಿಪಿಲಿ	chilipili	chirping	noun		nature	ಬೆಳಿಗ್ಗೆ ಹಕ್ಕಿಗಳ ಚಿಲಿಪಿಲಿ ಕೇಳುತ್ತದೆ.	You hear birds chirping in the morning.
+3546	ಮುಂಗೋಪ	mungopa	short temper	noun		feelings	ಅವರಿಗೆ ಮುಂಗೋಪ ಜಾಸ್ತಿ.	He has a short temper.
+3547	ಹಿಂಜರಿಕೆ	hinjarike	hesitation	noun		feelings	ಹಿಂಜರಿಕೆ ಬೇಡ, ಕೇಳಿ.	Don't hesitate, ask.
+3548	ಫೋರ್ಕ್	phork	fork	noun		food	ಒಂದು ಫೋರ್ಕ್ ಕೊಡಿ.	Give me a fork.
+3549	ಕಸಿನ್	kasin	cousin	noun		family	ಅವಳು ನನ್ನ ಕಸಿನ್.	She is my cousin.
+3550	ನೈಫ್	naiph	knife	noun		food	ನೈಫ್ ಹರಿತವಾಗಿದೆ.	The knife is sharp.
+3551	ಎಐ	ei-ai	AI	noun		tech	ಎಐ ಈಗ ಎಲ್ಲೆಡೆ ಬಳಕೆಯಾಗುತ್ತದೆ.	AI is used everywhere now.
+3552	ಪ್ರಿನ್ಸಿಪಾಲ್	prinsipaal	principal	noun		school	ಪ್ರಿನ್ಸಿಪಾಲ್ ಅವರನ್ನು ಭೇಟಿ ಮಾಡಿ.	Meet the principal.
+3553	ಫೀಟ್	phiiT	feet (measurement)	noun		numbers	ಈ ಸೈಟ್ ಮೂವತ್ತು ಫೀಟ್ ಅಗಲ.	This site is thirty feet wide.
+3554	ಸೆಲ್ಲರ್	sellar	seller	noun		work	ಸೆಲ್ಲರ್ ಜೊತೆ ಮಾತಾಡಿ.	Talk to the seller.
+3555	ಲೀಗಲ್	liigal	legal	adj		work	ಇದು ಲೀಗಲ್ ಸಮಸ್ಯೆ.	This is a legal problem.
+3556	ಲೇಔಟ್	leyauT	layout (residential area)	noun		city	ನಮ್ಮ ಲೇಔಟ್ ತುಂಬಾ ಶಾಂತ.	Our layout is very quiet.
+3557	ಐವತ್ತೈದು	aivattaidu	fifty-five	num		numbers	ಐವತ್ತೈದು ರೂಪಾಯಿ ಆಯಿತು.	It came to fifty-five rupees.
+3558	ಟೋಕನ್	Tokan	token	noun		health	ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಟೋಕನ್ ತೆಗೆದುಕೊಳ್ಳಿ.	Take a token at the hospital.
+3559	ಜೆರಾಕ್ಸ್	jeraks	photocopy	noun		work	ಈ ಪೇಪರ್‌ನ ಜೆರಾಕ್ಸ್ ಬೇಕು.	I need a photocopy of this paper.
+3560	ಡಿಮ್ಯಾಂಡ್	Dimyaand	demand	noun		money	ಟೊಮ್ಯಾಟೋಗೆ ಡಿಮ್ಯಾಂಡ್ ಜಾಸ್ತಿ.	There is high demand for tomatoes.
+3561	ಸ್ಕೂಲು	skuulu	school (spoken)	noun		school	ಮಗ ಸ್ಕೂಲಿಗೆ ಹೋದ.	My son went to school.
+3562	ಸ್ಯಾನಿಟರಿ	syaanitari	sanitary	adj		home	ಸ್ಯಾನಿಟರಿ ಅಂಗಡಿಗೆ ಹೋಗಿ.	Go to the sanitary shop.
+3563	ಮೂರ್ನಾಲ್ಕು	muurnaalku	three or four	num		numbers	ಮೂರ್ನಾಲ್ಕು ದಿನ ಬೇಕು.	It needs three or four days.
+3564	ಡಿಸ್ಕೌಂಟ್	Diskaunt	discount	noun		money	ಡಿಸ್ಕೌಂಟ್ ಇದೆಯಾ?	Is there a discount?
+3565	ನೆರೆಹೊರೆಯವರು	nerehoreyavaru	neighbours	noun		people	ನೆರೆಹೊರೆಯವರು ಸಹಾಯ ಮಾಡಿದರು.	The neighbours helped.
+3566	ಆಂಬುಲೆನ್ಸ್	aambulens	ambulance	noun		health	ಆಂಬುಲೆನ್ಸ್‌ಗೆ ಫೋನ್ ಮಾಡಿ.	Call an ambulance.
+3567	ಅಲ್ಸರ್	alsar	ulcer	noun		health	ಅವರಿಗೆ ಹೊಟ್ಟೆ ಅಲ್ಸರ್ ಇದೆ.	He has a stomach ulcer.
+3568	ಸ್ಟೇಬಲ್	sTebal	stable	adj		health	ರೋಗಿ ಸ್ಟೇಬಲ್ ಆಗಿದ್ದಾರೆ.	The patient is stable.
+3569	ಸ್ಟ್ರೆಚರ್	sTrecharr	stretcher	noun		health	ಸ್ಟ್ರೆಚರ್ ತನ್ನಿ.	Bring a stretcher.
+3570	ದಮ್ಮು	dammu	breathlessness, asthma	noun		health	ಅಜ್ಜನಿಗೆ ದಮ್ಮು ಇದೆ.	Grandfather has breathlessness.
+3571	ಐವತ್ತೇಳು	aivattelu	fifty-seven	num		numbers	ಅವರಿಗೆ ಐವತ್ತೇಳು ವರ್ಷ.	He is fifty-seven years old.
+3572	ಡೆಂಗ್ಯೂ	Dengyuu	dengue	noun		health	ಮಳೆಗಾಲದಲ್ಲಿ ಡೆಂಗ್ಯೂ ಬರುತ್ತದೆ.	Dengue comes in the rainy season.
+3573	ಲಿಮಿಟ್	limiT	limit	noun		describing	ಇದಕ್ಕೆ ಲಿಮಿಟ್ ಇದೆ.	There is a limit to this.
+3574	ಹುಚ್ಚ	huchcha	mad person, fool	noun		people	ನೀನು ಹುಚ್ಚನಾ?	Are you mad?
+3575	ಸಿಸೇರಿಯನ್	siseriyan	caesarean	noun		health	ಅವಳಿಗೆ ಸಿಸೇರಿಯನ್ ಆಯಿತು.	She had a caesarean.
+3576	ತವರುಮನೆ	tavarumane	a woman's parental home	noun		family	ಅವಳು ತವರುಮನೆಗೆ ಹೋಗಿದ್ದಾಳೆ.	She has gone to her parents' home.
+3577	ಅಕ್ಷತೆ	akshate	akshate (blessing rice)	noun		time	ಮದುವೆಯಲ್ಲಿ ಅಕ್ಷತೆ ಹಾಕಿದರು.	They sprinkled akshate at the wedding.
+3578	ರವಿಕೆ	ravike	blouse	noun		home	ಸೀರೆಗೆ ರವಿಕೆ ಬಟ್ಟೆ ಕೊಟ್ಟಿದ್ದೇನೆ.	I have given the blouse cloth with the saree.
+3579	ಫ್ಲ್ಯಾಶ್	phlyaash	flash	noun		tech	ಕ್ಯಾಮರಾ ಫ್ಲ್ಯಾಶ್ ಆನ್ ಮಾಡಿ.	Turn on the camera flash.
+3580	ಸೂತಕ	suutaka	ritual impurity after a death or birth	noun		time	ಅವರ ಮನೆಯಲ್ಲಿ ಸೂತಕ ಇದೆ.	There is a period of mourning in their house.
+3581	ಸೇಲ್ಸ್	sels	sales	noun		work	ಅವನು ಸೇಲ್ಸ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ.	He works in sales.
+3582	ವೀಕೆಂಡ್	viikenD	weekend	noun		time	ವೀಕೆಂಡ್ ಏನು ಪ್ಲಾನ್?	What is the plan for the weekend?
+3583	ಟರ್ಮ್	Tarm	term	noun		school	ಈ ಟರ್ಮ್ ಪರೀಕ್ಷೆ ನಾಳೆ.	The term exam is tomorrow.
+3584	ಸೆಟಪ್	seTap	setup	noun		tech	ವೈಫೈ ಸೆಟಪ್ ಮಾಡಿ.	Set up the wifi.
+3585	ಕ್ರೇಟ್	kreT	crate	noun		home	ಕ್ರೇಟ್‌ನಲ್ಲಿ ಹಣ್ಣು ಇದೆ.	There is fruit in the crate.
+3586	ಹ್ಯಾಂಡಲ್	hyaanDal	handle	noun		home	ಬಾಗಿಲಿನ ಹ್ಯಾಂಡಲ್ ಮುರಿದಿದೆ.	The door handle is broken.
+3587	ಎಪ್ಪತ್ತೆರಡು	eppatteraDu	seventy-two	num		numbers	ಎಪ್ಪತ್ತೆರಡು ರೂಪಾಯಿ ಆಯಿತು.	It came to seventy-two rupees.
+3588	ಸಿಕ್	sik	sick	adj		health	ನಾನು ಸಿಕ್ ಲೀವ್ ತೆಗೆದುಕೊಂಡೆ.	I took sick leave.
+3589	ಪ್ರಾಫಿಟ್	praaphiT	profit	noun		money	ಈ ವ್ಯಾಪಾರದಲ್ಲಿ ಪ್ರಾಫಿಟ್ ಇಲ್ಲ.	There is no profit in this business.
+3590	ಅರೆಬರೆ	arebare	half-done, incomplete	adj		describing	ಅವನ ಕೆಲಸ ಅರೆಬರೆ ಆಗಿದೆ.	His work is half-done.
+3591	ಬ್ರಾಂಚ್	braanch	branch (of a bank, shop)	noun		work	ನಮ್ಮ ಬ್ಯಾಂಕಿನ ಬ್ರಾಂಚ್ ಇಲ್ಲೇ ಇದೆ.	Our bank's branch is right here.
+3592	ಮುತ್ತಾತ	muttaata	great-grandfather	noun		family	ನನ್ನ ಮುತ್ತಾತ ಹಳ್ಳಿಯಲ್ಲಿ ಇದ್ದರು.	My great-grandfather lived in the village.
+3593	ಚಿಂದಿ	chindi	rag, tatters	noun		home	ಚಿಂದಿ ಬಟ್ಟೆಯಿಂದ ಒರೆಸಿ.	Wipe with a rag.
+3594	ಡ್ರೈವಿಂಗ್	Draiving	driving	noun		travel	ನನಗೆ ಡ್ರೈವಿಂಗ್ ಬರುತ್ತದೆ.	I know how to drive.
+3595	ಟನಲ್	Tanal	tunnel	noun		travel	ರೈಲು ಟನಲ್ ಒಳಗೆ ಹೋಯಿತು.	The train went into a tunnel.
+3596	ವಿಲನ್	vilan	villain	noun		news	ಆ ಸಿನಿಮಾದಲ್ಲಿ ವಿಲನ್ ಚೆನ್ನಾಗಿದ್ದ.	The villain in that film was good.
+3597	ಸೌಜನ್ಯ	saujanya	courtesy, politeness	noun		describing	ಅವರಿಗೆ ಸ್ವಲ್ಪವೂ ಸೌಜನ್ಯ ಇಲ್ಲ.	He has no courtesy at all.
+3598	ಡಯಾಲಿಸಿಸ್	Dayaalisis	dialysis	noun		health	ಅವರಿಗೆ ವಾರಕ್ಕೆ ಮೂರು ಬಾರಿ ಡಯಾಲಿಸಿಸ್.	He has dialysis three times a week.
+3599	ವೋಟ್	voT	vote	noun		news	ನಾಳೆ ವೋಟ್ ಹಾಕಲು ಹೋಗುತ್ತೇನೆ.	I will go to vote tomorrow.
+3600	ಆತುರ	aatura	hurry, haste	noun		feelings	ಆತುರ ಬೇಡ, ನಿಧಾನವಾಗಿ ಮಾಡಿ.	No hurry, do it slowly.
+3601	ವಾರ್ನಿಂಗ್	vaarning	warning	noun		actions	ಪೊಲೀಸರು ವಾರ್ನಿಂಗ್ ಕೊಟ್ಟರು.	The police gave a warning.
+3602	ವಿನಂತಿ	vinanti	request	noun		actions	ನನ್ನ ಒಂದು ವಿನಂತಿ ಇದೆ.	I have one request.
+3603	ಹಾರೈಕೆ	haaraike	wish, blessing	noun		feelings	ನಿಮ್ಮ ಹಾರೈಕೆಗೆ ಧನ್ಯವಾದ.	Thanks for your good wishes.
+3604	ಒಬ್ಬಂಟಿಯಾಗಿ	obbantiyaagi	alone, by oneself	adv		describing	ಅವಳು ಒಬ್ಬಂಟಿಯಾಗಿ ಬಂದಳು.	She came alone.
+3605	ಚಕ್ಕುಲಿ	chakkuli	chakli (spiral snack)	noun		food	ದೀಪಾವಳಿಗೆ ಚಕ್ಕುಲಿ ಮಾಡುತ್ತೇವೆ.	We make chakli for Deepavali.
+3606	ಪ್ರಾಣಾಯಾಮ	praaNaayaama	pranayama (breathing exercise)	noun		health	ಬೆಳಿಗ್ಗೆ ಪ್ರಾಣಾಯಾಮ ಮಾಡುತ್ತೇನೆ.	I do pranayama in the morning.
+3607	ಹಟ	haTa	stubbornness	noun		feelings	ಮಗು ಹಟ ಮಾಡುತ್ತಿದೆ.	The child is being stubborn.
+3608	ಟೇಸ್ಟ್	TesT	taste	noun		food	ಈ ಸಾರಿನ ಟೇಸ್ಟ್ ಚೆನ್ನಾಗಿದೆ.	The taste of this saaru is good.
+3609	ಅದ್ದು	addu	to dip	verb		food	ಚಪಾತಿಯನ್ನು ಕರಿಯಲ್ಲಿ ಅದ್ದಿ ತಿನ್ನಿ.	Dip the chapati in the curry and eat.
+3610	ಲಕ್ಕಿ	lakki	lucky	adj		describing	ನೀನು ತುಂಬಾ ಲಕ್ಕಿ.	You are very lucky.
+3611	ಮ್ಯಾರೇಜ್	myaarej	marriage	noun		family	ಅವರದು ಲವ್ ಮ್ಯಾರೇಜ್.	Theirs was a love marriage.
+3612	ಫ್ರೀಜ್	phriij	freeze	verb		food	ಇದನ್ನು ಫ್ರೀಜ್ ಮಾಡಿ ಇಡಿ.	Freeze this and keep it.
+3613	ಬಿಎಂಟಿಸಿ	biemTisi	BMTC (Bengaluru city bus)	noun		travel	ನಾನು ಬಿಎಂಟಿಸಿ ಬಸ್‌ನಲ್ಲಿ ಹೋಗುತ್ತೇನೆ.	I go by BMTC bus.
+3614	ಆಹಾ	aahaa	wow, ah	interj		feelings	ಆಹಾ, ಎಷ್ಟು ರುಚಿ!	Wow, how tasty!
+3615	ರೀ	rii	hey, excuse me (polite address)	interj		grammar-words	ರೀ, ಸ್ವಲ್ಪ ಬನ್ನಿ.	Hey, come here a moment.
+3616	ಪರ್ಫೆಕ್ಟ್	parpheKT	perfect	adj		describing	ಈ ಸೈಜ್ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ.	This size is perfect.
+3617	ಪ್ರೋಸೆಸ್	proses	process	noun		work	ಈ ಪ್ರೋಸೆಸ್ ತುಂಬಾ ಉದ್ದ.	This process is very long.
+3618	ಏಳುನೂರು	eLunuuru	seven hundred	num		numbers	ಏಳುನೂರು ರೂಪಾಯಿ ಕೊಡಿ.	Give seven hundred rupees.
+3619	ಕ್ಯಾಶ್	kyaash	cash	noun		money	ಕ್ಯಾಶ್ ಇದೆಯಾ, ಕಾರ್ಡ್ ಇದೆಯಾ?	Do you have cash or a card?
+3620	ಅಗ್ರಿಮೆಂಟ್	agrimenT	agreement	noun		work	ಬಾಡಿಗೆ ಅಗ್ರಿಮೆಂಟ್ ಸೈನ್ ಮಾಡಿದೆವು.	We signed the rental agreement.
+3621	ಖರೀದಿದಾರ	kharidiidaara	buyer	noun		money	ಮನೆಗೆ ಖರೀದಿದಾರ ಸಿಕ್ಕರು.	A buyer was found for the house.
+3622	ವೈರಿಂಗ್	vairing	wiring	noun		home	ಮನೆಯ ವೈರಿಂಗ್ ಹಳೆಯದು.	The house's wiring is old.
+3623	ಮೆಟೀರಿಯಲ್	meTiiriyal	material	noun		home	ಕಟ್ಟಡದ ಮೆಟೀರಿಯಲ್ ಬಂತು.	The building material has arrived.
+3624	ಹೆಲ್ಪರ್	helpar	helper	noun		work	ಮೇಸ್ತ್ರಿ ಜೊತೆ ಹೆಲ್ಪರ್ ಇದ್ದಾನೆ.	The mason has a helper with him.
+3625	ಟಾಯ್ಲೆಟ್	Taayleet	toilet	noun		home	ಟಾಯ್ಲೆಟ್ ಎಲ್ಲಿದೆ?	Where is the toilet?
+3626	ಡೀಲರ್	Diilar	dealer	noun		work	ಬೈಕ್ ಡೀಲರ್ ಹತ್ತಿರ ಹೋದೆವು.	We went to the bike dealer.
+3627	ಪೇಂಟ್	peinT	paint	noun		home	ಗೋಡೆಗೆ ಪೇಂಟ್ ಮಾಡಿ.	Paint the wall.
+3628	ಕಟ್ಟುನಿಟ್ಟು	kaTTuniTTu	strict	adj		describing	ನಮ್ಮ ಟೀಚರ್ ಕಟ್ಟುನಿಟ್ಟು.	Our teacher is strict.
+3629	ಹೀಮೋಗ್ಲೋಬಿನ್	himoglobin	haemoglobin	noun		health	ಅವಳ ಹೀಮೋಗ್ಲೋಬಿನ್ ಕಡಿಮೆ ಇದೆ.	Her haemoglobin is low.
+3630	ಇಸಿಜಿ	isiji	ECG	noun		health	ಡಾಕ್ಟರ್ ಇಸಿಜಿ ಮಾಡಿಸಲು ಹೇಳಿದರು.	The doctor asked for an ECG.
+3631	ಡಿಸ್ಚಾರ್ಜ್	Dischaarj	discharge (from hospital)	noun		health	ನಾಳೆ ಡಿಸ್ಚಾರ್ಜ್ ಮಾಡುತ್ತಾರೆ.	They will discharge him tomorrow.
+3632	ರೆಸ್ಟ್	resT	rest	noun		health	ಡಾಕ್ಟರ್ ರೆಸ್ಟ್ ತೆಗೆದುಕೊಳ್ಳಲು ಹೇಳಿದರು.	The doctor told me to rest.
+3633	ಚಿತ್ರಾನ್ನ	chitraanna	chitranna (lemon rice)	noun		food	ಬೆಳಿಗ್ಗೆ ಚಿತ್ರಾನ್ನ ಮಾಡಿದ್ದೇನೆ.	I made chitranna in the morning.
+3634	ಡಯಟ್	Dayet	diet	noun		health	ನಾನು ಡಯಟ್ ಮಾಡುತ್ತಿದ್ದೇನೆ.	I am on a diet.
+3635	ಸಪ್ಪೆ	sappe	bland, tasteless	adj		food	ಸಾರು ಸಪ್ಪೆ ಆಗಿದೆ.	The saaru is bland.
+3636	ಪಥ್ಯ	pathya	dietary restriction	noun		health	ಜ್ವರ ಇದ್ದಾಗ ಪಥ್ಯ ಮಾಡಿ.	Follow a diet when you have fever.
+3637	ಅಡ್ಮಿಷನ್	aDmishan	admission	noun		school	ಶಾಲೆಯ ಅಡ್ಮಿಷನ್ ಶುರುವಾಗಿದೆ.	School admissions have started.
+3638	ನಲವತ್ತೆರಡು	nalavatteraDu	forty-two	num		numbers	ನಲವತ್ತೆರಡು ಜನ ಬಂದಿದ್ದರು.	Forty-two people had come.
+3639	ಹೊರದೇಶ	horadesha	foreign country	noun		travel	ಅವನ ಮಗ ಹೊರದೇಶದಲ್ಲಿ ಇದ್ದಾನೆ.	His son is abroad.
+3640	ಇಂಟೀರಿಯರ್	inTiiriyar	interior (design)	noun		home	ಇಂಟೀರಿಯರ್ ಕೆಲಸ ನಡೆಯುತ್ತಿದೆ.	Interior work is going on.
+3641	ಅಡವು	aDavu	pledge, mortgage	noun		money	ಚಿನ್ನ ಅಡವು ಇಟ್ಟೆ.	I pledged the gold.
+3642	ಮ್ಯಾಕ್ಸಿಮಮ್	myaaksimam	maximum	adj		numbers	ಮ್ಯಾಕ್ಸಿಮಮ್ ಎಷ್ಟು ಆಗಬಹುದು?	How much can it be at most?
+3643	ಒಗ್ಗರಣೆ	oggaraNe	tempering (tadka)	noun		food	ಸಾರಿಗೆ ಒಗ್ಗರಣೆ ಹಾಕಿ.	Add tempering to the saaru.
+3644	ಪ್ರಾಡಕ್ಟ್	praaDakT	product	noun		work	ಈ ಪ್ರಾಡಕ್ಟ್ ಚೆನ್ನಾಗಿದೆ.	This product is good.
+3645	ಎಕ್ಸಿಟ್	eksiT	exit	noun		city	ಎಕ್ಸಿಟ್ ಎಲ್ಲಿದೆ?	Where is the exit?
+3646	ಕೋಚಿಂಗ್	koching	coaching	noun		school	ಮಗ ಕೋಚಿಂಗ್ ಕ್ಲಾಸ್‌ಗೆ ಹೋಗುತ್ತಾನೆ.	My son goes to coaching class.
+3647	ಒಂದೂಕಾಲು	onduKaalu	one and a quarter	num		numbers	ಒಂದೂಕಾಲು ಕಿಲೋ ಕೊಡಿ.	Give me one and a quarter kilos.
+3648	ಹುಗ್ಗಿ	huggi	huggi (sweet pongal)	noun		food	ಸಂಕ್ರಾಂತಿಗೆ ಹುಗ್ಗಿ ಮಾಡುತ್ತಾರೆ.	They make huggi for Sankranti.
+3649	ಬ್ರಶ್	brash	brush	noun		home	ಬ್ರಶ್ ಎಲ್ಲಿದೆ?	Where is the brush?
+3650	ಸ್ಟಾರ್ಟಪ್	sTaarTap	startup	noun		work	ಅವನು ಒಂದು ಸ್ಟಾರ್ಟಪ್‌ನಲ್ಲಿ ಇದ್ದಾನೆ.	He is in a startup.
+3651	ಕ್ಯಾಂಟೀನ್	kyaanTiin	canteen	noun		food	ಆಫೀಸ್ ಕ್ಯಾಂಟೀನ್‌ನಲ್ಲಿ ಊಟ ಮಾಡಿದೆ.	I ate lunch at the office canteen.
+3652	ಡಿಬೇಟ್	Dibet	debate	noun		school	ಕಾಲೇಜಿನಲ್ಲಿ ಡಿಬೇಟ್ ಇದೆ.	There is a debate at the college.
+3653	ಆಕ್ಸಿಡೆಂಟ್	aaksiDenT	accident	noun		news	ರಸ್ತೆಯಲ್ಲಿ ಆಕ್ಸಿಡೆಂಟ್ ಆಯಿತು.	There was an accident on the road.
+3654	ಪ್ರವಾಸಿಗ	pravaasiga	tourist	noun		travel	ಪ್ರವಾಸಿಗರು ಮೈಸೂರಿಗೆ ಬರುತ್ತಾರೆ.	Tourists come to Mysuru.
+3655	ಆಫರ್	aaphar	offer	noun		money	ಈ ವಾರ ಒಳ್ಳೆಯ ಆಫರ್ ಇದೆ.	There is a good offer this week.
+3656	ಆರೋಪಿ	aaropi	accused	noun		news	ಆರೋಪಿಯನ್ನು ಪೊಲೀಸರು ಹಿಡಿದರು.	The police caught the accused.
+3657	ಅಲಕ್ಷ್ಯ	alakshya	neglect	noun		actions	ಆರೋಗ್ಯವನ್ನು ಅಲಕ್ಷ್ಯ ಮಾಡಬೇಡಿ.	Don't neglect your health.
+3658	ಮೇಲ್ಸೇತುವೆ	melsetuve	flyover	noun		city	ಮೇಲ್ಸೇತುವೆ ಕೆಳಗೆ ಬಸ್ ನಿಲ್ದಾಣ ಇದೆ.	There is a bus stop under the flyover.
+3659	ಹೂದೋಟ	hoodoTa	flower garden	noun		nature	ಮನೆಯ ಹಿಂದೆ ಹೂದೋಟ ಇದೆ.	There is a flower garden behind the house.
+3660	ನೋಂದಣಿ	nondaNi	registration	noun		work	ಮದುವೆ ನೋಂದಣಿ ಮಾಡಿಸಬೇಕು.	The marriage has to be registered.
+3661	ಪೌಷ್ಟಿಕ	paushTika	nutritious	adj		food	ಮಕ್ಕಳಿಗೆ ಪೌಷ್ಟಿಕ ಆಹಾರ ಕೊಡಿ.	Give children nutritious food.
+3662	ಡೈರಿ	Dairi	dairy; diary	noun		food	ಹಾಲು ಡೈರಿಯಿಂದ ಬರುತ್ತದೆ.	The milk comes from the dairy.
+3663	ಶೀತ	shiita	cold (illness)	noun		health	ನನಗೆ ಶೀತ ಆಗಿದೆ.	I have a cold.
+3664	ಬಾಕಿ	baaki	balance due, remaining	noun		money	ಇನ್ನೂ ಐನೂರು ರೂಪಾಯಿ ಬಾಕಿ ಇದೆ.	Five hundred rupees are still due.
+3665	ಅಡ್ಡಿ	aDDi	obstacle, hindrance	noun		describing	ನಮ್ಮ ಕೆಲಸಕ್ಕೆ ಮಳೆ ಅಡ್ಡಿ ಆಯಿತು.	Rain got in the way of our work.
+3666	ಸಹಾನುಭೂತಿ	sahaanubhuuti	sympathy	noun		feelings	ಅವನ ಬಗ್ಗೆ ನನಗೆ ಸಹಾನುಭೂತಿ ಇದೆ.	I feel sympathy for him.
+3667	ಸೆಳೆತ	seLete	cramp, pull	noun		health	ಕಾಲಿನಲ್ಲಿ ಸೆಳೆತ ಬಂತು.	I got a cramp in my leg.
+3668	ಪಾಲಿಸಿ	paalisi	policy (insurance)	noun		money	ನನ್ನ ಇನ್ಶೂರೆನ್ಸ್ ಪಾಲಿಸಿ ಮುಗಿಯುತ್ತಿದೆ.	My insurance policy is expiring.
+3669	ಶಿಶುವಿಹಾರ	shishuvihaara	kindergarten	noun		school	ಮಗು ಶಿಶುವಿಹಾರಕ್ಕೆ ಹೋಗುತ್ತಿದೆ.	The child goes to kindergarten.
+3670	ಕರೆತರು	karetaru	to bring (a person)	verb		actions	ನಿಮ್ಮ ತಾಯಿಯನ್ನು ಕರೆತನ್ನಿ.	Bring your mother along.
+3671	ಅಂಗಿ	angi	shirt	noun		home	ಈ ಅಂಗಿ ನನಗೆ ಚಿಕ್ಕದು.	This shirt is small for me.
+3672	ಮೊಲ	mola	rabbit	noun		nature	ಮಕ್ಕಳು ಮೊಲಕ್ಕೆ ಕ್ಯಾರೆಟ್ ಕೊಟ್ಟರು.	The children gave the rabbit a carrot.
+3673	ಬಡ್ಡಿದರ	baDDidara	interest rate	noun		money	ಬ್ಯಾಂಕಿನ ಬಡ್ಡಿದರ ಜಾಸ್ತಿ ಆಗಿದೆ.	The bank's interest rate has gone up.
+3674	ಅಸಮಾಧಾನ	asamaadhaana	dissatisfaction	noun		feelings	ಅವನಿಗೆ ನನ್ನ ಮೇಲೆ ಅಸಮಾಧಾನ ಇದೆ.	He is dissatisfied with me.
+3675	ಪ್ರತಿಭಟಿಸು	pratibhaTisu	to protest	verb		news	ಜನರು ರಸ್ತೆಯಲ್ಲಿ ಪ್ರತಿಭಟಿಸಿದರು.	People protested on the road.
+3676	ಉದ್ಘಾಟಿಸು	udghaaTisu	to inaugurate	verb		news	ಮಂತ್ರಿಗಳು ಹೊಸ ರಸ್ತೆ ಉದ್ಘಾಟಿಸಿದರು.	The minister inaugurated the new road.
+3677	ಏಕಾಂಗಿ	ekaangi	lonely, alone	adj		feelings	ಅವಳು ತುಂಬಾ ಏಕಾಂಗಿ ಆಗಿದ್ದಾಳೆ.	She feels very lonely.
+3678	ರಿಯಾಲಿಟಿ	riyaaliTi	reality	noun		describing	ಇದು ರಿಯಾಲಿಟಿ ಶೋ.	This is a reality show.
+3679	ಸ್ಟೋರಿ	sTori	story	noun		news	ಅವನ ಸ್ಟೋರಿ ತುಂಬಾ ಇಂಟರೆಸ್ಟಿಂಗ್.	His story is very interesting.
+3680	ಬ್ಯಾಕ್ಟೀರಿಯ	byaakTiriya	bacteria	noun		health	ಬ್ಯಾಕ್ಟೀರಿಯ ಸೋಂಕಿನಿಂದ ಜ್ವರ ಬಂತು.	The fever came from a bacterial infection.
+3681	ನುಡಿಗಟ್ಟು	nuDigaTTu	idiom, phrase	noun		school	ಈ ನುಡಿಗಟ್ಟಿನ ಅರ್ಥ ಏನು?	What is the meaning of this idiom?
+3682	ಬರಿ	bari	bare, mere, only	adj		describing	ಬರಿ ಕಾಲಿನಲ್ಲಿ ನಡೆಯಬೇಡಿ.	Don't walk barefoot.
+3683	ಅದೃಷ್ಟ	adrushTa	luck, fortune	noun		feelings	ನನ್ನ ಅದೃಷ್ಟ ಚೆನ್ನಾಗಿದೆ.	My luck is good.
+3684	ಭರತನಾಟ್ಯ	bharatanaaTya	Bharatanatyam	noun		actions	ಮಗಳು ಭರತನಾಟ್ಯ ಕಲಿಯುತ್ತಿದ್ದಾಳೆ.	My daughter is learning Bharatanatyam.
+3685	ಸಂಕ್ರಾಂತಿ	sankraanti	Sankranti	noun		time	ಸಂಕ್ರಾಂತಿ ಜನವರಿಯಲ್ಲಿ ಬರುತ್ತದೆ.	Sankranti comes in January.
+3686	ಪಂಚಾಯತಿ	panchaayati	panchayat, village council	noun		city	ಪಂಚಾಯತಿ ಆಫೀಸ್ ಊರ ಮಧ್ಯದಲ್ಲಿದೆ.	The panchayat office is in the middle of the village.
+3687	ದೆವ್ವ	devva	ghost	noun		people	ಅಲ್ಲಿ ದೆವ್ವ ಇದೆ ಅಂತಾರೆ.	They say there is a ghost there.
+3688	ಕುದಿಸು	kudisu	to boil	verb		food	ಹಾಲು ಕುದಿಸಿ.	Boil the milk.
+3689	ಸುಮ್ಮನೆ	summane	just, quietly, for no reason	adv	ಸುಮ್ನೆ	describing	ಸುಮ್ಮನೆ ಕೂತಿದ್ದೇನೆ.	I am just sitting.
+3690	ಸಮೇತ	sameta	along with, including	postp		grammar-words	ಮಕ್ಕಳ ಸಮೇತ ಬನ್ನಿ.	Come along with the children.
+3691	ಮೊಮ್ಮಗ	mommaga	grandson	noun		family	ಅಜ್ಜನಿಗೆ ಮೊಮ್ಮಗ ಅಂದರೆ ಪ್ರೀತಿ.	Grandfather loves his grandson.
+3692	ಹಿತ್ತಾಳೆ	hittaaLe	brass	noun		home	ಹಿತ್ತಾಳೆ ದೀಪ ಹಚ್ಚಿ.	Light the brass lamp.
+3693	ಹೃದಯಾಘಾತ	hrudayaaghaata	heart attack	noun		health	ಅವರಿಗೆ ಹೃದಯಾಘಾತ ಆಯಿತು.	He had a heart attack.
+3694	ಆಸರೆ	aasare	support, shelter	noun		feelings	ಮಕ್ಕಳೇ ನನಗೆ ಆಸರೆ.	My children are my support.
+3695	ಅಭಿಮಾನ	abhimaana	pride, fondness	noun		feelings	ನನಗೆ ನಮ್ಮ ಊರಿನ ಬಗ್ಗೆ ಅಭಿಮಾನ ಇದೆ.	I have pride in our town.
+3696	ಚೀಟಿ	chiTi	slip of paper, note; chit fund	noun		money	ಚೀಟಿಯಲ್ಲಿ ಬರೆದು ಕೊಡಿ.	Write it on a slip and give it.
+3697	ಠಾಣೆ	ThaaNe	police station	noun		city	ಪೊಲೀಸ್ ಠಾಣೆ ಇಲ್ಲಿಂದ ಹತ್ತಿರ.	The police station is near here.
+3698	ಬಂಡಿ	banDi	cart	noun		travel	ಎತ್ತಿನ ಬಂಡಿ ಹೋಯಿತು.	A bullock cart went by.
+3699	ವೈರಿ	vairi	enemy	noun		people	ಅವನಿಗೆ ಯಾರೂ ವೈರಿ ಇಲ್ಲ.	He has no enemy.
+3700	ಕೊರಳು	koraLu	neck, throat	noun		body	ಕೊರಳಲ್ಲಿ ಚೈನ್ ಹಾಕಿದ್ದಾಳೆ.	She is wearing a chain around her neck.
+3701	ಬರೆವಣಿಗೆ	barevaNige	writing	noun		school	ನಿಮ್ಮ ಬರೆವಣಿಗೆ ಚೆನ್ನಾಗಿದೆ.	Your writing is good.
+3702	ಕ್ರಿಯಾಪದ	kriyaapada	verb (grammar)	noun		grammar-words	ಈ ವಾಕ್ಯದ ಕ್ರಿಯಾಪದ ಯಾವುದು?	Which is the verb in this sentence?
+3703	ನಾಮಪದ	naamapada	noun (grammar)	noun		grammar-words	ನಾಮಪದ ಅಂದರೆ ಹೆಸರು.	A noun means a name.
+3704	ಖಾಯಂ	khaayam	permanent, regular	adj		work	ಅವನು ಖಾಯಂ ಗ್ರಾಹಕ.	He is a regular customer.
+3705	ವಜಾ	vajaa	dismissal, rejection	noun		work	ಅವನನ್ನು ಕೆಲಸದಿಂದ ವಜಾ ಮಾಡಿದರು.	They dismissed him from work.
+3706	ಪಿಟೀಲು	piTiilu	violin	noun		actions	ಅವಳು ಪಿಟೀಲು ನುಡಿಸುತ್ತಾಳೆ.	She plays the violin.
+3707	ಆರತಿ	aarati	aarti (lamp offering)	noun		time	ದೇವರಿಗೆ ಆರತಿ ಮಾಡಿದರು.	They performed aarti to the deity.
+3708	ಸೇಡು	seDu	revenge	noun		feelings	ಅವನಿಗೆ ಸೇಡಿನ ಭಾವನೆ ಇದೆ.	He has a feeling of revenge.
+3709	ದುಡಿ	duDi	to work, to earn by labour	verb		work	ಅವನು ದಿನವಿಡೀ ದುಡಿಯುತ್ತಾನೆ.	He works all day.
+3710	ಹಬೆ	habe	steam, vapour	noun		food	ಇಡ್ಲಿ ಹಬೆಯಲ್ಲಿ ಬೇಯುತ್ತದೆ.	Idli cooks in steam.
+3711	ಶಾಪ	shaapa	curse	noun		feelings	ಯಾರಿಗೂ ಶಾಪ ಹಾಕಬೇಡಿ.	Don't curse anyone.
+3712	ಚಾವಣಿ	chaavaNi	ceiling, roof	noun		home	ಚಾವಣಿಯಿಂದ ನೀರು ಸೋರುತ್ತಿದೆ.	Water is leaking from the ceiling.
+3713	ಸನಿಹ	saniha	nearness, close by	adv		city	ನಮ್ಮ ಮನೆ ಸನಿಹದಲ್ಲೇ ಇದೆ.	Our house is close by.
+3714	ಡಬ್ಬಿ	Dabbi	tin, box, container	noun		home	ಡಬ್ಬಿಯಲ್ಲಿ ಸಕ್ಕರೆ ಇದೆ.	There is sugar in the tin.
+3715	ಎಚ್ಚರಿಸು	echcharisu	to warn, to wake up	verb		actions	ನನ್ನನ್ನು ಆರು ಗಂಟೆಗೆ ಎಚ್ಚರಿಸಿ.	Wake me up at six.
+3716	ನುಡಿ	nuDi	word, speech	noun		school	ತಾಯಿ ನುಡಿ ಕನ್ನಡ.	The mother tongue is Kannada.
+3717	ಎರವಲು	eravalu	borrowed, loan	noun		money	ಇದು ಎರವಲು ಪಡೆದ ಪುಸ್ತಕ.	This is a borrowed book.
+3718	ಒರಟು	oraTu	rough, rude	adj		describing	ಅವನ ಮಾತು ಒರಟು.	His speech is rough.
+3719	ಭಯಾನಕ	bhayaanaka	scary, terrible	adj		describing	ಅದು ಭಯಾನಕ ಸಿನಿಮಾ.	That is a scary film.
+3720	ಹೆವಿ	hevi	heavy	adj		describing	ಈ ಬ್ಯಾಗ್ ಹೆವಿ ಇದೆ.	This bag is heavy.
+3721	ಡಿಕ್ಕಿ	Dikki	collision	noun		travel	ಬೈಕ್ ಕಾರಿಗೆ ಡಿಕ್ಕಿ ಹೊಡೆಯಿತು.	The bike hit the car.
+3722	ಪ್ರತಿಜ್ಞೆ	pratijne	vow, pledge	noun		actions	ನಾನು ಪ್ರತಿಜ್ಞೆ ಮಾಡುತ್ತೇನೆ.	I take a pledge.
+3723	ಸಮಾಚಾರ	samaachaara	news, matter	noun		news	ಏನು ಸಮಾಚಾರ?	What's the news?
+3724	ಹದಿನೇಳು	hadinelu	seventeen	num		numbers	ಅವನಿಗೆ ಹದಿನೇಳು ವರ್ಷ.	He is seventeen years old.
+3725	ಜರ್ಸಿ	jarsi	jersey	noun		home	ಆಟಗಾರರು ಹೊಸ ಜರ್ಸಿ ಹಾಕಿದರು.	The players wore the new jersey.
+3726	ಅನಿಸಿಕೆ	anisike	opinion, feeling	noun		feelings	ನಿಮ್ಮ ಅನಿಸಿಕೆ ಹೇಳಿ.	Tell me your opinion.
+3727	ಎಲುಬು	elubu	bone	noun		body	ಕಾಲಿನ ಎಲುಬು ಮುರಿದಿದೆ.	The leg bone is broken.
+3728	ತೊರೆ	tore	stream, brook	noun		nature	ಕಾಡಿನಲ್ಲಿ ಒಂದು ತೊರೆ ಇದೆ.	There is a stream in the forest.
+3729	ಮೊಸಳೆ	mosaLe	crocodile	noun		nature	ನದಿಯಲ್ಲಿ ಮೊಸಳೆ ಇದೆ.	There is a crocodile in the river.
+3730	ಸರಪಣಿ	sarapaNi	chain	noun		home	ಬಾಗಿಲಿಗೆ ಸರಪಣಿ ಹಾಕಿ.	Put the chain on the door.
+3731	ಸಂಕಷ್ಟ	sankashTa	hardship, difficulty	noun		feelings	ಅವರು ಸಂಕಷ್ಟದಲ್ಲಿ ಇದ್ದಾರೆ.	They are in hardship.
+3732	ಕಾರಾಗೃಹ	kaaraagruha	prison	noun		news	ಅವನು ಕಾರಾಗೃಹಕ್ಕೆ ಹೋದ.	He went to prison.
+3733	ನವೀಕರಿಸು	naviikarisu	to renew	verb		work	ಪಾಲಿಸಿ ನವೀಕರಿಸಬೇಕು.	The policy has to be renewed.
+3734	ದಿವಂಗತ	divangata	late (deceased)	adj		people	ದಿವಂಗತ ತಂದೆಯ ಫೋಟೋ ಇಲ್ಲಿದೆ.	Here is the photo of my late father.
+3735	ಹಾನಿಕಾರಕ	haanikaaraka	harmful	adj		health	ಸಿಗರೇಟ್ ಆರೋಗ್ಯಕ್ಕೆ ಹಾನಿಕಾರಕ.	Cigarettes are harmful to health.
+3736	ಅನುಭವಿ	anubhavi	experienced	adj		work	ನಮ್ಮ ಡ್ರೈವರ್ ಅನುಭವಿ.	Our driver is experienced.
+3737	ಸ್ಥಳಾಂತರ	sthaLaantara	shifting, relocation	noun		work	ಆಫೀಸ್ ಸ್ಥಳಾಂತರ ಆಗುತ್ತಿದೆ.	The office is being relocated.
+3738	ನೇಯ್ಗೆ	neyge	weaving	noun		work	ಇಲ್ಲಿ ಸೀರೆ ನೇಯ್ಗೆ ನಡೆಯುತ್ತದೆ.	Saree weaving is done here.
+3739	ರಕ್ತದೊತ್ತಡ	raktadottaDa	blood pressure	noun		health	ನನಗೆ ರಕ್ತದೊತ್ತಡ ಇದೆ.	I have blood pressure.
+3740	ತಾಸು	taasu	hour	noun	ಗಂಟೆ	time	ಒಂದು ತಾಸು ಕಾಯಿರಿ.	Wait one hour.
+3741	ಮಹಾವಿದ್ಯಾಲಯ	mahaavidyaalaya	college	noun	ಕಾಲೇಜು	school	ಮಗಳು ಮಹಾವಿದ್ಯಾಲಯಕ್ಕೆ ಹೋಗುತ್ತಾಳೆ.	My daughter goes to college.
+3742	ವೇಳಾಪಟ್ಟಿ	veLaapaTTi	timetable	noun		time	ಬಸ್ ವೇಳಾಪಟ್ಟಿ ನೋಡಿ.	Look at the bus timetable.
+3743	ಆಶಿಸು	aashisu	to hope, to wish	verb		feelings	ನೀವು ಬೇಗ ಗುಣವಾಗಲಿ ಎಂದು ಆಶಿಸುತ್ತೇನೆ.	I hope you recover soon.
+3744	ಉಸಿರಾಡು	usiraaDu	to breathe	verb		body	ನನಗೆ ಉಸಿರಾಡಲು ಕಷ್ಟ ಆಗುತ್ತಿದೆ.	I am finding it hard to breathe.
+3745	ಪ್ರಮಾಣಪತ್ರ	pramaaNapatra	certificate	noun		work	ಜನ್ಮ ಪ್ರಮಾಣಪತ್ರ ಬೇಕು.	A birth certificate is needed.
+3746	ನಡತೆ	naDate	conduct, behaviour	noun		describing	ಅವನ ನಡತೆ ಚೆನ್ನಾಗಿದೆ.	His behaviour is good.
+3747	ಹಗರಣ	hagaraNa	scam	noun		news	ದೊಡ್ಡ ಹಗರಣ ಬಯಲಾಯಿತು.	A big scam was exposed.
+3748	ಹೆಪ್ಪುಗಟ್ಟು	heppugaTTu	to clot, to curdle	verb		health	ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಿದೆ.	The blood has clotted.
+3749	ಶೀತಲ	shiitala	cold, chilled	adj		weather	ಶೀತಲ ಪಾನೀಯ ಬೇಡ.	No cold drinks, please.
+3750	ಪಲಾಯನ	palaayana	escape, fleeing	noun		actions	ಕಳ್ಳ ಪಲಾಯನ ಮಾಡಿದ.	The thief fled.
+3751	ಅತ್ಯಗತ್ಯ	atyagatya	essential	adj		describing	ನೀರು ಅತ್ಯಗತ್ಯ.	Water is essential.
+3752	ನಿಂಬೆ	nimbe	lemon	noun		food	ಚಿತ್ರಾನ್ನಕ್ಕೆ ನಿಂಬೆ ಹಣ್ಣು ಹಿಂಡಿ.	Squeeze lemon on the chitranna.
+3753	ಕಂಬಳಿ	kambaLi	blanket	noun		home	ಚಳಿಗೆ ಕಂಬಳಿ ಹೊದ್ದುಕೊಂಡೆ.	I covered myself with a blanket against the cold.
+3754	ಶಾಸಕ	shaasaka	MLA, legislator	noun		news	ನಮ್ಮ ಶಾಸಕರು ಬಂದಿದ್ದರು.	Our MLA had come.
+3755	ಸುವಾಸನೆ	suvaasane	fragrance	noun		food	ಅಡುಗೆಯ ಸುವಾಸನೆ ಬರುತ್ತಿದೆ.	The fragrance of cooking is coming.
+3756	ಆತ್ಮಕಥೆ	aatmakathe	autobiography	noun		school	ಅವರ ಆತ್ಮಕಥೆ ಓದಿದ್ದೇನೆ.	I have read his autobiography.
+3757	ಅಡೆತಡೆ	aDetaDe	obstacles	noun		describing	ಕೆಲಸದಲ್ಲಿ ಅಡೆತಡೆ ಬಂತು.	Obstacles came up in the work.
+3758	ಉಚ್ಚಾರಣೆ	uchchaaraNe	pronunciation	noun		school	ಅವನ ಇಂಗ್ಲಿಷ್ ಉಚ್ಚಾರಣೆ ಚೆನ್ನಾಗಿದೆ.	His English pronunciation is good.
+3759	ಆಯವ್ಯಯ	aayavyaya	budget	noun		money	ಸರ್ಕಾರದ ಆಯವ್ಯಯ ಮಂಡನೆಯಾಯಿತು.	The government budget was presented.
+3760	ರಾಜಕಾರಣ	raajakaaraNa	politics	noun		news	ಅವರು ರಾಜಕಾರಣಕ್ಕೆ ಬಂದರು.	He entered politics.
+3761	ಸಮವಸ್ತ್ರ	samavastra	uniform	noun		school	ಮಕ್ಕಳು ಸಮವಸ್ತ್ರ ಹಾಕುತ್ತಾರೆ.	The children wear uniforms.
+3762	ಆತ್ಮವಿಶ್ವಾಸ	aatmavishvaasa	self-confidence	noun		feelings	ಅವಳಿಗೆ ತುಂಬಾ ಆತ್ಮವಿಶ್ವಾಸ ಇದೆ.	She has a lot of confidence.
+3763	ಹಿಂದಿರುಗಿಸು	hindirugisu	to return, give back	verb		actions	ನನ್ನ ಪುಸ್ತಕ ಹಿಂದಿರುಗಿಸಿ.	Give back my book.
+3764	ಭಾಷಾಂತರಿಸು	bhaashaantarisu	to translate	verb		school	ಇದನ್ನು ಕನ್ನಡಕ್ಕೆ ಭಾಷಾಂತರಿಸಿ.	Translate this into Kannada.
+3765	ನಿಗಾ	nigaa	watch, close attention	noun		actions	ಮಗುವಿನ ಮೇಲೆ ನಿಗಾ ಇಡಿ.	Keep an eye on the child.
+3766	ಭೀಕರ	bhiikara	terrible, horrific	adj		describing	ಭೀಕರ ಅಪಘಾತ ನಡೆಯಿತು.	A terrible accident happened.
+3767	ವಿಷಕಾರಿ	vishakaari	poisonous	adj		health	ಈ ಹಾವು ವಿಷಕಾರಿ.	This snake is poisonous.
+3768	ಗುಬ್ಬಿ	gubbi	sparrow	noun		nature	ಅಂಗಳದಲ್ಲಿ ಗುಬ್ಬಿ ಬಂದಿದೆ.	A sparrow has come to the yard.
+3769	ಕೆಳಗಡೆ	keLagaDe	below, downstairs	adv		city	ಕೆಳಗಡೆ ಅಂಗಡಿ ಇದೆ.	There is a shop downstairs.
+3770	ಅನಗತ್ಯ	anagatya	unnecessary	adj		describing	ಅನಗತ್ಯ ಖರ್ಚು ಬೇಡ.	No unnecessary expenses.
+3771	ತರುಣ	taruNa	young man, youth	noun		people	ಒಬ್ಬ ತರುಣ ದಾರಿ ಕೇಳಿದ.	A young man asked for directions.
+3772	ಏರ್ಪಾಡು	erpaaDu	arrangement	noun		actions	ಊಟದ ಏರ್ಪಾಡು ಮಾಡಿದ್ದೇವೆ.	We have made arrangements for the meal.
+3773	ದಕ್ಷ	dakSha	efficient, capable	adj		describing	ಅವರು ದಕ್ಷ ಅಧಿಕಾರಿ.	He is an efficient officer.
+3774	ಪರವಾನಿಗೆ	paravaanige	licence, permit	noun		work	ಅಂಗಡಿಗೆ ಪರವಾನಿಗೆ ಬೇಕು.	The shop needs a licence.
+3775	ಮುಂಗಡ	mungaDa	advance, in advance	noun		money	ಟಿಕೆಟ್ ಮುಂಗಡ ಬುಕ್ ಮಾಡಿ.	Book the ticket in advance.
+3776	ಚಾರಣ	chaaraNa	trek	noun		travel	ನಾವು ಭಾನುವಾರ ಚಾರಣಕ್ಕೆ ಹೋಗುತ್ತೇವೆ.	We go trekking on Sunday.
+3777	ಟ್ಯಾಕ್ಸಿ	TyaaKsi	taxi	noun		travel	ಒಂದು ಟ್ಯಾಕ್ಸಿ ಕರೆಯಿರಿ.	Call a taxi.
+3778	ಕೆಸರು	kesaru	mud	noun		nature	ಮಳೆಯಿಂದ ರಸ್ತೆಯಲ್ಲಿ ಕೆಸರು.	The road is muddy from the rain.
+3779	ಬರಗಾಲ	baragaala	drought	noun		weather	ಈ ವರ್ಷ ಬರಗಾಲ ಬಂದಿದೆ.	A drought has come this year.
+3780	ಬಾಂಬು	baambu	bomb	noun		news	ಬಾಂಬು ಇದೆ ಎಂಬ ವದಂತಿ ಹರಡಿತು.	A rumour spread that there was a bomb.
+3781	ಓಡಾಡು	oDaaDu	to move around, to commute	verb		actions	ನಾನು ದಿನಾ ಬಸ್‌ನಲ್ಲಿ ಓಡಾಡುತ್ತೇನೆ.	I commute by bus every day.
+3782	ಗುಮ್ಮಟ	gummaTa	dome	noun		city	ಗೋಳ ಗುಮ್ಮಟ ಬಿಜಾಪುರದಲ್ಲಿದೆ.	Gol Gumbaz is in Bijapur.
+3783	ವದಂತಿ	vadanti	rumour	noun		news	ಇದು ಬರೀ ವದಂತಿ.	This is just a rumour.
+3784	ತಲೆಮಾರು	talemaaru	generation	noun		family	ನಮ್ಮ ಮನೆಯಲ್ಲಿ ಮೂರು ತಲೆಮಾರು ಇದೆ.	There are three generations in our house.
+3785	ಗಲ್ಲಾ	gallaa	cash counter, till	noun		money	ಹಣ ಗಲ್ಲಾದಲ್ಲಿ ಇದೆ.	The money is in the till.
+3786	ಬಗೆಬಗೆಯ	bagebageya	various, many kinds of	adj		describing	ಅಂಗಡಿಯಲ್ಲಿ ಬಗೆಬಗೆಯ ಸ್ವೀಟ್ ಇದೆ.	The shop has many kinds of sweets.
+3787	ಸೊಗಸಾದ	sogasaada	elegant, lovely	adj		describing	ಅದು ಸೊಗಸಾದ ಮನೆ.	That is a lovely house.
+3788	ಸ್ಟಡಿ	sTaDi	study	noun		school	ನಾಳೆ ಪರೀಕ್ಷೆ, ಸ್ಟಡಿ ಮಾಡಬೇಕು.	The exam is tomorrow, I have to study.
+3789	ಪಿಜ್ಜಾ	pijjaa	pizza	noun		food	ಮಕ್ಕಳಿಗೆ ಪಿಜ್ಜಾ ಇಷ್ಟ.	The children like pizza.
+3790	ಕಮಿಟಿ	kamiTi	committee	noun		work	ಕಮಿಟಿ ಮೀಟಿಂಗ್ ನಾಳೆ.	The committee meeting is tomorrow.
+3791	ಘನತೆ	ghanate	dignity	noun		feelings	ಅವರು ಘನತೆಯಿಂದ ಮಾತಾಡಿದರು.	He spoke with dignity.
+3792	ಅಚ್ಚರಿ	achchari	surprise	noun		feelings	ಅಚ್ಚರಿಯಾಯಿತು!	I was surprised!
+3793	ದಿನಚರಿ	dinachari	daily routine; diary	noun		time	ನನ್ನ ದಿನಚರಿ ಬೆಳಿಗ್ಗೆ ಐದಕ್ಕೆ ಶುರು.	My daily routine starts at five.
+3794	ದಸ್ತಾವೇಜು	dastaavejhu	document, deed	noun		work	ಜಮೀನಿನ ದಸ್ತಾವೇಜು ತನ್ನಿ.	Bring the land deed.
+3795	ಬಿಲ್ಲೆ	bille	badge, token	noun		work	ಆಫೀಸಿನಲ್ಲಿ ಬಿಲ್ಲೆ ಹಾಕಿಕೊಳ್ಳಬೇಕು.	You must wear a badge in the office.
+3796	ಗಮನಹರಿಸು	gamanaharisu	to pay attention	verb		actions	ಓದಿನ ಮೇಲೆ ಗಮನಹರಿಸಿ.	Focus on your studies.
+3797	ಬಡ್ತಿ	baDti	promotion	noun		work	ಅವನಿಗೆ ಬಡ್ತಿ ಸಿಕ್ಕಿತು.	He got a promotion.
+3798	ಬೆರಳಚ್ಚು	beralachchu	fingerprint; typing	noun		work	ಇಲ್ಲಿ ಬೆರಳಚ್ಚು ಕೊಡಿ.	Give your fingerprint here.
+3799	ಸೋದರಿ	sodari	sister	noun		family	ಅವಳು ನನ್ನ ಸೋದರಿ.	She is my sister.
+3800	ಹಲ್ಲೆ	halle	assault, attack	noun		news	ಅವನ ಮೇಲೆ ಹಲ್ಲೆ ನಡೆಯಿತು.	He was assaulted.
+3801	ಮಾಂಸಾಹಾರಿ	maamsaahaari	non-vegetarian	adj		food	ನಾವು ಮಾಂಸಾಹಾರಿಗಳು.	We are non-vegetarians.
+3802	ಸಂಕಲ್ಪ	sankalpa	resolve, vow	noun		actions	ಹೊಸ ವರ್ಷಕ್ಕೆ ಒಂದು ಸಂಕಲ್ಪ ಮಾಡಿದೆ.	I made a resolution for the new year.
+3803	ದುರುಪಯೋಗ	durupayoga	misuse	noun		actions	ಹಣದ ದುರುಪಯೋಗ ಆಯಿತು.	The money was misused.
+3804	ನವರಾತ್ರಿ	navaraatri	Navaratri	noun		time	ನವರಾತ್ರಿಗೆ ಬೊಂಬೆ ಇಡುತ್ತೇವೆ.	We set up dolls for Navaratri.
+3805	ಚಿರತೆ	chirate	leopard	noun		nature	ಕಾಡಿನಲ್ಲಿ ಚಿರತೆ ಇದೆ.	There is a leopard in the forest.
+3806	ಹೈಸ್ಕೂಲು	haiskuulu	high school	noun		school	ಮಗ ಹೈಸ್ಕೂಲಿಗೆ ಹೋಗುತ್ತಾನೆ.	My son goes to high school.
+3807	ಹುಣ್ಣಿಮೆ	huNNime	full moon day	noun		time	ಇವತ್ತು ಹುಣ್ಣಿಮೆ.	Today is a full moon day.
+3808	ವೇಷಭೂಷಣ	veshabhuushaNa	costume, attire	noun		home	ನಾಟಕದ ವೇಷಭೂಷಣ ಸುಂದರವಾಗಿತ್ತು.	The costumes of the play were beautiful.
+3809	ಸರ್ಪ	sarpa	snake (formal)	noun		nature	ದೇವಸ್ಥಾನದ ಹತ್ತಿರ ಸರ್ಪ ಇತ್ತು.	There was a snake near the temple.
+3810	ಸಮೃದ್ಧಿ	samruddhi	prosperity, abundance	noun		describing	ಮನೆಯಲ್ಲಿ ಸುಖ ಸಮೃದ್ಧಿ ಇರಲಿ.	May there be happiness and prosperity at home.
+3811	ಮೆಟ್ರೋ	meTro	metro	noun		travel	ನಾನು ಮೆಟ್ರೋದಲ್ಲಿ ಆಫೀಸ್‌ಗೆ ಹೋಗುತ್ತೇನೆ.	I go to the office by metro.
+3812	ಕಸೂತಿ	kasuuti	embroidery	noun		home	ಈ ಸೀರೆಯ ಮೇಲೆ ಕಸೂತಿ ಇದೆ.	This saree has embroidery.
+3813	ತುಳಸಿ	tuLasi	tulsi (holy basil)	noun		nature	ಮನೆ ಮುಂದೆ ತುಳಸಿ ಗಿಡ ಇದೆ.	There is a tulsi plant in front of the house.
+3814	ಮೊಳಕೆ	moLake	sprout	noun		food	ಮೊಳಕೆ ಕಾಳು ತಿನ್ನಿ.	Eat sprouted grains.
+3815	ಅಮೃತ	amruta	nectar	noun		food	ಇದು ಅಮೃತಕ್ಕೆ ಸಮಾನ.	This is like nectar.
+3816	ವ್ಯಂಗ್ಯ	vyangya	sarcasm, irony	noun		describing	ಅವನ ಮಾತಿನಲ್ಲಿ ವ್ಯಂಗ್ಯ ಇತ್ತು.	There was sarcasm in his words.
+3817	ದನಿ	dani	voice	noun		body	ಅವಳ ದನಿ ಮಧುರ.	Her voice is sweet.
+3818	ರಥೋತ್ಸವ	rathotsava	chariot festival	noun		time	ಊರಿನಲ್ಲಿ ರಥೋತ್ಸವ ನಡೆಯುತ್ತದೆ.	A chariot festival is held in the town.
+3819	ಸೀಳು	siLu	to split, a split	verb		actions	ಕಟ್ಟಿಗೆ ಸೀಳಿ.	Split the wood.
+3820	ಸಹಾಯಧನ	sahaayadhana	grant, subsidy	noun		money	ರೈತರಿಗೆ ಸಹಾಯಧನ ಸಿಗುತ್ತದೆ.	Farmers get a subsidy.
+3821	ದೌರ್ಬಲ್ಯ	daurbalya	weakness	noun		describing	ಇದು ನನ್ನ ದೌರ್ಬಲ್ಯ.	This is my weakness.
+3822	ಆವೇಶ	aaveasha	rage, fervour	noun		feelings	ಆವೇಶದಲ್ಲಿ ಏನೂ ಹೇಳಬೇಡ.	Don't say anything in a rage.
+3823	ಒಗಟು	ogaTu	riddle	noun		actions	ಅಜ್ಜಿ ಮಕ್ಕಳಿಗೆ ಒಗಟು ಹೇಳಿದರು.	Grandmother told the children a riddle.
+3824	ಅನಾಹುತ	anaahuta	disaster, mishap	noun		news	ದೊಡ್ಡ ಅನಾಹುತ ತಪ್ಪಿತು.	A big disaster was averted.
+3825	ವೈರಾಣು	vairaaNu	virus	noun		health	ಇದು ವೈರಾಣು ಜ್ವರ.	This is a viral fever.
+3826	ಒಂದೊಮ್ಮೆ	ondomme	once, if ever	adv		time	ಒಂದೊಮ್ಮೆ ಮಳೆ ಬಂದರೆ ಏನು ಮಾಡುವುದು?	What to do if it rains?
+3827	ಒಳ್ಳೆ	oLLe	good (spoken form)	adj		describing	ಒಳ್ಳೆ ಹುಡುಗ ಅವನು.	He is a good boy.
+3828	ಬೆಚ್ಚಗಿನ	beccagina	warm	adj		weather	ಬೆಚ್ಚಗಿನ ನೀರು ಕೊಡಿ.	Give me warm water.
+3829	ಆರೋಗ್ಯವಂತ	aarogyavanta	healthy	adj		health	ಅವನು ಆರೋಗ್ಯವಂತ ಮಗು.	He is a healthy child.
+3830	ಕಾವಲು	kaavalu	guard, watch	noun		work	ರಾತ್ರಿ ಕಾವಲು ಇರುತ್ತದೆ.	There is a guard at night.
+3831	ಸೌಮ್ಯ	saumya	gentle, mild	adj		describing	ಅವರದು ಸೌಮ್ಯ ಸ್ವಭಾವ.	He has a gentle nature.
+3832	ಮರುಪಾವತಿ	marupaavati	refund, repayment	noun		money	ಹಣ ಮರುಪಾವತಿ ಆಗುತ್ತದೆ.	The money will be refunded.
+3833	ಸೊಬಗು	sobagu	beauty, charm	noun		describing	ಹಳ್ಳಿಯ ಸೊಬಗು ಚೆನ್ನಾಗಿದೆ.	The charm of the village is lovely.
+3834	ಮುಖಪುಟ	mukhapuTa	cover page, home page	noun		tech	ವೆಬ್‌ಸೈಟ್‌ನ ಮುಖಪುಟ ತೆರೆಯಿರಿ.	Open the website's home page.
+3835	ದಿನಾಚರಣೆ	dinaacharaNe	day celebration	noun		time	ಇವತ್ತು ಮಹಿಳಾ ದಿನಾಚರಣೆ.	Today is Women's Day.
+3836	ಧಾವಿಸು	dhaavisu	to rush	verb		actions	ಜನರು ಸ್ಥಳಕ್ಕೆ ಧಾವಿಸಿದರು.	People rushed to the spot.
+3837	ಮಾಲಿಕ	maalika	owner	noun		work	ಅಂಗಡಿ ಮಾಲಿಕ ಬಂದರು.	The shop owner came.
+3838	ಕೂಡಾ	kuDaa	also, too	particle	ಕೂಡ	grammar-words	ನಾನು ಕೂಡಾ ಬರುತ್ತೇನೆ.	I will come too.
+3839	ಈಗಲೂ	iigalu	even now, still	adv		time	ಅವರು ಈಗಲೂ ಅಲ್ಲೇ ಇದ್ದಾರೆ.	He is still there.
+3840	ಕೆಲವೇ	kelave	only a few	adj		describing	ಕೆಲವೇ ಜನ ಬಂದರು.	Only a few people came.
+3841	ಇದೊಂದು	idondu	this one (thing)	pron		grammar-words	ಇದೊಂದು ಒಳ್ಳೆಯ ವಿಷಯ.	This is a good thing.
+3842	ತೆಲುಗು	telugu	Telugu	noun		school	ಅವರು ತೆಲುಗು ಮಾತಾಡುತ್ತಾರೆ.	He speaks Telugu.
+3843	ತಮಿಳು	tamiLu	Tamil	noun		school	ನನಗೆ ತಮಿಳು ಸ್ವಲ್ಪ ಬರುತ್ತದೆ.	I know a little Tamil.
+3844	ಹಿಂದಕ್ಕೆ	hindakke	backwards, back	adv		grammar-words	ಸ್ವಲ್ಪ ಹಿಂದಕ್ಕೆ ಹೋಗಿ.	Go back a little.
+3845	ಶ್ರೀಮತಿ	shriimati	Mrs.	noun		people	ಶ್ರೀಮತಿ ಲಕ್ಷ್ಮಿ ಬಂದಿದ್ದಾರೆ.	Mrs. Lakshmi has come.
+3846	ತಕ್ಷಣವೇ	takshaNave	immediately	adv		time	ತಕ್ಷಣವೇ ಬನ್ನಿ.	Come immediately.
+3847	ಪ್ರಾಯಶಃ	praayashaH	probably	adv		grammar-words	ಪ್ರಾಯಶಃ ಅವನು ಬರುವುದಿಲ್ಲ.	He probably won't come.
+3848	ಸಮತೋಲನ	samatolana	balance	noun		describing	ಸೈಕಲ್‌ನಲ್ಲಿ ಸಮತೋಲನ ಬೇಕು.	You need balance on a cycle.
+3849	ಈಚೆಗೆ	iicheg	recently	adv		time	ಈಚೆಗೆ ಮಳೆ ಜಾಸ್ತಿ.	There is more rain recently.
+3850	ಫೆಬ್ರುವರಿ	phebruvari	February	noun		time	ಫೆಬ್ರುವರಿಯಲ್ಲಿ ಮದುವೆ ಇದೆ.	The wedding is in February.
+3851	ಯುನಿವರ್ಸಿಟಿ	yunivarsiTi	university	noun		school	ಅವಳು ಯುನಿವರ್ಸಿಟಿಯಲ್ಲಿ ಓದುತ್ತಾಳೆ.	She studies at the university.
+3852	ಉದ್ಯಾನವನ	udyaanavana	park, garden	noun		city	ಸಂಜೆ ಉದ್ಯಾನವನದಲ್ಲಿ ವಾಕ್ ಮಾಡುತ್ತೇನೆ.	I walk in the park in the evening.
+3853	ಹಾಗೇ	haage	like that, as it is	adv		describing	ಹಾಗೇ ಇರಲಿ.	Let it be as it is.
+3854	ಸರಕಾರಿ	sarakaari	government (adj)	adj		work	ಅವರು ಸರಕಾರಿ ಕೆಲಸದಲ್ಲಿ ಇದ್ದಾರೆ.	He is in a government job.
+3855	ಮಹಾಭಾರತ	mahaabhaarata	the Mahabharata	noun		school	ನಾವು ಮಹಾಭಾರತ ಓದಿದ್ದೇವೆ.	We have read the Mahabharata.
+3856	ರಾಮಾಯಣ	raamaayaNa	the Ramayana	noun		school	ರಾಮಾಯಣ ಧಾರಾವಾಹಿ ನೋಡಿದೆವು.	We watched the Ramayana serial.
+3857	ಉದ್ದನೆಯ	uddaneya	long	adj		describing	ಅವಳಿಗೆ ಉದ್ದನೆಯ ಕೂದಲು ಇದೆ.	She has long hair.
+3858	ಗೋವಾ	govaa	Goa	noun		travel	ನಾವು ಗೋವಾಕ್ಕೆ ಹೋಗಿದ್ದೆವು.	We went to Goa.
+3859	ಕಾಶ್ಮೀರ	kaashmiira	Kashmir	noun		travel	ಕಾಶ್ಮೀರ ತುಂಬಾ ಸುಂದರ.	Kashmir is very beautiful.
+3860	ಹಿಮಾಲಯ	himaalaya	the Himalayas	noun		nature	ನಾವು ಹಿಮಾಲಯಕ್ಕೆ ಚಾರಣ ಹೋದೆವು.	We went trekking in the Himalayas.
+3861	ಋಷಿ	rushi	sage	noun		people	ಹಿಂದೆ ಋಷಿಗಳು ಕಾಡಿನಲ್ಲಿ ಇರುತ್ತಿದ್ದರು.	In the past, sages lived in the forest.
+3862	ಮರಾಠಿ	maraaThi	Marathi	noun		school	ಅವರು ಮರಾಠಿ ಮಾತಾಡುತ್ತಾರೆ.	They speak Marathi.
+3863	ಮಲಯಾಳಂ	malayaaLam	Malayalam	noun		school	ನನ್ನ ಗೆಳತಿ ಮಲಯಾಳಂ ಮಾತಾಡುತ್ತಾಳೆ.	My friend speaks Malayalam.
+3864	ಉರ್ದು	urdu	Urdu	noun		school	ಅವರು ಉರ್ದು ಓದುತ್ತಾರೆ.	He reads Urdu.
+3865	ತುಳು	tuLu	Tulu	noun		school	ಮಂಗಳೂರಿನಲ್ಲಿ ತುಳು ಮಾತಾಡುತ್ತಾರೆ.	People speak Tulu in Mangaluru.
+3866	ಬಂಗಾಳಿ	bangaaLi	Bengali	noun		school	ಅವನು ಬಂಗಾಳಿ ಭಾಷೆ ಕಲಿಯುತ್ತಿದ್ದಾನೆ.	He is learning the Bengali language.
+3867	ಆಂಗ್ಲ	aangla	English (formal)	adj		school	ಅವರು ಆಂಗ್ಲ ಮಾಧ್ಯಮ ಶಾಲೆಯಲ್ಲಿ ಓದಿದರು.	He studied in an English-medium school.
+3868	ರಷ್ಯಾ	rashyaa	Russia	noun		travel	ಅವನು ರಷ್ಯಾಕ್ಕೆ ಹೋಗಿದ್ದಾನೆ.	He has gone to Russia.
+3869	ಜರ್ಮನಿ	jarmani	Germany	noun		travel	ನನ್ನ ಮಗ ಜರ್ಮನಿಯಲ್ಲಿ ಇದ್ದಾನೆ.	My son is in Germany.
+3870	ಶ್ರೀಲಂಕಾ	shriilankaa	Sri Lanka	noun		travel	ನಾವು ಶ್ರೀಲಂಕಾಕ್ಕೆ ಹೋಗೋಣ.	Let's go to Sri Lanka.
+3871	ಕೆನಡಾ	kenaDaa	Canada	noun		travel	ಅವಳ ತಂಗಿ ಕೆನಡಾದಲ್ಲಿ ಇದ್ದಾಳೆ.	Her younger sister is in Canada.
+3872	ಆಫ್ರಿಕ	aaphrika	Africa	noun		travel	ಆಫ್ರಿಕದಲ್ಲಿ ಆನೆಗಳು ಇವೆ.	There are elephants in Africa.
+3873	ಚೆನ್ನೈ	chennai	Chennai	noun		travel	ನಾನು ಚೆನ್ನೈಗೆ ರೈಲಿನಲ್ಲಿ ಹೋದೆ.	I went to Chennai by train.
+3874	ಲಂಡನ್	landan	London	noun		travel	ಅವನು ಲಂಡನ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ.	He works in London.
+3875	ಬಾಂಗ್ಲಾದೇಶ	baanglaadesha	Bangladesh	noun		travel	ಬಾಂಗ್ಲಾದೇಶ ನಮ್ಮ ನೆರೆಯ ದೇಶ.	Bangladesh is our neighbouring country.
+3876	ಜಾಹಿರಾತು	jaahiraatu	advertisement	noun		news	ಟಿವಿಯಲ್ಲಿ ಹೊಸ ಜಾಹಿರಾತು ಬಂತು.	A new advertisement came on TV.
+3877	ಅಷ್ಟೊಂದು	ashtondu	that much, so much	adj		describing	ಅಷ್ಟೊಂದು ಹಣ ನನ್ನ ಹತ್ತಿರ ಇಲ್ಲ.	I don't have that much money.
+3878	ಶೀಘ್ರದಲ್ಲೇ	shiighradalle	soon	adv		time	ಶೀಘ್ರದಲ್ಲೇ ಬರುತ್ತೇನೆ.	I will come soon.
+3879	ಕಲ್ಕತ್ತ	kalkatta	Kolkata	noun		travel	ಅವರು ಕಲ್ಕತ್ತಕ್ಕೆ ಹೋಗಿದ್ದಾರೆ.	He has gone to Kolkata.
+3880	ನೇಪಾಳ	nepaaLa	Nepal	noun		travel	ನೇಪಾಳದಲ್ಲಿ ಪರ್ವತಗಳು ಇವೆ.	There are mountains in Nepal.
+3881	ಬ್ರಿಟನ್	briTan	Britain	noun		travel	ಅವಳು ಬ್ರಿಟನ್‌ನಲ್ಲಿ ಓದಿದಳು.	She studied in Britain.
+3882	ಮಹಾತ್ಮ	mahaatma	Mahatma, great soul	noun		people	ಮಹಾತ್ಮ ಗಾಂಧಿ ದೇಶದ ನಾಯಕ.	Mahatma Gandhi was a leader of the nation.
+3883	ವರ್ಷಕ್ಕೊಮ್ಮೆ	varshakkomme	once a year	adv		time	ನಾವು ವರ್ಷಕ್ಕೊಮ್ಮೆ ಊರಿಗೆ ಹೋಗುತ್ತೇವೆ.	We go to our village once a year.
+3884	ಪರಿಣಿತ	pariNita	expert	noun		work	ಅವರು ಈ ವಿಷಯದಲ್ಲಿ ಪರಿಣಿತರು.	He is an expert in this subject.
+3885	ರಾಜ್ಯಪಾಲ	raajyapaala	governor	noun		news	ರಾಜ್ಯಪಾಲರು ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಬಂದರು.	The governor came to the event.
+3886	ಯಕೃತ್ತು	yakruttu	liver	noun		body	ಯಕೃತ್ತಿನ ಆರೋಗ್ಯ ಮುಖ್ಯ.	The liver's health is important.
+3887	ಆರ್ಮಿ	aarmi	army	noun		work	ಅವನ ಅಣ್ಣ ಆರ್ಮಿಯಲ್ಲಿ ಇದ್ದಾನೆ.	His elder brother is in the army.
+3888	ಸೇವಕ	sevaka	servant, attendant	noun		work	ದೇವಸ್ಥಾನದ ಸೇವಕ ಬಂದರು.	The temple attendant came.
+3889	ಆಸನ	aasana	seat; yoga posture	noun		travel	ನಿಮ್ಮ ಆಸನ ಸಂಖ್ಯೆ ಏನು?	What is your seat number?
+3890	ವಿಸ್ಕಿ	viski	whisky	noun		food	ಅವನು ವಿಸ್ಕಿ ಕುಡಿಯುವುದಿಲ್ಲ.	He doesn't drink whisky.
+3891	ಗುಜರಾತಿ	gujaraati	Gujarati	noun		school	ಅವರು ಗುಜರಾತಿ ಮಾತಾಡುತ್ತಾರೆ.	They speak Gujarati.
+3892	ವಿದ್ಯುಚ್ಛಕ್ತಿ	vidyuchchhakti	electricity	noun		home	ಹಳ್ಳಿಗೆ ವಿದ್ಯುಚ್ಛಕ್ತಿ ಬಂದಿದೆ.	Electricity has come to the village.
+3893	ಕಾಶಿ	kaashi	Kashi (Varanasi)	noun		travel	ಅಜ್ಜಿ ಕಾಶಿಗೆ ಹೋಗಿ ಬಂದರು.	Grandmother went to Kashi and came back.
+3894	ವಿಜಯಪುರ	vijayapura	Vijayapura	noun		travel	ವಿಜಯಪುರದಲ್ಲಿ ಗೋಳ ಗುಮ್ಮಟ ಇದೆ.	Gol Gumbaz is in Vijayapura.
+3895	ನೀಲಗಿರಿ	niilagiri	Nilgiris	noun		nature	ನೀಲಗಿರಿ ಬೆಟ್ಟಗಳಲ್ಲಿ ಚಹಾ ತೋಟ ಇದೆ.	There are tea estates in the Nilgiri hills.
+3896	ಅಗಲವಾದ	agalavaada	wide	adj		describing	ಇದು ಅಗಲವಾದ ರಸ್ತೆ.	This is a wide road.
+3897	ಭಾರವಾದ	bhaaravaada	heavy	adj		describing	ಭಾರವಾದ ಚೀಲ ಎತ್ತಬೇಡಿ.	Don't lift a heavy bag.
+3898	ಹೀಗೆಯೇ	hiigeye	just like this	adv		describing	ಹೀಗೆಯೇ ಮುಂದುವರೆಸಿ.	Keep going just like this.
+3899	ನೇರವಾದ	neravaada	direct, straight	adj		describing	ನನಗೆ ನೇರವಾದ ಉತ್ತರ ಬೇಕು.	I need a direct answer.
+3900	ಹೆಸರುವಾಸಿ	hesaruvaasi	famous, well-known	adj		describing	ಈ ಊರು ಮೈಸೂರು ಪಾಕ್‌ಗೆ ಹೆಸರುವಾಸಿ.	This town is famous for Mysore pak.
+3901	ಅಗತ್ಯವಿಲ್ಲ	agatyavilla	not necessary	verb		grammar-words	ನೀವು ಬರುವ ಅಗತ್ಯವಿಲ್ಲ.	You don't need to come.
+3902	ರದ್ದು	raddu	cancelled, cancellation	noun		actions	ಮಳೆಯಿಂದ ಮ್ಯಾಚ್ ರದ್ದು ಆಯಿತು.	The match was cancelled due to rain.
+3903	ಡಿವಿಡಿ	DiviDi	DVD	noun		tech	ಹಳೆಯ ಡಿವಿಡಿ ಪ್ಲೇಯರ್ ಇದೆ.	There is an old DVD player.
+3904	ಮೂತ್ರಪಿಂಡ	muutrapinDa	kidney	noun		body	ಅವರ ಮೂತ್ರಪಿಂಡ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲ.	His kidneys are not working properly.
+3905	ಹವೆ	have	climate, air	noun		weather	ಬೆಂಗಳೂರಿನ ಹವೆ ಚೆನ್ನಾಗಿದೆ.	Bengaluru's climate is nice.
+3906	ಸಾಕ್ಷ್ಯಚಿತ್ರ	saakshyachitra	documentary	noun		news	ನಿನ್ನೆ ಒಂದು ಸಾಕ್ಷ್ಯಚಿತ್ರ ನೋಡಿದೆ.	I watched a documentary yesterday.
+3907	ವ್ಯಂಗ್ಯಚಿತ್ರ	vyangyachitra	cartoon	noun		news	ಪೇಪರ್‌ನಲ್ಲಿ ವ್ಯಂಗ್ಯಚಿತ್ರ ಬರುತ್ತದೆ.	A cartoon appears in the newspaper.
+3908	ನವದೆಹಲಿ	navadehali	New Delhi	noun		travel	ಅವರು ನವದೆಹಲಿಗೆ ಹೋಗಿದ್ದಾರೆ.	He has gone to New Delhi.
+3909	ಜರ್ಮನ್	jarman	German	noun		school	ನನ್ನ ಗೆಳೆಯ ಜರ್ಮನ್ ಕಲಿಯುತ್ತಿದ್ದಾನೆ.	My friend is learning German.
+3910	ಸರಾಗವಾಗಿ	saraagavaagi	smoothly, fluently	adv		describing	ಅವಳು ಕನ್ನಡ ಸರಾಗವಾಗಿ ಮಾತಾಡುತ್ತಾಳೆ.	She speaks Kannada fluently.
+3911	ಸುಟ್ಟ	suTTa	burnt	adj		describing	ಸುಟ್ಟ ವಾಸನೆ ಬರುತ್ತಿದೆ.	There is a smell of burning.
+3912	ಜಪಾನು	japaanu	Japan	noun		travel	ಜಪಾನು ತುಂಬಾ ಸ್ವಚ್ಛ ದೇಶ.	Japan is a very clean country.
+3913	ಕೊರಿಯಾ	koriyaa	Korea	noun		travel	ಕೊರಿಯಾ ಸಿನಿಮಾಗಳು ಪ್ರಸಿದ್ಧ.	Korean films are famous.
+3914	ಭಕ್ತಾದಿಗಳು	bhaktaadigaLu	devotees	noun		people	ದೇವಸ್ಥಾನದಲ್ಲಿ ಭಕ್ತಾದಿಗಳು ತುಂಬಿದ್ದರು.	The temple was full of devotees.
+3915	ನಯವಾದ	nayavaada	smooth	adj		describing	ಈ ಬಟ್ಟೆ ನಯವಾಗಿದೆ.	This cloth is smooth.
+3916	ದೃಢವಾದ	druDhavaada	firm, strong	adj		describing	ಅವರದು ದೃಢವಾದ ನಿರ್ಧಾರ.	His decision is firm.
+3917	ಗಾಢವಾದ	gaaDhavaada	deep, dark (colour)	adj		describing	ನನಗೆ ಗಾಢವಾದ ಬಣ್ಣ ಇಷ್ಟ.	I like deep colours.
+3918	ಭವ್ಯವಾದ	bhavyavaada	grand, magnificent	adj		describing	ಅದು ಭವ್ಯವಾದ ಮನೆ.	That is a magnificent house.
+3919	ಬಿಹಾರ	bihaara	Bihar	noun		travel	ಅವನು ಬಿಹಾರದವನು.	He is from Bihar.
+3920	ಅಚ್ಚ	achcha	pure, clean	adj		describing	ಅವರು ಅಚ್ಚ ಕನ್ನಡದಲ್ಲಿ ಮಾತಾಡುತ್ತಾರೆ.	He speaks pure Kannada.
+3921	ಏಳಿಗೆ	eLige	progress, prosperity	noun		describing	ನಿಮ್ಮ ಏಳಿಗೆ ನೋಡಿ ಖುಷಿ ಆಯಿತು.	I was happy to see your progress.
+3922	ಹಗುರವಾದ	haguravaada	light (in weight)	adj		describing	ಹಗುರವಾದ ಬ್ಯಾಗ್ ಕೊಡಿ.	Give me a light bag.
+3923	ಫಿಲಂ	philam	film, movie	noun		news	ನಾವು ಹೊಸ ಫಿಲಂ ನೋಡಿದೆವು.	We watched a new film.
+3924	ವಿಮಾನನಿಲ್ದಾಣ	vimaananildaaNa	airport	noun		travel	ವಿಮಾನನಿಲ್ದಾಣ ಇಲ್ಲಿಂದ ತುಂಬಾ ದೂರ.	The airport is very far from here.
+3925	ಐಷಾರಾಮಿ	aishaaraami	luxurious	adj		describing	ಅವರದು ಐಷಾರಾಮಿ ಜೀವನ.	He lives a luxurious life.
+3926	ನುಣ್ಣಗೆ	nuNNage	smoothly, finely	adv		describing	ಇದನ್ನು ನುಣ್ಣಗೆ ರುಬ್ಬಿ.	Grind this finely.
+3927	ಸೆಕೆಂಡರಿ	sekanDari	secondary	adj		school	ಅವಳು ಸೆಕೆಂಡರಿ ಸ್ಕೂಲ್ ಟೀಚರ್.	She is a secondary school teacher.
+3928	ಉಪನ್ಯಾಸಕ	upanyaasaka	lecturer	noun		school	ಅವರು ಕಾಲೇಜಿನಲ್ಲಿ ಉಪನ್ಯಾಸಕರು.	He is a lecturer at a college.
+3929	ಅಪ್ಪಟ	appaTa	pure, genuine	adj		describing	ಇದು ಅಪ್ಪಟ ಚಿನ್ನ.	This is pure gold.
+3930	ಆಡಿಯೋ	aaDiyo	audio	noun		tech	ಆಡಿಯೋ ಕೇಳಿಸುತ್ತಿಲ್ಲ.	The audio is not audible.
+3931	ಕಠಿಣವಾದ	kaThiNavaada	hard, difficult	adj		describing	ಇದು ಕಠಿಣವಾದ ಪ್ರಶ್ನೆ.	This is a hard question.
+3932	ಬೆಲೆಬಾಳುವ	belebaaLuva	valuable	adj		describing	ಬೆಲೆಬಾಳುವ ವಸ್ತು ಲಾಕರ್‌ನಲ್ಲಿ ಇಡಿ.	Keep valuable things in the locker.
+3933	ಪೊದೆ	pode	bush, shrub	noun		nature	ಪೊದೆಯಲ್ಲಿ ಹಾವು ಇತ್ತು.	There was a snake in the bush.
+3934	ಇತ್ತೀಚೆಗಿನ	ittiichegina	recent	adj		time	ಇತ್ತೀಚೆಗಿನ ಸುದ್ದಿ ಏನು?	What is the latest news?
+3935	ಬಲಿಷ್ಠ	balishTha	strong, powerful	adj		describing	ಅವನು ಬಲಿಷ್ಠ ಯುವಕ.	He is a strong young man.
+3936	ಭರ್ತಿ	bharti	full, filled	adj		describing	ಫಾರ್ಮ್ ಭರ್ತಿ ಮಾಡಿ.	Fill the form.
+3937	ಗೂಬೆ	guube	owl	noun		nature	ರಾತ್ರಿ ಗೂಬೆ ಕೂಗುತ್ತದೆ.	The owl hoots at night.
+3938	ತುರ್ತುಸ್ಥಿತಿ	turtusthiti	emergency	noun		health	ಇದು ತುರ್ತುಸ್ಥಿತಿ, ಬೇಗ ಬನ್ನಿ.	This is an emergency, come quickly.
+3939	ವೃತ್ತಪತ್ರಿಕೆ	vruttapatrike	newspaper	noun		news	ಅಪ್ಪ ವೃತ್ತಪತ್ರಿಕೆ ಓದುತ್ತಾರೆ.	Father reads the newspaper.
+3940	ಸಂಬಾರ	sambaara	spices	noun		food	ಸಂಬಾರ ಪದಾರ್ಥಗಳು ಬೇಕು.	We need spices.
+3941	ಬುದ್ಧಿವಂತಿಕೆ	buddhivantike	intelligence, cleverness	noun		describing	ಅವಳ ಬುದ್ಧಿವಂತಿಕೆ ಮೆಚ್ಚಬೇಕು.	Her intelligence deserves praise.
+3942	ಮನವರಿಕೆ	manavarike	conviction, making someone understand	noun		actions	ಅವರಿಗೆ ಮನವರಿಕೆ ಮಾಡಿಕೊಡಿ.	Make him understand.
+3943	ಬೃಹತ್	bruhat	huge	adj		describing	ಅದು ಬೃಹತ್ ಕಟ್ಟಡ.	That is a huge building.
+3944	ಮನೋಹರ	manohara	lovely, charming	adj		describing	ಇಲ್ಲಿನ ದೃಶ್ಯ ಮನೋಹರ.	The view here is charming.
+3945	ಸರಿಸುಮಾರಾಗಿ	sarisumaaraagi	approximately	adv		numbers	ಸರಿಸುಮಾರಾಗಿ ಐವತ್ತು ಜನ ಬಂದರು.	Approximately fifty people came.
+3946	ಹೆಚ್ಚೆಂದರೆ	hechchendare	at the most	adv		numbers	ಹೆಚ್ಚೆಂದರೆ ಹತ್ತು ನಿಮಿಷ ಬೇಕು.	It will take ten minutes at the most.
+3947	ಹೇಗೋ	hego	somehow	adv		describing	ಹೇಗೋ ಕೆಲಸ ಮುಗಿಯಿತು.	The work got finished somehow.
+3948	ಎಲ್ಲೆಲ್ಲೂ	ellellu	everywhere	adv		city	ಎಲ್ಲೆಲ್ಲೂ ಜನ ಇದ್ದರು.	There were people everywhere.
+3949	ಯಾರೇ	yaare	whoever	pron		grammar-words	ಯಾರೇ ಬರಲಿ, ಬಾಗಿಲು ತೆಗೆಯಬೇಡಿ.	Whoever comes, don't open the door.
+3950	ಇವೆಲ್ಲಾ	ivellaa	all these	pron		grammar-words	ಇವೆಲ್ಲಾ ನನ್ನ ಪುಸ್ತಕಗಳು.	All these are my books.
+3951	ಓಪನ್	open	open	adj		describing	ಅಂಗಡಿ ಇನ್ನೂ ಓಪನ್ ಇದೆ.	The shop is still open.
+3952	ಐಸ್	ais	ice	noun		food	ಜ್ಯೂಸ್‌ಗೆ ಐಸ್ ಹಾಕಬೇಡಿ.	Don't put ice in the juice.
+3953	ಗುಡ್	guD	good	adj		describing	ಗುಡ್ ಮಾರ್ನಿಂಗ್!	Good morning!
+3954	ಫೀಲ್ಡ್	phiilD	field (work or sports)	noun		work	ಅವನು ಫೀಲ್ಡ್ ವರ್ಕ್ ಮಾಡುತ್ತಾನೆ.	He does field work.
+3955	ಲೆನ್ಸ್	lens	lens	noun		tech	ಕ್ಯಾಮರಾ ಲೆನ್ಸ್ ಕ್ಲೀನ್ ಮಾಡಿ.	Clean the camera lens.
+3956	ಟಾಪ್	Taap	top	noun		describing	ಅವನು ಕ್ಲಾಸ್‌ಗೆ ಟಾಪ್ ಬಂದ.	He topped the class.
+3957	ಲಾಂಗ್	laang	long	adj		describing	ಇದು ಲಾಂಗ್ ಟ್ರಿಪ್.	This is a long trip.
+3958	ಪ್ಯಾಕ್	pyaak	pack	verb		actions	ಊಟ ಪ್ಯಾಕ್ ಮಾಡಿ.	Pack the meal.
+3959	ಮಾಸ್ಟರ್	maasTar	master (as in master's degree, teacher)	noun		school	ಅವನು ಮಾಸ್ಟರ್ಸ್ ಮಾಡುತ್ತಿದ್ದಾನೆ.	He is doing his master's.
+3960	ರಿಸರ್ಚ್	risarch	research	noun		school	ಅವಳು ರಿಸರ್ಚ್ ಮಾಡುತ್ತಿದ್ದಾಳೆ.	She is doing research.
+3961	ಡಬಲ್	Dabal	double	adj		numbers	ಡಬಲ್ ಬೆಡ್ ರೂಮ್ ಬೇಕು.	I need a double bedroom.
+3962	ಹೆಡ್	heD	head (chief)	noun		work	ಅವರು ನಮ್ಮ ಡಿಪಾರ್ಟ್‌ಮೆಂಟ್ ಹೆಡ್.	He is the head of our department.
+3963	ಪ್ಲಸ್	plas	plus	noun		numbers	ಎರಡು ಪ್ಲಸ್ ಮೂರು ಐದು.	Two plus three is five.
+3964	ಡೌನ್	Daun	down	adv		describing	ಸರ್ವರ್ ಡೌನ್ ಆಗಿದೆ.	The server is down.
+3965	ಬ್ಯಾಕ್	byaak	back	noun		body	ನನಗೆ ಬ್ಯಾಕ್ ಪೇನ್ ಇದೆ.	I have back pain.
+3966	ಅಪ್	ap	up	adv		tech	ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.	Update the app.
+3967	ಬೇಸ್	bes	base	noun		describing	ಇದು ಅವರ ಬೇಸ್ ಆಫೀಸ್.	This is their base office.
+3968	ಕೊಳೆತ	koLete	rotten	adj		food	ಈ ಹಣ್ಣು ಕೊಳೆತಿದೆ.	This fruit is rotten.
+3969	ಹಳೇ	haLe	old (spoken form)	adj		describing	ಹಳೇ ಬಟ್ಟೆ ಕೊಡಿ.	Give me the old clothes.
+3970	ಕವರ್	kavar	cover; plastic bag	noun		home	ಫೋನ್‌ಗೆ ಕವರ್ ಹಾಕಿ.	Put a cover on the phone.
+3971	ಲೂಟಿ	luuTi	looting, robbery	noun		news	ಅಂಗಡಿಯಲ್ಲಿ ಲೂಟಿ ಆಯಿತು.	There was a robbery in the shop.
+3972	ಶಾಟ್	shaaT	shot	noun		actions	ಅವನ ಶಾಟ್ ಚೆನ್ನಾಗಿತ್ತು.	His shot was good.
+3973	ಕ್ಯಾಪಿಟಲ್	kyaapiTal	capital (money)	noun		money	ವ್ಯಾಪಾರಕ್ಕೆ ಕ್ಯಾಪಿಟಲ್ ಬೇಕು.	The business needs capital.
+3974	ಎಪಿಸೋಡ್	episoD	episode	noun		news	ನಿನ್ನೆಯ ಎಪಿಸೋಡ್ ನೋಡಿದೆಯಾ?	Did you see yesterday's episode?
+3975	ಜಾಮೀನು	jaamiinu	bail; guarantee	noun		news	ಅವನಿಗೆ ಜಾಮೀನು ಸಿಕ್ಕಿತು.	He got bail.
+3976	ಬೀಟ್	biiT	beat (rhythm; beat the others)	noun		actions	ಈ ಹಾಡಿನ ಬೀಟ್ ಚೆನ್ನಾಗಿದೆ.	This song's beat is good.
+3977	ಗ್ಯಾಂಗ್	gyaang	gang, group of friends	noun		people	ನಮ್ಮ ಗ್ಯಾಂಗ್ ಇವತ್ತು ಸೇರುತ್ತದೆ.	Our gang meets today.
+3978	ಮೀಟ್	miiT	meet	verb		actions	ನಾಳೆ ಮೀಟ್ ಮಾಡೋಣ.	Let's meet tomorrow.
+3979	ಬಾತ್	baat	bath	noun		home	ಬಾತ್ ರೂಮ್ ಎಲ್ಲಿದೆ?	Where is the bathroom?
+3980	ರೆಡ್	reD	red	adj		describing	ಅವಳು ರೆಡ್ ಸೀರೆ ಉಟ್ಟಿದ್ದಾಳೆ.	She is wearing a red saree.
+3981	ಲೈವ್	laiv	live	adj		tech	ಮ್ಯಾಚ್ ಲೈವ್ ನೋಡಿದೆವು.	We watched the match live.
+3982	ಸ್ಪೇಸ್	spes	space	noun		home	ರೂಮ್‌ನಲ್ಲಿ ಸ್ಪೇಸ್ ಕಡಿಮೆ.	There is little space in the room.
+3983	ಶೋ	sho	show	noun		news	ಇವತ್ತು ರಾತ್ರಿ ಶೋ ಇದೆ.	There is a show tonight.
+3984	ವೈನ್	vain	wine	noun		food	ಅವರು ವೈನ್ ಕುಡಿಯುತ್ತಾರೆ.	They drink wine.
+3985	ಜೋನ್	jon	zone	noun		city	ಇದು ನೋ ಪಾರ್ಕಿಂಗ್ ಜೋನ್.	This is a no parking zone.
+3986	ಮಾರ್ಕ್	maark	mark	noun		school	ಇಲ್ಲಿ ಮಾರ್ಕ್ ಮಾಡಿ.	Make a mark here.
+3987	ಡೇ	De	day (as in Birthday, Sunday)	noun		time	ಇವತ್ತು ಮದರ್ಸ್ ಡೇ.	Today is Mother's Day.
+3988	ಸಾರ್ಥಕ	saarthaka	worthwhile, fulfilled	adj		feelings	ನನ್ನ ಜೀವನ ಸಾರ್ಥಕ ಆಯಿತು.	My life became fulfilled.
+3989	ಮಾರಾಟಕ್ಕೆ	maaraaTakke	for sale	adv		money	ಈ ಮನೆ ಮಾರಾಟಕ್ಕೆ ಇದೆ.	This house is for sale.
+3990	ರೇಟಿಂಗ್	reTing	rating	noun		tech	ಈ ಅಂಗಡಿಯ ರೇಟಿಂಗ್ ಚೆನ್ನಾಗಿದೆ.	This shop's rating is good.
+3991	ಸ್ಟಾಕ್	sTaak	stock	noun		money	ಅಂಗಡಿಯಲ್ಲಿ ಸ್ಟಾಕ್ ಇಲ್ಲ.	The shop has no stock.
+3992	ಸಿವಿಲ್	sivil	civil	adj		work	ಅವನು ಸಿವಿಲ್ ಇಂಜಿನಿಯರ್.	He is a civil engineer.
+3993	ಟೇಕ್	Tek	take	verb		actions	ಟೇಕ್ ಕೇರ್, ಹೋಗಿ ಬನ್ನಿ.	Take care, go and come.
+3994	ಲೀಡ್	liiD	lead	noun		work	ಅವನು ನಮ್ಮ ಟೀಮ್ ಲೀಡ್.	He is our team lead.
+3995	ಒನ್	on	one (as in one-way, one plus one)	num		numbers	ಇದು ಒನ್ ವೇ ರಸ್ತೆ.	This is a one-way road.
+3996	ಜೇಡಿ	jeDi	clay	noun		nature	ಮಡಕೆ ಜೇಡಿ ಮಣ್ಣಿನಿಂದ ಮಾಡುತ್ತಾರೆ.	Pots are made of clay.
+3997	ಕಣ	kaNa	grain, particle	noun		nature	ಮರಳಿನ ಕಣ ಕಣ್ಣಿಗೆ ಬಿತ್ತು.	A grain of sand fell in my eye.
+3998	ಪ್ರೈಮ್	praim	prime	adj		describing	ಇದು ಪ್ರೈಮ್ ಲೊಕೇಶನ್.	This is a prime location.
+3999	ಟ್ರ್ಯಾಪ್	trYaap	trap	noun		actions	ಇದು ಟ್ರ್ಯಾಪ್ ಆಗಿರಬಹುದು.	This could be a trap.
+4000	ಸ್ಪಾರ್ಕ್	spaark	spark	noun		home	ವೈರ್‌ನಿಂದ ಸ್ಪಾರ್ಕ್ ಬಂತು.	A spark came from the wire.
